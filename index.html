@@ -3,11 +3,11 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Smart Study - Auto Mock Test Dashboard</title>
+  <title>Smart Study | MP ESB ऑनलाइन मॉक टेस्ट पोर्टल</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Noto+Sans+Devanagari:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <script>
     tailwind.config = {
       darkMode: 'class',
@@ -20,69 +20,145 @@
       },
     };
   </script>
+  <style>
+    .hero-pattern {
+      background-image: radial-gradient(rgba(255, 255, 255, 0.14) 1px, transparent 1px);
+      background-size: 20px 20px;
+    }
+  </style>
 </head>
-<body class="bg-slate-50 text-slate-800 dark:bg-slate-900 dark:text-slate-100 min-h-screen transition-colors duration-200">
+<body class="bg-slate-50 text-slate-800 dark:bg-slate-950 dark:text-slate-100 min-h-screen flex flex-col transition-colors duration-200">
 
-  <!-- हेडर -->
-  <header class="bg-gradient-to-r from-indigo-600 to-blue-600 text-white shadow-md">
-    <div class="max-w-5xl mx-auto px-4 py-6 flex items-center justify-between gap-4">
-      <div>
-        <h1 class="text-2xl sm:text-3xl font-bold tracking-tight">📚 Smart Study</h1>
-        <p class="text-indigo-100 text-sm sm:text-base mt-1">MP ESB मॉक टेस्ट और PYQ प्रैक्टिस पोर्टल</p>
+  <!-- स्टिकी प्रोफेशनल नैवबार -->
+  <nav class="sticky top-0 z-30 bg-white/85 dark:bg-slate-900/85 backdrop-blur-md border-b border-slate-200 dark:border-slate-800">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-indigo-600 to-blue-600 text-white flex items-center justify-center text-xl font-bold shadow-md shadow-indigo-500/20">
+          🎓
+        </div>
+        <div>
+          <span class="text-lg sm:text-xl font-extrabold tracking-tight text-slate-900 dark:text-white block leading-none">
+            Smart Study
+          </span>
+          <span class="text-[11px] font-medium text-indigo-600 dark:text-indigo-400 tracking-wide">
+            MP ESB & PYQ PRACTICE PORTAL
+          </span>
+        </div>
       </div>
-      <button id="themeToggle" class="bg-white/20 hover:bg-white/30 px-3 py-2 rounded-lg text-sm font-semibold backdrop-blur transition">
-        🌙 डार्क मोड
+
+      <div class="flex items-center gap-3">
+        <span id="navCount" class="hidden sm:inline-flex items-center gap-1.5 text-xs font-semibold px-3 py-1.5 rounded-full bg-indigo-50 dark:bg-indigo-950/60 text-indigo-700 dark:text-indigo-300 border border-indigo-200/70 dark:border-indigo-800">
+          <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+          टेस्ट लोड हो रहे हैं...
+        </span>
+        <button id="themeToggle" class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 transition flex items-center gap-1.5">
+          🌙 डार्क मोड
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- हीरो बैनर -->
+  <section class="relative overflow-hidden bg-gradient-to-br from-indigo-700 via-blue-700 to-slate-900 text-white">
+    <div class="absolute inset-0 hero-pattern opacity-70"></div>
+    <div class="relative max-w-6xl mx-auto px-4 sm:px-6 py-10 sm:py-14">
+      <div class="max-w-2xl">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/15 backdrop-blur-sm text-xs font-semibold text-indigo-100 mb-4 border border-white/15">
+          ✨ अपडेटेड PYQ और टॉपिक-वाइज़ मॉक टेस्ट
+        </div>
+        <h1 class="text-3xl sm:text-4xl font-extrabold tracking-tight leading-tight">
+          अपनी तैयारी को दें <span class="text-amber-300">सटीक अभ्यास</span> की धार
+        </h1>
+        <p class="mt-3 text-sm sm:text-base text-indigo-100/90 leading-relaxed">
+          MP ESB, CPCT और अन्य प्रतियोगी परीक्षाओं के लिए सभी विषय-वार मॉक टेस्ट एक ही जगह पर। नीचे से अपना विषय चुनें और तुरंत प्रैक्टिस शुरू करें।
+        </p>
+      </div>
+
+      <!-- सर्च बार -->
+      <div class="mt-7 max-w-2xl relative">
+        <span class="absolute left-4 top-1/2 -translate-y-1/2 text-slate-400 text-lg">🔍</span>
+        <input
+          type="text"
+          id="searchInput"
+          placeholder="विषय या मॉक टेस्ट खोजें (जैसे: MP GK, Reasoning, Computer, Science)..."
+          class="w-full pl-12 pr-4 py-3.5 rounded-2xl bg-white dark:bg-slate-900 text-slate-800 dark:text-slate-100 placeholder-slate-400 shadow-xl shadow-slate-950/20 border border-white/20 focus:outline-none focus:ring-2 focus:ring-amber-300 text-sm sm:text-base"
+        />
+      </div>
+    </div>
+  </section>
+
+  <!-- मुख्य कंटेंट -->
+  <main class="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 py-8">
+    
+    <!-- फ़िल्टर पिल्स -->
+    <div class="flex flex-wrap items-center justify-between gap-4 mb-7">
+      <div id="filterBar" class="flex flex-wrap items-center gap-2">
+        <button data-tag="ALL" class="filter-btn px-4 py-1.5 rounded-full text-xs sm:text-sm font-semibold bg-indigo-600 text-white shadow-sm transition">
+          सभी टेस्ट
+        </button>
+      </div>
+      <p id="resultCount" class="text-xs sm:text-sm font-medium text-slate-500 dark:text-slate-400"></p>
+    </div>
+
+    <!-- लोडिंग स्केलेटन -->
+    <div id="skeletonGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      <div class="h-48 rounded-2xl bg-slate-200/70 dark:bg-slate-800/70 animate-pulse"></div>
+      <div class="h-48 rounded-2xl bg-slate-200/70 dark:bg-slate-800/70 animate-pulse"></div>
+      <div class="h-48 rounded-2xl bg-slate-200/70 dark:bg-slate-800/70 animate-pulse"></div>
+    </div>
+
+    <!-- एरर / खाली संदेश -->
+    <div id="statusBox" class="hidden text-center py-14 px-4 bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800">
+      <p id="statusMsg" class="text-slate-600 dark:text-slate-400 font-medium"></p>
+      <button id="retryBtn" onclick="loadTestsFromGitHub()" class="hidden mt-4 px-5 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-semibold transition">
+        दोबारा कोशिश करें
       </button>
     </div>
-  </header>
 
-  <!-- मुख्य भाग -->
-  <main class="max-w-5xl mx-auto px-4 py-8">
-    <div class="mb-6">
-      <input
-        type="text"
-        id="searchInput"
-        placeholder="🔍 विषय या मॉक टेस्ट खोजें..."
-        class="w-full px-4 py-3 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 focus:outline-none focus:ring-2 focus:ring-indigo-500 shadow-sm"
-      />
-    </div>
-
-    <div id="statusMsg" class="text-center text-slate-500 dark:text-slate-400 py-8">
-      ⏳ मॉक टेस्ट लोड हो रहे हैं...
-    </div>
-
-    <div id="testGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5"></div>
+    <!-- टेस्ट ग्रिड -->
+    <div id="testGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
   </main>
 
-  <footer class="text-center text-xs text-slate-500 dark:text-slate-400 py-6 mt-8 border-t border-slate-200 dark:border-slate-800">
-    Smart Study Portal • नई HTML फ़ाइलें अपने आप जुड़ जाती हैं ✨
+  <!-- प्रोफेशनल फुटर -->
+  <footer class="bg-white dark:bg-slate-900 border-t border-slate-200 dark:border-slate-800 mt-12">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-6 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-slate-500 dark:text-slate-400">
+      <p class="font-semibold text-slate-700 dark:text-slate-300">🎓 Smart Study Portal</p>
+      <p>निरंतर अभ्यास ही सफलता की कुंजी है ✨</p>
+    </div>
   </footer>
 
   <script>
+    // यदि आप GitHub यूज़रनेम या रिपॉज़िटरी नाम बदलें, तो बस नीचे वाली लाइन अपडेट करें
     const REPO_API = "https://api.github.com/repos/RS170602/Smart-Study/contents/";
 
-    // पहले से तय सुंदर नाम और आइकन
     const customInfo = {
-      "mpgk.html": { title: "मध्य प्रदेश सामान्य ज्ञान", subtitle: "MP GK (PYQ 2025-26)", tag: "MP GK", icon: "🗺️", color: "from-emerald-500 to-teal-600" },
-      "reasoning.html": { title: "तर्कशक्ति (Reasoning)", subtitle: "MP ESB प्रैक्टिस सेट", tag: "Reasoning", icon: "🧠", color: "from-indigo-500 to-purple-600" },
-      "computer.html": { title: "कंप्यूटर ज्ञान (Computer)", subtitle: "CPCT व MP ESB प्रैक्टिस सेट", tag: "Computer", icon: "💻", color: "from-blue-500 to-cyan-600" },
-      "hindi.html": { title: "सामान्य हिंदी (Hindi)", subtitle: "MP ESB प्रैक्टिस सेट", tag: "Hindi", icon: "📖", color: "from-orange-500 to-amber-600" },
-      "science.html": { title: "सामान्य विज्ञान (Science)", subtitle: "MP ESB प्रैक्टिस सेट", tag: "Science", icon: "🔬", color: "from-green-500 to-emerald-600" },
-      "maths.html": { title: "गणित (Maths)", subtitle: "MP ESB प्रैक्टिस सेट", tag: "Maths", icon: "📐", color: "from-rose-500 to-pink-600" }
+      "mpgk.html": { title: "मध्य प्रदेश सामान्य ज्ञान", subtitle: "MP GK • PYQ व महत्वपूर्ण प्रश्न संग्रह", tag: "MP GK", icon: "🗺️", accent: "bg-emerald-500", softBg: "bg-emerald-50 dark:bg-emerald-950/50 text-emerald-600 dark:text-emerald-400" },
+      "reasoning.html": { title: "तर्कशक्ति (Reasoning)", subtitle: "MP ESB परीक्षा पैटर्न पर आधारित प्रैक्टिस सेट", tag: "Reasoning", icon: "🧠", accent: "bg-indigo-500", softBg: "bg-indigo-50 dark:bg-indigo-950/50 text-indigo-600 dark:text-indigo-400" },
+      "computer.html": { title: "कंप्यूटर ज्ञान (Computer)", subtitle: "CPCT व MP ESB कंप्यूटर जागरूकता सेट", tag: "Computer", icon: "💻", accent: "bg-sky-500", softBg: "bg-sky-50 dark:bg-sky-950/50 text-sky-600 dark:text-sky-400" },
+      "science.html": { title: "सामान्य विज्ञान (Science)", subtitle: "भौतिकी, रसायन व जीव विज्ञान प्रैक्टिस सेट", tag: "Science", icon: "🔬", accent: "bg-teal-500", softBg: "bg-teal-50 dark:bg-teal-950/50 text-teal-600 dark:text-teal-400" },
+      "hindi.html": { title: "सामान्य हिंदी (Hindi)", subtitle: "व्याकरण एवं साहित्य अभ्यास सेट", tag: "Hindi", icon: "📖", accent: "bg-amber-500", softBg: "bg-amber-50 dark:bg-amber-950/50 text-amber-600 dark:text-amber-400" },
+      "maths.html": { title: "गणित (Mathematics)", subtitle: "अंकगणित व एडवांस मैथ्स प्रैक्टिस सेट", tag: "Maths", icon: "📐", accent: "bg-rose-500", softBg: "bg-rose-50 dark:bg-rose-950/50 text-rose-600 dark:text-rose-400" }
     };
 
-    const colors = [
-      "from-indigo-500 to-blue-600",
-      "from-emerald-500 to-teal-600",
-      "from-purple-500 to-fuchsia-600",
-      "from-amber-500 to-orange-600",
-      "from-rose-500 to-red-600"
+    const fallbackStyles = [
+      { accent: "bg-violet-500", softBg: "bg-violet-50 dark:bg-violet-950/50 text-violet-600 dark:text-violet-400" },
+      { accent: "bg-blue-500", softBg: "bg-blue-50 dark:bg-blue-950/50 text-blue-600 dark:text-blue-400" },
+      { accent: "bg-orange-500", softBg: "bg-orange-50 dark:bg-orange-950/50 text-orange-600 dark:text-orange-400" },
+      { accent: "bg-pink-500", softBg: "bg-pink-50 dark:bg-pink-950/50 text-pink-600 dark:text-pink-400" }
     ];
 
     let allTests = [];
+    let activeTag = "ALL";
+
     const grid = document.getElementById("testGrid");
+    const skeletonGrid = document.getElementById("skeletonGrid");
     const searchInput = document.getElementById("searchInput");
+    const statusBox = document.getElementById("statusBox");
     const statusMsg = document.getElementById("statusMsg");
+    const retryBtn = document.getElementById("retryBtn");
+    const filterBar = document.getElementById("filterBar");
+    const navCount = document.getElementById("navCount");
+    const resultCount = document.getElementById("resultCount");
 
     function formatFileName(name) {
       return name
@@ -91,43 +167,82 @@
         .replace(/\b\w/g, (c) => c.toUpperCase());
     }
 
+    function buildFilters() {
+      const tags = [...new Set(allTests.map(t => t.tag))];
+      filterBar.innerHTML = `<button data-tag="ALL" class="filter-btn px-4 py-1.5 rounded-full text-xs sm:text-sm font-semibold transition">सभी टेस्ट (${allTests.length})</button>`;
+      tags.forEach(tag => {
+        filterBar.innerHTML += `<button data-tag="${tag}" class="filter-btn px-4 py-1.5 rounded-full text-xs sm:text-sm font-semibold transition">${tag}</button>`;
+      });
+
+      document.querySelectorAll(".filter-btn").forEach(btn => {
+        btn.addEventListener("click", () => {
+          activeTag = btn.dataset.tag;
+          updateFilterStyles();
+          renderTests(searchInput.value);
+        });
+      });
+      updateFilterStyles();
+    }
+
+    function updateFilterStyles() {
+      document.querySelectorAll(".filter-btn").forEach(btn => {
+        if (btn.dataset.tag === activeTag) {
+          btn.className = "filter-btn px-4 py-1.5 rounded-full text-xs sm:text-sm font-semibold bg-indigo-600 text-white shadow-sm transition";
+        } else {
+          btn.className = "filter-btn px-4 py-1.5 rounded-full text-xs sm:text-sm font-semibold bg-white dark:bg-slate-900 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-800 hover:border-indigo-400 transition";
+        }
+      });
+    }
+
     function renderTests(filter = "") {
       grid.innerHTML = "";
       const query = filter.toLowerCase().trim();
-      const filtered = allTests.filter(t =>
-        t.title.toLowerCase().includes(query) ||
-        t.subtitle.toLowerCase().includes(query) ||
-        t.tag.toLowerCase().includes(query) ||
-        t.file.toLowerCase().includes(query)
-      );
+      const filtered = allTests.filter(t => {
+        const matchesTag = activeTag === "ALL" || t.tag === activeTag;
+        const matchesQuery =
+          t.title.toLowerCase().includes(query) ||
+          t.subtitle.toLowerCase().includes(query) ||
+          t.tag.toLowerCase().includes(query) ||
+          t.file.toLowerCase().includes(query);
+        return matchesTag && matchesQuery;
+      });
+
+      resultCount.textContent = `${filtered.length} मॉक टेस्ट उपलब्ध`;
 
       if (filtered.length === 0) {
-        statusMsg.textContent = "कोई मॉक टेस्ट नहीं मिला।";
-        statusMsg.classList.remove("hidden");
+        statusMsg.textContent = "आपकी खोज के अनुसार कोई मॉक टेस्ट नहीं मिला।";
+        retryBtn.classList.add("hidden");
+        statusBox.classList.remove("hidden");
         return;
       }
-      statusMsg.classList.add("hidden");
+      statusBox.classList.add("hidden");
 
       filtered.forEach(test => {
         const card = document.createElement("a");
         card.href = encodeURIComponent(test.file);
-        card.className = "group block bg-white dark:bg-slate-800 rounded-2xl shadow-sm hover:shadow-lg border border-slate-200 dark:border-slate-700 overflow-hidden transition-all duration-200 hover:-translate-y-1";
+        card.className = "group relative flex flex-col justify-between bg-white dark:bg-slate-900 rounded-2xl p-6 shadow-sm hover:shadow-xl hover:shadow-indigo-500/10 border border-slate-200/80 dark:border-slate-800 hover:border-indigo-400/70 dark:hover:border-indigo-500/70 transition-all duration-200 hover:-translate-y-1";
         card.innerHTML = `
-          <div class="h-2 bg-gradient-to-r ${test.color}"></div>
-          <div class="p-5">
-            <div class="flex items-center justify-between mb-3">
-              <span class="text-3xl">${test.icon}</span>
-              <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-slate-100 dark:bg-slate-700 text-slate-600 dark:text-slate-300">
+          <div>
+            <div class="flex items-start justify-between gap-3 mb-4">
+              <div class="w-12 h-12 rounded-xl ${test.softBg} flex items-center justify-center text-2xl shadow-inner">
+                ${test.icon}
+              </div>
+              <span class="text-[11px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">
                 ${test.tag}
               </span>
             </div>
-            <h2 class="text-lg font-bold text-slate-800 dark:text-white group-hover:text-indigo-600 dark:group-hover:text-indigo-400 transition">
+            <h2 class="text-lg font-bold text-slate-900 dark:text-white group-hover:text-indigo-600 dark:group-hover:text-indigo-400 transition">
               ${test.title}
             </h2>
-            <p class="text-sm text-slate-500 dark:text-slate-400 mt-1">${test.subtitle}</p>
-            <div class="mt-4 inline-flex items-center text-sm font-semibold text-indigo-600 dark:text-indigo-400">
-              टेस्ट शुरू करें →
-            </div>
+            <p class="text-sm text-slate-500 dark:text-slate-400 mt-1.5 leading-relaxed">
+              ${test.subtitle}
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between">
+            <span class="text-xs font-medium text-slate-400 dark:text-slate-500">ऑनलाइन प्रैक्टिस</span>
+            <span class="inline-flex items-center gap-1 text-sm font-bold text-indigo-600 dark:text-indigo-400 group-hover:gap-2 transition-all">
+              टेस्ट शुरू करें <span>→</span>
+            </span>
           </div>
         `;
         grid.appendChild(card);
@@ -135,6 +250,10 @@
     }
 
     async function loadTestsFromGitHub() {
+      skeletonGrid.classList.remove("hidden");
+      statusBox.classList.add("hidden");
+      grid.innerHTML = "";
+
       try {
         const res = await fetch(REPO_API);
         if (!res.ok) throw new Error("API Error");
@@ -152,20 +271,26 @@
           if (customInfo[key]) {
             return { ...customInfo[key], file: f.name };
           }
-          const cleanName = formatFileName(f.name);
+          const style = fallbackStyles[idx % fallbackStyles.length];
           return {
-            title: cleanName,
-            subtitle: "ऑनलाइन मॉक टेस्ट",
+            title: formatFileName(f.name),
+            subtitle: "ऑनलाइन मॉक टेस्ट एवं अभ्यास सेट",
             tag: "Mock Test",
             icon: "📝",
             file: f.name,
-            color: colors[idx % colors.length]
+            ...style
           };
         });
 
+        skeletonGrid.classList.add("hidden");
+        navCount.innerHTML = `<span class="w-2 h-2 rounded-full bg-emerald-500"></span> कुल ${allTests.length} मॉक टेस्ट लाइव`;
+        buildFilters();
         renderTests();
       } catch (err) {
-        statusMsg.textContent = "टेस्ट लोड नहीं हो सके। कृपया पेज रिफ्रेश करें।";
+        skeletonGrid.classList.add("hidden");
+        statusMsg.textContent = "मॉक टेस्ट लोड करने में दिक्कत आई। कृपया 1 मिनट बाद दोबारा कोशिश करें।";
+        retryBtn.classList.remove("hidden");
+        statusBox.classList.remove("hidden");
       }
     }
 
