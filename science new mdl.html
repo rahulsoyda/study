@@ -1,0 +1,2252 @@
+<!DOCTYPE html>
+<html lang="hi" data-theme="light" class="h-full">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MPESB प्रोफेशनल CBT पोर्टल — सामान्य विज्ञान एवं जीव विज्ञान (1105 PYQs)</title>
+
+  <!-- Google Fonts: Noto Sans Devanagari & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    if (typeof tailwind !== 'undefined') {
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['"Noto Sans Devanagari"', 'Inter', 'sans-serif'],
+            },
+          },
+        },
+      };
+    }
+  </script>
+
+  <!-- Enterprise Multi-Theme Styles (Corporate Light, Dark Pro, Emerald, Sepia) -->
+  <style>
+    body {
+      font-family: "Noto Sans Devanagari", "Inter", system-ui, -apple-system, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    .hidden {
+      display: none !important;
+    }
+    body, header, main, footer, section, aside, button, input, select, div {
+      transition: background-color 0.18s ease, border-color 0.18s ease, color 0.15s ease, box-shadow 0.18s ease;
+    }
+    ::-webkit-scrollbar { width: 6px; height: 6px; }
+    ::-webkit-scrollbar-track { background: transparent; }
+    ::-webkit-scrollbar-thumb { background: rgba(148, 163, 184, 0.5); border-radius: 9999px; }
+
+    /* Subtle grid pattern for executive hero & login left panel */
+    .bg-grid-subtle {
+      background-image: radial-gradient(rgba(255, 255, 255, 0.09) 1px, transparent 1px);
+      background-size: 20px 20px;
+    }
+
+    /* DARK PRO THEME */
+    html[data-theme="dark"] body { background-color: #090e1a !important; color: #e2e8f0 !important; }
+    html[data-theme="dark"] header { background-color: #0f172a !important; border-bottom-color: #1e293b !important; }
+    html[data-theme="dark"] footer { background-color: #0f172a !important; border-top-color: #1e293b !important; }
+    html[data-theme="dark"] .bg-white { background-color: #111827 !important; }
+    html[data-theme="dark"] .bg-slate-50 { background-color: #0b1120 !important; }
+    html[data-theme="dark"] .bg-slate-100 { background-color: #1e293b !important; }
+    html[data-theme="dark"] .bg-slate-200 { background-color: #334155 !important; }
+    html[data-theme="dark"] .border-slate-100,
+    html[data-theme="dark"] .border-slate-200,
+    html[data-theme="dark"] .border-slate-300 { border-color: #1f2937 !important; }
+    html[data-theme="dark"] .text-slate-900,
+    html[data-theme="dark"] .text-slate-800 { color: #f8fafc !important; }
+    html[data-theme="dark"] .text-slate-700 { color: #cbd5e1 !important; }
+    html[data-theme="dark"] .text-slate-600,
+    html[data-theme="dark"] .text-slate-500 { color: #94a3b8 !important; }
+    html[data-theme="dark"] .bg-indigo-50 { background-color: rgba(79, 70, 229, 0.18) !important; }
+    html[data-theme="dark"] .border-indigo-100,
+    html[data-theme="dark"] .border-indigo-200 { border-color: rgba(129, 140, 248, 0.3) !important; }
+    html[data-theme="dark"] .text-indigo-900,
+    html[data-theme="dark"] .text-indigo-800,
+    html[data-theme="dark"] .text-indigo-700 { color: #a5b4fc !important; }
+    html[data-theme="dark"] .bg-emerald-50 { background-color: rgba(16, 185, 129, 0.16) !important; }
+    html[data-theme="dark"] .bg-emerald-100 { background-color: rgba(16, 185, 129, 0.22) !important; }
+    html[data-theme="dark"] .text-emerald-800,
+    html[data-theme="dark"] .text-emerald-700 { color: #6ee7b7 !important; }
+    html[data-theme="dark"] .bg-rose-50 { background-color: rgba(244, 63, 94, 0.16) !important; }
+    html[data-theme="dark"] .bg-rose-100 { background-color: rgba(244, 63, 94, 0.22) !important; }
+    html[data-theme="dark"] .text-rose-800,
+    html[data-theme="dark"] .text-rose-700 { color: #fda4af !important; }
+    html[data-theme="dark"] .bg-amber-50 { background-color: rgba(245, 158, 11, 0.15) !important; }
+    html[data-theme="dark"] .bg-amber-100 { background-color: rgba(245, 158, 11, 0.22) !important; }
+    html[data-theme="dark"] .text-amber-900,
+    html[data-theme="dark"] .text-amber-800 { color: #fcd34d !important; }
+
+    /* EMERALD THEME */
+    html[data-theme="emerald"] body { background-color: #f2fbf7 !important; }
+    html[data-theme="emerald"] #hero-banner,
+    html[data-theme="emerald"] #login-brand-panel { background-image: linear-gradient(135deg, #022c22, #065f46, #0f766e) !important; }
+    html[data-theme="emerald"] .bg-indigo-600 { background-color: #059669 !important; }
+    html[data-theme="emerald"] .hover\:bg-indigo-700:hover { background-color: #047857 !important; }
+    html[data-theme="emerald"] .text-indigo-700,
+    html[data-theme="emerald"] .text-indigo-800 { color: #047857 !important; }
+    html[data-theme="emerald"] .bg-indigo-50 { background-color: #ecfdf5 !important; }
+    html[data-theme="emerald"] .border-indigo-600 { border-color: #059669 !important; }
+
+    /* SEPIA EYE-COMFORT THEME */
+    html[data-theme="sepia"] body { background-color: #f4eee3 !important; color: #292524 !important; }
+    html[data-theme="sepia"] header,
+    html[data-theme="sepia"] footer { background-color: #fbf7ef !important; border-color: #e2d6c3 !important; }
+    html[data-theme="sepia"] #hero-banner,
+    html[data-theme="sepia"] #login-brand-panel { background-image: linear-gradient(135deg, #451a03, #78350f, #92400e) !important; }
+    html[data-theme="sepia"] .bg-white { background-color: #fdfaf3 !important; }
+    html[data-theme="sepia"] .bg-slate-50 { background-color: #f6efe2 !important; }
+    html[data-theme="sepia"] .border-slate-200,
+    html[data-theme="sepia"] .border-slate-300 { border-color: #dfd3be !important; }
+    html[data-theme="sepia"] .bg-indigo-600 { background-color: #b45309 !important; }
+    html[data-theme="sepia"] .hover\:bg-indigo-700:hover { background-color: #92400e !important; }
+    html[data-theme="sepia"] .text-indigo-700,
+    html[data-theme="sepia"] .text-indigo-800 { color: #92400e !important; }
+    html[data-theme="sepia"] .border-indigo-600 { border-color: #b45309 !important; }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 min-h-screen flex flex-col overflow-x-hidden">
+
+  <!-- ==================== PROFESSIONAL TOP NAVIGATION BAR ==================== -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-xs">
+    <div class="max-w-7xl mx-auto px-3 sm:px-6 h-16 flex items-center justify-between gap-3">
+      <!-- Brand Identity -->
+      <button type="button" onclick="requestGoHome()" class="flex items-center gap-3 text-left cursor-pointer focus:outline-none group">
+        <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-slate-900 to-indigo-700 text-white font-black text-sm flex items-center justify-center shadow-sm shrink-0 group-hover:scale-105 transition">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M9.75 3.104v5.714a2.25 2.25 0 01-.659 1.591L5 14.5M9.75 3.104c-.251.023-.501.05-.75.082m.75-.082a24.301 24.301 0 014.5 0m0 0v5.714c0 .597.237 1.17.659 1.591L19.8 15.3M14.25 3.104c.251.023.501.05.75.082M19.8 15.3l-1.57.393A9.065 9.065 0 0112 15a9.065 9.065 0 00-6.23-.693L5 14.5m14.8.8l1.402 1.402c1.232 1.232.65 3.318-1.067 3.611A48.309 48.309 0 0112 21c-2.773 0-5.491-.235-8.135-.687-1.718-.293-2.3-2.379-1.067-3.61L5 14.5" />
+          </svg>
+        </div>
+        <div>
+          <div class="flex items-center gap-2 flex-wrap">
+            <h1 class="text-sm sm:text-base font-extrabold text-slate-900 tracking-tight leading-none">
+              MPESB विज्ञान CBT पोर्टल
+            </h1>
+            <span class="text-[10px] font-extrabold uppercase tracking-wider px-2 py-0.5 rounded-md bg-indigo-50 text-indigo-700 border border-indigo-200">
+              PRO EDITION
+            </span>
+          </div>
+          <p class="text-[11px] text-slate-500 font-medium hidden sm:block mt-0.5">
+            जीव विज्ञान (11 अध्याय) एवं सामान्य विज्ञान (500+ PYQs) • ऑनलाइन परीक्षा प्रणाली
+          </p>
+        </div>
+      </button>
+
+      <!-- Right Controls -->
+      <div class="flex items-center gap-2">
+        <span id="header-count-badge" class="hidden xl:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-bold bg-slate-100 text-slate-700 border border-slate-200">
+          <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
+          <span>14 मॉड्यूल • 1,105 PYQs</span>
+        </span>
+
+        <!-- Logged-in Candidate Controls -->
+        <div id="header-auth-controls" class="hidden items-center gap-2">
+          <div class="hidden sm:flex items-center gap-2 px-3 py-1.5 rounded-lg bg-slate-100 border border-slate-200 text-xs font-bold text-slate-700">
+            <span class="w-5 h-5 rounded-full bg-indigo-600 text-white text-[10px] font-extrabold flex items-center justify-center">R</span>
+            <span>9399866818</span>
+          </div>
+          <button id="header-home-btn" type="button" onclick="requestGoHome()" class="hidden inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-bold bg-slate-100 hover:bg-slate-200 border border-slate-200 text-slate-800 cursor-pointer">
+            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 12l9-9 9 9M4.5 10.5V21h6v-6h3v6h6V10.5"/></svg>
+            <span>डैशबोर्ड</span>
+          </button>
+          <button id="header-logout-btn" type="button" onclick="requestLogout()" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-bold bg-rose-50 hover:bg-rose-100 border border-rose-200 text-rose-700 cursor-pointer">
+            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15.75 9V5.25A2.25 2.25 0 0013.5 3h-6a2.25 2.25 0 00-2.25 2.25v13.5A2.25 2.25 0 007.5 21h6a2.25 2.25 0 002.25-2.25V15m3 0l3-3m0 0l-3-3m3 3H9"/></svg>
+            <span class="hidden sm:inline">लॉगआउट</span>
+          </button>
+        </div>
+
+        <!-- Theme Dropdown -->
+        <div class="relative">
+          <button id="theme-btn" type="button" onclick="toggleThemeMenu(event)" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-bold bg-slate-100 hover:bg-slate-200 border border-slate-200 text-slate-700 cursor-pointer">
+            <span id="theme-icon">☀️</span>
+            <span class="hidden sm:inline">थीम</span>
+          </button>
+          <div id="theme-dropdown" class="hidden absolute right-0 mt-2 w-48 rounded-xl bg-white text-slate-800 shadow-xl border border-slate-200 p-1.5 z-50">
+            <p class="px-2.5 py-1 text-[10px] font-extrabold uppercase tracking-wider text-slate-400">डिस्प्ले थीम</p>
+            <button type="button" onclick="applyTheme('light')" class="w-full text-left px-2.5 py-2 rounded-lg text-xs font-bold hover:bg-slate-100 cursor-pointer">☀️ कॉर्पोरेट लाइट</button>
+            <button type="button" onclick="applyTheme('dark')" class="w-full text-left px-2.5 py-2 rounded-lg text-xs font-bold hover:bg-slate-100 cursor-pointer">🌙 डार्क प्रो</button>
+            <button type="button" onclick="applyTheme('emerald')" class="w-full text-left px-2.5 py-2 rounded-lg text-xs font-bold hover:bg-slate-100 cursor-pointer">🌿 एमराल्ड ग्रीन</button>
+            <button type="button" onclick="applyTheme('sepia')" class="w-full text-left px-2.5 py-2 rounded-lg text-xs font-bold hover:bg-slate-100 cursor-pointer">📜 आई-कम्फर्ट सेपिया</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== MAIN CONTAINER ==================== -->
+  <main class="flex-1 w-full max-w-7xl mx-auto px-3 sm:px-6 py-6 sm:py-8">
+
+    <!-- ================= SCREEN 0: ENTERPRISE SPLIT LOGIN PAGE ================= -->
+    <section id="screen-login" class="max-w-4xl mx-auto py-4 sm:py-10">
+      <div class="bg-white rounded-3xl shadow-xl border border-slate-200 overflow-hidden grid grid-cols-1 md:grid-cols-12">
+
+        <!-- Left Institutional Branding Panel -->
+        <div id="login-brand-panel" class="md:col-span-5 bg-gradient-to-br from-slate-900 via-indigo-950 to-slate-900 bg-grid-subtle text-white p-7 sm:p-8 flex flex-col justify-between gap-6">
+          <div class="space-y-4">
+            <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md bg-white/10 border border-white/15 text-[11px] font-bold text-indigo-200">
+              <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>
+              अधिकृत CBT परीक्षा पोर्टल
+            </span>
+            <h2 class="text-2xl font-extrabold leading-snug tracking-tight">
+              सामान्य विज्ञान एवं जीव विज्ञान मॉक टेस्ट
+            </h2>
+            <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
+              MPESB, पुलिस कांस्टेबल, MPSI, वनरक्षक, SSC और रेलवे परीक्षाओं के लिए तैयार आधुनिक कंप्यूटर आधारित परीक्षण (CBT) प्रणाली।
+            </p>
+          </div>
+
+          <div class="space-y-2.5 text-xs">
+            <div class="flex items-center justify-between p-3 rounded-xl bg-white/5 border border-white/10">
+              <span class="text-slate-300 font-medium">जीव विज्ञान (टॉपिक 1–11)</span>
+              <span class="font-extrabold text-emerald-300">605 PYQs</span>
+            </div>
+            <div class="flex items-center justify-between p-3 rounded-xl bg-white/5 border border-white/10">
+              <span class="text-slate-300 font-medium">सामान्य विज्ञान (विषय-वार)</span>
+              <span class="font-extrabold text-amber-300">500 PYQs</span>
+            </div>
+            <div class="flex items-center justify-between p-3 rounded-xl bg-white/5 border border-white/10">
+              <span class="text-slate-300 font-medium">कुल सत्यापित प्रश्न बैंक</span>
+              <span class="font-extrabold text-white">1,105 PYQs</span>
+            </div>
+          </div>
+
+          <p class="text-[11px] text-slate-400 font-medium">
+            ✓ शून्य दोहराव • विस्तृत हिंदी व्याख्या • रियल-टाइम स्कोरकार्ड
+          </p>
+        </div>
+
+        <!-- Right Candidate Authentication Form -->
+        <div class="md:col-span-7 p-6 sm:p-10 flex flex-col justify-center space-y-6">
+          <div class="space-y-1.5">
+            <p class="text-xs font-extrabold uppercase tracking-wider text-indigo-600">Candidate Authentication</p>
+            <h3 class="text-2xl font-extrabold text-slate-900">अभ्यर्थी लॉगिन (Sign In)</h3>
+            <p class="text-xs sm:text-sm text-slate-500">
+              अपना डैशबोर्ड और मॉक टेस्ट एक्सेस करने के लिए अधिकृत आईडी और पासवर्ड दर्ज करें।
+            </p>
+          </div>
+
+          <!-- Strict Login Form: ID = 9399866818 | Password = Rahul@123 -->
+          <form id="login-form" onsubmit="handleLoginSubmit(event)" class="space-y-4">
+            <div class="space-y-1.5">
+              <label for="login-id" class="block text-xs font-bold text-slate-700 uppercase tracking-wide">अभ्यर्थी आईडी (Login ID)</label>
+              <div class="relative">
+                <span class="absolute left-3.5 top-1/2 -translate-y-1/2 text-slate-400">
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15.75 6a3.75 3.75 0 11-7.5 0 3.75 3.75 0 017.5 0zM4.501 20.118a7.5 7.5 0 0114.998 0A17.933 17.933 0 0112 21.75c-2.676 0-5.216-.584-7.499-1.632z"/></svg>
+                </span>
+                <input
+                  id="login-id"
+                  type="text"
+                  autocomplete="username"
+                  placeholder="अपनी 10-अंकीय लॉगिन ID दर्ज करें"
+                  class="w-full pl-10 pr-4 py-3 rounded-xl bg-slate-50 border border-slate-300 text-sm font-semibold text-slate-900 focus:bg-white focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500"
+                />
+              </div>
+            </div>
+
+            <div class="space-y-1.5">
+              <label for="login-password" class="block text-xs font-bold text-slate-700 uppercase tracking-wide">पासवर्ड (Password)</label>
+              <div class="relative">
+                <span class="absolute left-3.5 top-1/2 -translate-y-1/2 text-slate-400">
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M16.5 10.5V6.75a4.5 4.5 0 10-9 0v3.75m-.75 11.25h10.5a2.25 2.25 0 002.25-2.25v-6.75a2.25 2.25 0 00-2.25-2.25H6.75a2.25 2.25 0 00-2.25 2.25v6.75a2.25 2.25 0 002.25 2.25z"/></svg>
+                </span>
+                <input
+                  id="login-password"
+                  type="password"
+                  autocomplete="current-password"
+                  placeholder="अपना पासवर्ड दर्ज करें"
+                  class="w-full pl-10 pr-12 py-3 rounded-xl bg-slate-50 border border-slate-300 text-sm font-semibold text-slate-900 focus:bg-white focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500"
+                />
+                <button
+                  id="toggle-pass-btn"
+                  type="button"
+                  onclick="toggleLoginPassword()"
+                  aria-label="पासवर्ड दिखाएं"
+                  class="absolute right-3 top-1/2 -translate-y-1/2 px-2 py-1 text-xs font-bold text-slate-500 hover:text-slate-900 cursor-pointer"
+                >
+                  👁
+                </button>
+              </div>
+            </div>
+
+            <p id="login-error" class="hidden text-xs font-bold text-rose-700 bg-rose-50 border border-rose-200 px-3.5 py-2.5 rounded-xl"></p>
+
+            <button type="submit" class="w-full py-3.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-extrabold text-sm sm:text-base shadow-md cursor-pointer flex items-center justify-center gap-2">
+              <span>सुरक्षित लॉगिन करें</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3"/></svg>
+            </button>
+          </form>
+
+          <div class="pt-4 border-t border-slate-100 flex items-center justify-between text-[11px] text-slate-400 font-semibold">
+            <span>🔒 सुरक्षित अभ्यर्थी सत्र</span>
+            <span>Hindi Medium • 2026 Pattern</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SCREEN 1: EXECUTIVE HOME DASHBOARD ================= -->
+    <section id="screen-home" class="hidden space-y-6">
+
+      <!-- Executive Hero Command Center -->
+      <div id="hero-banner" class="rounded-2xl bg-gradient-to-br from-slate-900 via-indigo-950 to-slate-900 bg-grid-subtle text-white p-6 sm:p-8 shadow-lg border border-slate-800">
+        <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-6">
+          <div class="max-w-2xl space-y-3">
+            <div class="flex flex-wrap items-center gap-2">
+              <span class="px-2.5 py-1 rounded-md bg-emerald-500/20 text-emerald-300 border border-emerald-400/30 text-[11px] font-bold">
+                ● सत्र सक्रिय: Rahul (9399866818)
+              </span>
+              <span class="px-2.5 py-1 rounded-md bg-white/10 text-slate-200 border border-white/15 text-[11px] font-bold">
+                100% हिंदी माध्यम • शून्य दोहराव
+              </span>
+            </div>
+            <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight leading-snug">
+              सामान्य विज्ञान एवं जीव विज्ञान — CBT अभ्यास डैशबोर्ड
+            </h2>
+            <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
+              जीव विज्ञान के सभी 11 अध्यायों (605 PYQs) और सामान्य विज्ञान के विषय-वार भौतिकी (180), रसायन (180) तथा पर्यावरण-प्रौद्योगिकी (140) के <strong id="hero-total-qs" class="text-white">1,105</strong> प्रामाणिक प्रश्नों के साथ सटीक परीक्षा तैयारी करें।
+            </p>
+          </div>
+
+          <!-- Action Launchers -->
+          <div class="flex flex-col sm:flex-row lg:flex-col gap-2.5 shrink-0 lg:w-72">
+            <button type="button" onclick="startMegaTest(100, 'exam')" class="w-full px-5 py-3 rounded-xl bg-amber-400 hover:bg-amber-300 text-slate-950 font-extrabold text-sm shadow cursor-pointer flex items-center justify-between">
+              <span>महा-मॉक टेस्ट (100 PYQs)</span>
+              <span class="text-xs bg-slate-950/15 px-2 py-0.5 rounded-md">Exam</span>
+            </button>
+            <button type="button" onclick="startMegaTest(500, 'practice')" class="w-full px-5 py-3 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-extrabold text-sm shadow cursor-pointer flex items-center justify-between">
+              <span>सामान्य विज्ञान 500+ मैराथन</span>
+              <span class="text-xs bg-slate-950/15 px-2 py-0.5 rounded-md">Practice</span>
+            </button>
+            <button type="button" onclick="startMegaTest(100, 'practice')" class="w-full px-5 py-2.5 rounded-xl bg-white/10 hover:bg-white/20 text-white border border-white/20 font-bold text-xs cursor-pointer flex items-center justify-between">
+              <span>त्वरित 100 मिक्स अभ्यास सेट</span>
+              <span>→</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- KPI Analytics Strip -->
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4">
+        <div class="bg-white rounded-xl border border-slate-200 p-4 shadow-2xs">
+          <span class="text-[11px] font-bold uppercase tracking-wider text-slate-500 block">कुल प्रश्न बैंक</span>
+          <div class="mt-1 flex items-baseline justify-between">
+            <span id="kpi-total-qs" class="text-2xl font-extrabold text-slate-900">1,105</span>
+            <span class="text-[11px] font-bold text-emerald-600 bg-emerald-50 px-2 py-0.5 rounded-md">14 मॉड्यूल</span>
+          </div>
+        </div>
+        <div class="bg-white rounded-xl border border-slate-200 p-4 shadow-2xs">
+          <span class="text-[11px] font-bold uppercase tracking-wider text-slate-500 block">पूर्ण मॉड्यूल</span>
+          <div class="mt-1 flex items-baseline justify-between">
+            <span id="kpi-completed" class="text-2xl font-extrabold text-indigo-700">0 / 14</span>
+            <span class="text-[11px] font-bold text-indigo-600 bg-indigo-50 px-2 py-0.5 rounded-md">प्रगति</span>
+          </div>
+        </div>
+        <div class="bg-white rounded-xl border border-slate-200 p-4 shadow-2xs">
+          <span class="text-[11px] font-bold uppercase tracking-wider text-slate-500 block">औसत स्कोर</span>
+          <div class="mt-1 flex items-baseline justify-between">
+            <span id="kpi-avg-pct" class="text-2xl font-extrabold text-slate-900">0%</span>
+            <span class="text-[11px] font-bold text-amber-700 bg-amber-50 px-2 py-0.5 rounded-md">सर्वश्रेष्ठ</span>
+          </div>
+        </div>
+        <div class="bg-white rounded-xl border border-slate-200 p-4 shadow-2xs">
+          <span class="text-[11px] font-bold uppercase tracking-wider text-slate-500 block">विषय विभाजन</span>
+          <div class="mt-1 flex items-baseline justify-between">
+            <span class="text-lg sm:text-xl font-extrabold text-slate-900">605 + 500</span>
+            <span class="text-[11px] font-bold text-slate-600 bg-slate-100 px-2 py-0.5 rounded-md">Bio + GS</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Segmented Filter Bar & Search -->
+      <div class="bg-white rounded-xl border border-slate-200 shadow-2xs p-3.5 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-3">
+        <div class="inline-flex flex-wrap items-center gap-1.5 bg-slate-100 p-1 rounded-xl">
+          <button id="cat-all" type="button" onclick="setCategory('all')" class="cat-btn px-4 py-2 rounded-lg text-xs sm:text-sm font-extrabold bg-indigo-600 text-white shadow-xs cursor-pointer">
+            सभी मॉड्यूल (14)
+          </button>
+          <button id="cat-bio" type="button" onclick="setCategory('bio')" class="cat-btn px-4 py-2 rounded-lg text-xs sm:text-sm font-bold text-slate-700 hover:bg-white/70 cursor-pointer">
+            जीव विज्ञान (1–11 • 605 PYQs)
+          </button>
+          <button id="cat-gs" type="button" onclick="setCategory('gs')" class="cat-btn px-4 py-2 rounded-lg text-xs sm:text-sm font-bold text-slate-700 hover:bg-white/70 cursor-pointer">
+            सामान्य विज्ञान (500 PYQs)
+          </button>
+        </div>
+
+        <div class="flex items-center gap-2">
+          <div class="relative flex-1 sm:w-64">
+            <span class="absolute left-3 top-1/2 -translate-y-1/2 text-slate-400">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35m1.85-5.15a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
+            </span>
+            <input
+              id="topic-search"
+              type="text"
+              oninput="renderTopicsGrid()"
+              placeholder="टॉपिक या विषय खोजें..."
+              class="w-full pl-9 pr-3.5 py-2 rounded-lg bg-slate-50 border border-slate-300 text-xs sm:text-sm font-semibold text-slate-800 focus:bg-white focus:outline-none focus:ring-2 focus:ring-indigo-500"
+            />
+          </div>
+          <button type="button" onclick="openResetModal()" class="px-3 py-2 rounded-lg bg-rose-50 hover:bg-rose-100 text-rose-700 border border-rose-200 text-xs font-bold cursor-pointer shrink-0">
+            स्कोर रीसेट
+          </button>
+        </div>
+      </div>
+
+      <!-- Topics Grid -->
+      <div id="topics-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+    </section>
+
+    <!-- ================= SCREEN 2: OFFICIAL CBT SETUP & INSTRUCTIONS ================= -->
+    <section id="screen-setup" class="hidden max-w-4xl mx-auto">
+      <div class="bg-white rounded-2xl shadow-lg border border-slate-200 overflow-hidden">
+        <div class="bg-slate-900 text-white p-6 flex items-center justify-between gap-4 border-b border-slate-800">
+          <div class="flex items-center gap-4">
+            <div id="setup-icon" class="w-12 h-12 rounded-xl bg-white/10 border border-white/20 text-2xl flex items-center justify-center shrink-0">
+              🧬
+            </div>
+            <div>
+              <span id="setup-tag" class="text-[11px] font-bold uppercase tracking-wider text-indigo-300">मॉड्यूल निर्देश</span>
+              <h2 id="setup-title" class="text-lg sm:text-2xl font-extrabold mt-0.5">टॉपिक का नाम</h2>
+              <p id="setup-desc" class="text-xs text-slate-300 mt-0.5">विवरण</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="p-6 space-y-6">
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
+            <div class="bg-slate-50 p-3.5 rounded-xl border border-slate-200">
+              <span class="text-[11px] text-slate-500 block font-bold uppercase">कुल प्रश्न</span>
+              <span id="setup-qs-stat" class="text-xl font-extrabold text-slate-900 mt-0.5 block">55 Qs</span>
+            </div>
+            <div class="bg-slate-50 p-3.5 rounded-xl border border-slate-200">
+              <span class="text-[11px] text-slate-500 block font-bold uppercase">अधिकतम अंक</span>
+              <span id="setup-marks-stat" class="text-xl font-extrabold text-indigo-700 mt-0.5 block">55</span>
+            </div>
+            <div class="bg-slate-50 p-3.5 rounded-xl border border-slate-200">
+              <span class="text-[11px] text-slate-500 block font-bold uppercase">नेगेटिव मार्किंग</span>
+              <span class="text-xl font-extrabold text-emerald-600 mt-0.5 block">0.00</span>
+            </div>
+            <div class="bg-slate-50 p-3.5 rounded-xl border border-slate-200">
+              <span class="text-[11px] text-slate-500 block font-bold uppercase">परीक्षा माध्यम</span>
+              <span class="text-xl font-extrabold text-slate-900 mt-0.5 block">हिंदी</span>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-5 border-y border-slate-200 py-5">
+            <!-- Mode -->
+            <div class="space-y-3">
+              <label class="block text-xs font-extrabold uppercase tracking-wider text-slate-500">1. परीक्षण मोड चुनें</label>
+              <label id="card-mode-exam" class="flex items-start gap-3 p-4 rounded-xl border-2 border-indigo-600 bg-indigo-50 cursor-pointer">
+                <input type="radio" name="quiz-mode" value="exam" checked onchange="syncModeCards()" class="mt-1 accent-indigo-600" />
+                <div>
+                  <span class="block font-extrabold text-sm text-slate-900">परीक्षा मोड (Timed CBT Mode)</span>
+                  <span class="block text-xs text-slate-600 mt-0.5">वास्तविक ऑनलाइन परीक्षा अनुभव। उत्तर कुंजी व व्याख्या सबमिट के बाद दिखेंगे।</span>
+                </div>
+              </label>
+              <label id="card-mode-practice" class="flex items-start gap-3 p-4 rounded-xl border-2 border-slate-200 bg-white cursor-pointer">
+                <input type="radio" name="quiz-mode" value="practice" onchange="syncModeCards()" class="mt-1 accent-indigo-600" />
+                <div>
+                  <span class="block font-extrabold text-sm text-slate-900">अभ्यास मोड (Instant Practice Mode)</span>
+                  <span class="block text-xs text-slate-600 mt-0.5">विकल्प चुनते ही तुरंत सही/गलत परिणाम और विस्तृत हिंदी व्याख्या देखें।</span>
+                </div>
+              </label>
+            </div>
+
+            <!-- Timer & Question Count -->
+            <div class="space-y-3 bg-slate-50 p-4 rounded-xl border border-slate-200">
+              <label class="block text-xs font-extrabold uppercase tracking-wider text-slate-500">2. प्रश्न सेट एवं समयावधि</label>
+              <div class="space-y-2.5">
+                <select id="setup-range" onchange="updateSetupStats()" class="w-full bg-white border border-slate-300 rounded-lg p-2.5 text-sm font-bold text-slate-800 focus:outline-none focus:ring-2 focus:ring-indigo-500">
+                  <option value="all" selected>सभी प्रश्न (Complete Bank)</option>
+                  <option value="50">प्रथम 50 प्रश्न (50 PYQs)</option>
+                  <option value="25">त्वरित 25 प्रश्न (25 PYQs)</option>
+                </select>
+                <select id="setup-timer" class="w-full bg-white border border-slate-300 rounded-lg p-2.5 text-sm font-bold text-slate-800 focus:outline-none focus:ring-2 focus:ring-indigo-500">
+                  <option value="45" selected>45 मिनट (अनुशंसित)</option>
+                  <option value="60">60 मिनट (1 Hour Standard)</option>
+                  <option value="90">90 मिनट (बड़े विषय सेट हेतु)</option>
+                  <option value="25">25 मिनट (Fast Pace)</option>
+                  <option value="0">बिना समय सीमा (No Time Limit)</option>
+                </select>
+              </div>
+              <p class="text-xs text-slate-500 font-medium pt-1">
+                नोट: प्रत्येक प्रयास में प्रश्नों के विकल्प स्वतः शफल (Shuffle) होते हैं।
+              </p>
+            </div>
+          </div>
+
+          <div class="flex flex-col sm:flex-row justify-between items-center gap-3">
+            <button type="button" onclick="goHomeNow()" class="w-full sm:w-auto px-5 py-2.5 rounded-xl border border-slate-300 font-bold text-sm text-slate-700 hover:bg-slate-100 cursor-pointer">
+              ← डैशबोर्ड पर लौटें
+            </button>
+            <button type="button" onclick="launchTopicTest()" class="w-full sm:w-auto px-8 py-3 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-extrabold text-sm shadow-md cursor-pointer">
+              मॉक टेस्ट प्रारंभ करें →
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SCREEN 3: PROFESSIONAL CBT EXAM WORKSPACE ================= -->
+    <section id="screen-exam" class="hidden space-y-4">
+      <!-- Top Exam Bar -->
+      <div class="bg-white rounded-xl border border-slate-200 shadow-2xs p-3 sm:px-5 flex flex-col md:flex-row items-center justify-between gap-3 sticky top-16 z-30">
+        <div class="flex items-center justify-between w-full md:w-auto gap-3">
+          <div>
+            <h2 id="exam-title" class="font-extrabold text-sm sm:text-base text-slate-900 leading-tight">टॉपिक</h2>
+            <div class="text-xs text-slate-500 font-semibold flex items-center gap-2 mt-0.5">
+              <span id="exam-mode-pill" class="px-2 py-0.5 rounded bg-indigo-50 text-indigo-700 font-bold">परीक्षा मोड</span>
+              <span>•</span>
+              <span id="exam-total-pill">55 प्रश्न</span>
+            </div>
+          </div>
+          <button type="button" onclick="toggleMobilePalette()" class="md:hidden px-3 py-1.5 rounded-lg bg-slate-100 border border-slate-300 text-slate-800 text-xs font-bold cursor-pointer">
+            प्रश्न पैलेट
+          </button>
+        </div>
+
+        <div class="flex items-center gap-2 sm:gap-3 w-full md:w-auto justify-between md:justify-end border-t md:border-t-0 pt-2 md:pt-0 border-slate-100">
+          <div id="prac-live-bar" class="hidden items-center gap-1.5 text-xs font-extrabold">
+            <span class="px-2.5 py-1 rounded-md bg-emerald-100 text-emerald-800">सही: <span id="prac-ok">0</span></span>
+            <span class="px-2.5 py-1 rounded-md bg-rose-100 text-rose-800">गलत: <span id="prac-no">0</span></span>
+          </div>
+
+          <div class="px-3.5 py-1.5 rounded-lg bg-slate-100 border border-slate-200 flex items-center gap-2">
+            <svg class="w-4 h-4 text-indigo-600" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6h4.5m4.5 0a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+            <span id="timer-display" class="font-mono font-extrabold text-slate-900 text-sm sm:text-base">45:00</span>
+          </div>
+
+          <button id="pause-btn" type="button" onclick="togglePause()" class="px-3 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 border border-slate-200 text-slate-700 font-bold text-xs cursor-pointer">
+            ⏸ रोकें
+          </button>
+
+          <button type="button" onclick="openSubmitModal()" class="px-4 py-1.5 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white font-extrabold text-xs sm:text-sm shadow-xs cursor-pointer">
+            सबमिट टेस्ट
+          </button>
+        </div>
+      </div>
+
+      <!-- Main CBT Workspace -->
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-5 items-start">
+        <div class="md:col-span-8 bg-white rounded-2xl shadow-2xs border border-slate-200 p-4 sm:p-6 space-y-5">
+          <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-100 pb-3">
+            <div class="flex items-center gap-2 flex-wrap">
+              <span id="q-num-badge" class="px-3 py-1 rounded-lg bg-slate-900 text-white font-extrabold text-xs">प्रश्न 1 / 55</span>
+              <span id="q-exam-tag" class="px-2.5 py-1 rounded-lg bg-amber-50 text-amber-800 border border-amber-200 font-bold text-xs">MPESB / SSC PYQ</span>
+            </div>
+            <span class="text-xs font-bold text-emerald-700 bg-emerald-50 border border-emerald-200 px-2.5 py-0.5 rounded-md">+1.0 अंक | -0.0</span>
+          </div>
+
+          <div class="bg-slate-50 p-4 sm:p-5 rounded-xl border border-slate-200">
+            <h3 id="q-text" class="text-base sm:text-lg font-bold text-slate-900 leading-relaxed whitespace-pre-line">
+              प्रश्न लोड हो रहा है...
+            </h3>
+          </div>
+
+          <div id="options-wrap" class="space-y-2.5"></div>
+
+          <div id="prac-exp-box" class="hidden p-4 rounded-xl border border-indigo-200 bg-indigo-50 space-y-1">
+            <p id="prac-exp-status" class="font-extrabold text-sm"></p>
+            <p id="prac-exp-body" class="text-xs sm:text-sm text-slate-700 leading-relaxed whitespace-pre-line"></p>
+          </div>
+
+          <div class="pt-4 border-t border-slate-100 flex flex-wrap items-center justify-between gap-2">
+            <div class="flex items-center gap-2">
+              <button id="btn-prev" type="button" onclick="prevQ()" class="px-4 py-2 rounded-lg border border-slate-300 text-xs sm:text-sm font-bold text-slate-700 hover:bg-slate-100 disabled:opacity-40 cursor-pointer">
+                ← पिछला
+              </button>
+              <button id="btn-next" type="button" onclick="nextQ()" class="px-5 py-2 rounded-lg bg-indigo-600 hover:bg-indigo-700 text-white text-xs sm:text-sm font-extrabold shadow-xs cursor-pointer">
+                सेव व अगला →
+              </button>
+            </div>
+            <div class="flex items-center gap-2">
+              <button id="btn-review" type="button" onclick="toggleReview()" class="px-3 py-2 rounded-lg border border-purple-200 bg-purple-50 text-purple-700 text-xs font-bold cursor-pointer">
+                ★ रिव्यू मार्क
+              </button>
+              <button type="button" onclick="clearAns()" class="px-3 py-2 rounded-lg border border-slate-200 bg-slate-50 text-slate-600 text-xs font-bold cursor-pointer">
+                साफ़ करें
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Professional Question Palette Sidebar -->
+        <aside class="hidden md:block md:col-span-4 bg-white rounded-2xl shadow-2xs border border-slate-200 p-4 sticky top-36 space-y-4">
+          <div class="flex items-center justify-between border-b border-slate-100 pb-2.5">
+            <h4 class="font-extrabold text-slate-900 text-sm">प्रश्न पैलेट (Palette)</h4>
+            <span id="palette-stat" class="text-xs font-mono font-bold bg-indigo-50 text-indigo-700 px-2.5 py-0.5 rounded-md">0/55</span>
+          </div>
+
+          <div class="grid grid-cols-2 gap-2 text-[11px] font-semibold bg-slate-50 p-3 rounded-xl border border-slate-200">
+            <div class="flex items-center gap-1.5"><span class="w-3 h-3 rounded-sm bg-emerald-500"></span> उत्तर दिया</div>
+            <div class="flex items-center gap-1.5"><span class="w-3 h-3 rounded-sm bg-slate-300"></span> अनुत्तरित</div>
+            <div class="flex items-center gap-1.5"><span class="w-3 h-3 rounded-sm bg-purple-600"></span> रिव्यू मार्क</div>
+            <div class="flex items-center gap-1.5"><span class="w-3 h-3 rounded-sm bg-indigo-600"></span> उत्तर + रिव्यू</div>
+          </div>
+
+          <div id="desktop-palette" class="grid grid-cols-5 gap-1.5 max-h-[380px] overflow-y-auto p-1"></div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ================= SCREEN 4: EXECUTIVE RESULT SCORECARD ================= -->
+    <section id="screen-result" class="hidden max-w-5xl mx-auto space-y-6">
+      <div class="bg-white rounded-2xl shadow-lg border border-slate-200 overflow-hidden">
+        <div class="bg-gradient-to-r from-slate-900 via-indigo-950 to-slate-900 bg-grid-subtle text-white p-6 sm:p-8 text-center space-y-3">
+          <span id="res-perf-badge" class="inline-block px-4 py-1 rounded-full bg-amber-400 text-slate-950 font-extrabold text-xs shadow">
+            उत्कृष्ट प्रदर्शन 🏆
+          </span>
+          <h2 class="text-4xl sm:text-5xl font-black tracking-tight">
+            <span id="res-score">0</span> <span id="res-total" class="text-xl font-medium text-slate-400">/ 55</span>
+          </h2>
+          <p id="res-title-sub" class="text-xs sm:text-sm text-indigo-200 font-semibold"></p>
+          <p class="text-xs text-slate-300 font-semibold">अभ्यर्थी: Rahul (ID: 9399866818)</p>
+
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-4 max-w-3xl mx-auto text-left">
+            <div class="bg-white/10 p-3.5 rounded-xl border border-white/15">
+              <span class="text-[11px] text-slate-300 block font-semibold">सटीकता (Accuracy)</span>
+              <span id="res-acc" class="text-xl font-extrabold text-amber-300">0%</span>
+            </div>
+            <div class="bg-white/10 p-3.5 rounded-xl border border-white/15">
+              <span class="text-[11px] text-slate-300 block font-semibold">सही उत्तर</span>
+              <span id="res-corr" class="text-xl font-extrabold text-emerald-400">0</span>
+            </div>
+            <div class="bg-white/10 p-3.5 rounded-xl border border-white/15">
+              <span class="text-[11px] text-slate-300 block font-semibold">गलत उत्तर</span>
+              <span id="res-wrong" class="text-xl font-extrabold text-rose-400">0</span>
+            </div>
+            <div class="bg-white/10 p-3.5 rounded-xl border border-white/15">
+              <span class="text-[11px] text-slate-300 block font-semibold">छोड़े गए</span>
+              <span id="res-skip" class="text-xl font-extrabold text-slate-200">0</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="p-4 bg-slate-50 border-t border-slate-200 flex flex-wrap items-center justify-between gap-3">
+          <button type="button" onclick="goHomeNow()" class="px-5 py-2.5 rounded-xl bg-slate-800 hover:bg-slate-900 text-white font-bold text-sm cursor-pointer">
+            ← डैशबोर्ड पर लौटें
+          </button>
+          <div class="flex flex-wrap gap-2">
+            <button id="btn-retry-wrong" type="button" onclick="retryWrongOnly()" class="hidden px-5 py-2.5 rounded-xl bg-rose-600 hover:bg-rose-700 text-white font-bold text-sm shadow-xs cursor-pointer">
+              गलत प्रश्नों का पुनः अभ्यास
+            </button>
+            <button type="button" onclick="retrySameTest()" class="px-6 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-extrabold text-sm shadow-xs cursor-pointer">
+              पुनः प्रयास करें
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="bg-white rounded-2xl shadow-2xs border border-slate-200 p-5 sm:p-6 space-y-5">
+        <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 border-b border-slate-200 pb-4">
+          <div>
+            <h3 class="text-lg font-extrabold text-slate-900">उत्तर कुंजी एवं विस्तृत हिंदी व्याख्या</h3>
+            <p class="text-xs text-slate-500">सभी प्रश्नों के सही उत्तर और परीक्षा-वार व्याख्या की समीक्षा करें</p>
+          </div>
+          <div class="flex flex-wrap gap-1.5 text-xs font-bold">
+            <button id="flt-all" type="button" onclick="filterSolutions('all')" class="sol-flt px-3 py-1.5 rounded-lg bg-indigo-600 text-white cursor-pointer">सभी</button>
+            <button id="flt-correct" type="button" onclick="filterSolutions('correct')" class="sol-flt px-3 py-1.5 rounded-lg bg-slate-100 text-slate-700 cursor-pointer">सही</button>
+            <button id="flt-wrong" type="button" onclick="filterSolutions('wrong')" class="sol-flt px-3 py-1.5 rounded-lg bg-slate-100 text-slate-700 cursor-pointer">गलत</button>
+            <button id="flt-skipped" type="button" onclick="filterSolutions('skipped')" class="sol-flt px-3 py-1.5 rounded-lg bg-slate-100 text-slate-700 cursor-pointer">छोड़े गए</button>
+          </div>
+        </div>
+
+        <div id="solutions-list" class="space-y-4"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="mt-auto border-t border-slate-200 bg-white py-4 text-center text-xs text-slate-500 font-medium">
+    MPESB प्रोफेशनल CBT पोर्टल • जीव विज्ञान (11 अध्याय × 55 PYQs) + सामान्य विज्ञान विषय-वार (500 PYQs) = 1,105 अद्वितीय प्रश्न
+  </footer>
+
+  <!-- ==================== MODALS ==================== -->
+  <div id="modal-pause" class="hidden fixed inset-0 z-50 bg-slate-950/75 backdrop-blur-xs flex items-center justify-center p-4">
+    <div class="bg-white rounded-2xl shadow-2xl p-6 max-w-md w-full text-center space-y-4 border border-slate-200">
+      <div class="w-14 h-14 mx-auto rounded-2xl bg-amber-100 text-amber-600 text-2xl flex items-center justify-center font-bold">⏸</div>
+      <h3 class="text-lg font-extrabold text-slate-900">परीक्षण रोका गया है (Paused)</h3>
+      <p class="text-xs sm:text-sm text-slate-600">टाइमर रोक दिया गया है और प्रश्न सामग्री सुरक्षित रूप से छिपा दी गई है।</p>
+      <button type="button" onclick="togglePause()" class="w-full py-3 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-extrabold cursor-pointer">
+        परीक्षण जारी रखें (Resume)
+      </button>
+    </div>
+  </div>
+
+  <div id="modal-submit" class="hidden fixed inset-0 z-50 bg-slate-950/70 backdrop-blur-xs flex items-center justify-center p-4">
+    <div class="bg-white rounded-2xl shadow-2xl p-6 max-w-md w-full space-y-4 border border-slate-200">
+      <h3 class="text-lg font-extrabold text-slate-900 border-b border-slate-200 pb-2">क्या आप टेस्ट सबमिट करना चाहते हैं?</h3>
+      <div class="bg-slate-50 p-4 rounded-xl border border-slate-200 space-y-2 text-sm font-semibold">
+        <div class="flex justify-between"><span>उत्तर दिए गए:</span><span id="sub-ans" class="text-emerald-600 font-extrabold">0</span></div>
+        <div class="flex justify-between"><span>अनुत्तरित (Skipped):</span><span id="sub-skip" class="text-rose-600 font-extrabold">0</span></div>
+        <div class="flex justify-between"><span>रिव्यू मार्क:</span><span id="sub-rev" class="text-purple-600 font-extrabold">0</span></div>
+      </div>
+      <div class="flex justify-end gap-2.5">
+        <button type="button" onclick="closeSubmitModal()" class="px-4 py-2 rounded-lg border border-slate-300 text-sm font-bold text-slate-700 cursor-pointer">वापस जाएँ</button>
+        <button type="button" onclick="finalizeTest()" class="px-5 py-2 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-extrabold cursor-pointer">हाँ, सबमिट करें</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="modal-confirm" class="hidden fixed inset-0 z-50 bg-slate-950/70 backdrop-blur-xs flex items-center justify-center p-4">
+    <div class="bg-white rounded-2xl shadow-2xl p-6 max-w-md w-full space-y-4 border border-slate-200">
+      <h3 id="confirm-title" class="text-lg font-extrabold text-slate-900 border-b border-slate-200 pb-2">पुष्टि करें</h3>
+      <p id="confirm-msg" class="text-xs sm:text-sm text-slate-600 leading-relaxed"></p>
+      <div class="flex justify-end gap-2.5">
+        <button type="button" onclick="closeConfirmModal()" class="px-4 py-2 rounded-lg border border-slate-300 text-sm font-bold text-slate-700 cursor-pointer">रद्द करें</button>
+        <button id="confirm-ok" type="button" onclick="runPendingConfirm()" class="px-5 py-2 rounded-lg bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-extrabold cursor-pointer">हाँ, आगे बढ़ें</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="mobile-drawer" class="hidden fixed inset-0 z-50 bg-slate-950/60 flex justify-end md:hidden">
+    <div class="bg-white w-80 max-w-[85vw] h-full p-4 flex flex-col justify-between">
+      <div class="overflow-y-auto">
+        <div class="flex items-center justify-between border-b pb-3 mb-3">
+          <h4 class="font-extrabold text-slate-900 text-sm">प्रश्न पैलेट</h4>
+          <button type="button" onclick="toggleMobilePalette()" class="px-2 py-1 rounded-lg bg-slate-100 font-bold text-slate-600 cursor-pointer">✕</button>
+        </div>
+        <div id="mobile-palette" class="grid grid-cols-5 gap-1.5"></div>
+      </div>
+      <button type="button" onclick="toggleMobilePalette()" class="mt-4 w-full py-2.5 rounded-xl bg-slate-900 text-white font-bold text-xs cursor-pointer">बंद करें</button>
+    </div>
+  </div>
+
+  <div id="toast" class="hidden fixed bottom-5 right-5 z-50 bg-slate-900 text-white px-5 py-3 rounded-xl shadow-2xl text-xs sm:text-sm font-bold border border-white/15"></div>
+
+  <!-- ==================== 1,105+ UNIQUE HINDI BIOLOGY & GENERAL SCIENCE PYQ ENGINE ==================== -->
+  <script>
+    /* ==================== 14 MODULES: BIOLOGY (1-11) + GENERAL SCIENCE SUBJECT-WISE (12-14) ==================== */
+    const TOPICS = [
+      // BIOLOGY 1-11 (55 PYQs each = 605 PYQs)
+      { id: 1, cat: 'bio', target: 55, icon: '🔬', title: 'कोशिका विज्ञान एवं ऊतक', eng: 'Cell Biology & Tissues', tag: 'माइटोकॉन्ड्रिया, लाइसोसोम, पादप-जंतु ऊतक' },
+      { id: 2, cat: 'bio', target: 55, icon: '🌿', title: 'जीवों का वर्गीकरण एवं पादप जगत', eng: 'Classification & Plant Kingdom', tag: 'पाँच जगत, शैवाल, ब्रायोफाइटा, आवृतबीजी' },
+      { id: 3, cat: 'bio', target: 55, icon: '🦋', title: 'जंतु जगत एवं जैव विकास', eng: 'Animal Kingdom & Evolution', tag: 'कशेरुकी, अकशेरुकी, डार्विनवाद, लैमार्कवाद' },
+      { id: 4, cat: 'bio', target: 55, icon: '🍎', title: 'मानव पाचन तंत्र, पोषण एवं विटामिन', eng: 'Digestive System, Nutrition & Vitamins', tag: 'एंजाइम, विटामिन, खनिज, कार्बोहाइड्रेट' },
+      { id: 5, cat: 'bio', target: 55, icon: '❤️', title: 'रक्त परिसंचरण एवं श्वसन तंत्र', eng: 'Circulatory & Respiratory System', tag: 'RBC/WBC, रक्त समूह, हृदय, फेफड़े' },
+      { id: 6, cat: 'bio', target: 55, icon: '🧠', title: 'तंत्रिका, उत्सर्जन एवं कंकाल तंत्र', eng: 'Nervous, Excretory & Skeletal System', tag: 'मस्तिष्क, नेफ्रॉन, 206 हड्डियाँ, जोड़' },
+      { id: 7, cat: 'bio', target: 55, icon: '⚗️', title: 'अंतःस्रावी तंत्र, हार्मोन एवं प्रजनन', eng: 'Endocrine System, Hormones & Reproduction', tag: 'पीयूष ग्रंथि, थायरॉइड, इंसुलिन, एड्रेनालिन' },
+      { id: 8, cat: 'bio', target: 55, icon: '🩺', title: 'मानव रोग, टीकाकरण एवं प्रतिरक्षा', eng: 'Human Diseases, Vaccines & Immunity', tag: 'जीवाणु, विषाणु, प्रोटोजोआ, कवक रोग व टीके' },
+      { id: 9, cat: 'bio', target: 55, icon: '🧬', title: 'आनुवंशिकी, DNA/RNA एवं जैव प्रौद्योगिकी', eng: 'Genetics, DNA/RNA & Biotechnology', tag: 'मेंडल के नियम, गुणसूत्र, क्लोनिंग, CRISPR' },
+      { id: 10, cat: 'bio', target: 55, icon: '🌱', title: 'पादप कार्यिकी: प्रकाश संश्लेषण, हार्मोन व रोग', eng: 'Plant Physiology & Diseases', tag: 'क्लोरोफिल, जाइलम-फ्लोएम, ऑक्सिन, पादप रोग' },
+      { id: 11, cat: 'bio', target: 55, icon: '🌳', title: 'पारिस्थितिकी, जैव विविधता एवं शाखाएँ', eng: 'Ecology, Biodiversity & Branches', tag: 'खाद्य श्रृंखला, जनक, जीवविज्ञान की शाखाएँ' },
+
+      // GENERAL SCIENCE SUBJECT-WISE (180 + 180 + 140 = 500 PYQs)
+      { id: 12, cat: 'gs', target: 180, icon: '⚛️', title: 'भौतिक विज्ञान (Physics — संपूर्ण 180 PYQs)', eng: 'General Science: Physics', tag: 'मात्रक, गति, प्रकाश, विद्युत, ऊष्मा, ध्वनि, यंत्र' },
+      { id: 13, cat: 'gs', target: 180, icon: '🧪', title: 'रसायन विज्ञान (Chemistry — संपूर्ण 180 PYQs)', eng: 'General Science: Chemistry', tag: 'परमाणु, अम्ल-क्षार, धातु-अधातु, रासायनिक सूत्र, pH' },
+      { id: 14, cat: 'gs', target: 140, icon: '🚀', title: 'पर्यावरण, अंतरिक्ष एवं विज्ञान-प्रौद्योगिकी (140 PYQs)', eng: 'General Science: Environment & Sci-Tech', tag: 'ISRO, ग्रीनहाउस, प्रदूषण, रक्षा तकनीक, कृषि' }
+    ];
+
+    const PYQ_BANK = {};
+    const GLOBAL_SEEN_STEMS = new Set();
+
+    (function buildSciencePYQBank() {
+      function shuffleArr(arr) {
+        const a = arr.slice();
+        for (let i = a.length - 1; i > 0; i--) {
+          const j = Math.floor(Math.random() * (i + 1));
+          const t = a[i]; a[i] = a[j]; a[j] = t;
+        }
+        return a;
+      }
+
+      function uniqueOpts(ans, pool) {
+        const res = [String(ans)];
+        for (const p of pool) {
+          const s = String(p);
+          if (!res.includes(s)) res.push(s);
+          if (res.length === 4) break;
+        }
+        return res;
+      }
+
+      function addItems(topicId, items) {
+        const tMeta = TOPICS.find(t => t.id === topicId);
+        const cap = tMeta ? tMeta.target : 55;
+        if (!PYQ_BANK[topicId]) PYQ_BANK[topicId] = [];
+        for (const raw of items) {
+          if (PYQ_BANK[topicId].length >= cap) break;
+          const obj = Array.isArray(raw)
+            ? { q: raw[0], opts: raw[1], ans: raw[2], exp: raw[3], tag: raw[4] || 'MPESB / SSC PYQ' }
+            : raw;
+          const key = obj.q.trim().toLowerCase();
+          if (!GLOBAL_SEEN_STEMS.has(key) && obj.opts.length === 4) {
+            GLOBAL_SEEN_STEMS.add(key);
+            PYQ_BANK[topicId].push(obj);
+          }
+        }
+      }
+
+      function expandFacts(topicId, facts, qFwd, expFwd, qRev, expRev, defaultTag) {
+        const out = [];
+        const allVals = [...new Set(facts.map(f => f[1]))];
+        const allKeys = [...new Set(facts.map(f => f[0]))];
+        facts.forEach(([k, v, cExp, cTag]) => {
+          const tag = cTag || defaultTag;
+          const d1 = shuffleArr(allVals.filter(x => x !== v)).slice(0, 3);
+          if (d1.length === 3) {
+            out.push({ q: qFwd(k, v), opts: uniqueOpts(v, d1), ans: 0, exp: cExp || expFwd(k, v), tag });
+          }
+          if (qRev) {
+            const matching = facts.filter(f => f[1] === v).map(f => f[0]);
+            const d2 = shuffleArr(allKeys.filter(x => !matching.includes(x))).slice(0, 3);
+            if (d2.length === 3) {
+              out.push({ q: qRev(k, v), opts: uniqueOpts(k, d2), ans: 0, exp: cExp || (expRev ? expRev(k, v) : expFwd(k, v)), tag });
+            }
+          }
+        });
+        addItems(topicId, out);
+      }
+
+      /* ==================== TOPIC 1: कोशिका विज्ञान एवं ऊतक (55 PYQs) ==================== */
+      addItems(1, [
+        ["कोशिका (Cell) की खोज 1665 में किस वैज्ञानिक ने कॉर्क के पतले टुकड़े में की थी?", ["रॉबर्ट हुक (Robert Hooke)", "एंटनी वॉन ल्यूवेनहॉक", "रॉबर्ट ब्राउन", "श्लाइडेन एवं श्वान"], 0, "रॉबर्ट हुक ने 1665 में मृत कोशिका की खोज की और 'माइक्रोग्राफिया' पुस्तक में वर्णन किया।", "MP पुलिस PYQ"],
+        ["जीवित कोशिका (Living Cell) की खोज 1674 में सर्वप्रथम किसने की थी?", ["एंटनी वॉन ल्यूवेनहॉक", "रॉबर्ट हुक", "रुडोल्फ विर्चो", "कैमिलो गॉल्जी"], 0, "ल्यूवेनहॉक ने 1674 में तालाब के जल में सर्वप्रथम जीवित कोशिका (जीवाणु) की खोज की।", "MPSI PYQ"],
+        ["किस कोशिकांग को 'कोशिका का ऊर्जा गृह' (Powerhouse of the Cell) कहा जाता है?", ["माइटोकॉन्ड्रिया (Mitochondria)", "राइबोसोम", "लाइसोसोम", "गॉल्जीकाय"], 0, "माइटोकॉन्ड्रिया में कोशिकीय श्वसन द्वारा ATP के रूप में ऊर्जा संचित होती है।", "MPESB Group-2 PYQ"],
+        ["किस कोशिकांग को 'आत्महत्या की थैली' (Suicidal Bag of Cell) कहा जाता है?", ["लाइसोसोम (Lysosome)", "राइबोसोम", "हरितलवक", "केंद्रक"], 0, "लाइसोसोम में शक्तिशाली जल-अपघटनी एंजाइम होते हैं जो क्षतिग्रस्त कोशिका को स्वयं पचा लेते हैं।", "MP पुलिस PYQ"],
+        ["कोशिका की 'प्रोटीन फैक्ट्री' (Protein Factory) किसे कहा जाता है?", ["राइबोसोम (Ribosome — पैलेडे कण)", "माइटोकॉन्ड्रिया", "रिक्तिका", "तारककाय"], 0, "राइबोसोम (खोज: जॉर्ज पैलेडे) कोशिका में प्रोटीन संश्लेषण का मुख्य स्थल है।", "SSC / Railway PYQ"],
+        ["पादप कोशिका की कोशिका भित्ति (Cell Wall) मुख्य रूप से किसकी बनी होती है?", ["सेल्यूलोज (Cellulose)", "काइटिन", "पेप्टिडोग्लाइकन", "प्रोटीन व वसा"], 0, "पादप कोशिका भित्ति सेल्यूलोज की, कवक की काइटिन की तथा जीवाणु की पेप्टिडोग्लाइकन की बनी होती है।", "MP वनरक्षक PYQ"],
+        ["कोशिका का 'यातायात प्रबंधक' (Traffic Police) किस कोशिकांग को कहा जाता है?", ["गॉल्जीकाय (Golgi Body)", "अंतःप्रद्रव्यी जालिका", "लाइसोसोम", "परॉक्सीसोम"], 0, "कैमिलो गॉल्जी द्वारा खोजा गया गॉल्जीकाय प्रोटीन व लिपिड की पैकेजिंग और परिवहन करता है।", "MP पुलिस PYQ"],
+        ["केन्द्रक (Nucleus) के अलावा किन दो कोशिकांगों में अपना स्वयं का DNA होता है?", ["माइटोकॉन्ड्रिया और लवक (Plastid/क्लोरोप्लास्ट)", "लाइसोसोम और राइबोसोम", "गॉल्जीकाय और तारककाय", "रिक्तिका और कोशिका भित्ति"], 0, "माइटोकॉन्ड्रिया और क्लोरोप्लास्ट अर्ध-स्वायत्त (Semi-autonomous) कोशिकांग हैं जिनमें स्वयं का DNA होता है।", "MPSI PYQ"],
+        ["किस वैज्ञानिक ने कहा था 'ओम्निस सेलुला-ई-सेलुला' (नई कोशिकाएँ पूर्ववर्ती कोशिकाओं से बनती हैं)?", ["रुडोल्फ विर्चो (Rudolf Virchow, 1855)", "रॉबर्ट ब्राउन", "पुरकिंजे", "अल्टमैन"], 0, "रुडोल्फ विर्चो ने आधुनिक कोशिका सिद्धांत को पूर्ण किया।", "MPESB PYQ"],
+        ["संसार की सबसे छोटी ज्ञात जीवित कोशिका कौन-सी है?", ["माइकोप्लाज्मा (Mycoplasma / PPLO)", "शुतुरमुर्ग का अंडा", "तंत्रिका कोशिका", "अमीबा"], 0, "माइकोप्लाज्मा सबसे छोटी तथा शुतुरमुर्ग का अंडा सबसे बड़ी कोशिका है; मानव में तंत्रिका कोशिका सबसे लंबी है।", "MP पुलिस PYQ"],
+        ["अर्धसूत्री विभाजन (Meiosis) के परिणामस्वरूप एक जनक कोशिका से कितनी संतति कोशिकाएँ बनती हैं?", ["4 अगुणित (Haploid) कोशिकाएँ", "2 द्विगुणित कोशिकाएँ", "8 कोशिकाएँ", "1 कोशिका"], 0, "समसूत्री (Mitosis) से 2 समान द्विगुणित तथा अर्धसूत्री (Meiosis) से 4 अगुणित जनन कोशिकाएँ बनती हैं।", "MP जेल प्रहरी PYQ"]
+      ]);
+      expandFacts(1, [
+        ["केंद्रक (Nucleus) की खोज (1831)", "रॉबर्ट ब्राउन"],
+        ["जीवद्रव्य (Protoplasm) नामकरण", "जे.ई. पुरकिंजे (जीवन का भौतिक आधार — हक्सले)"],
+        ["कोशिका सिद्धांत (1838-39)", "एम. श्लाइडेन और टी. श्वान"],
+        ["कोशिका झिल्ली (प्लाज्मा मेम्ब्रेन) का फ्लूइड मोज़ेक मॉडल", "सिंगर और निकोलसन (फॉस्फोलिपिड + प्रोटीन)"],
+        ["प्रोकैरियोटिक कोशिका का राइबोसोम प्रकार", "70S राइबोसोम (केन्द्रक झिल्ली अनुपस्थित)"],
+        ["यूकैरियोटिक कोशिका का राइबोसोम प्रकार", "80S राइबोसोम (स्पष्ट केन्द्रक उपस्थित)"],
+        ["लाइसोसोम की खोजकर्ता वैज्ञानिक", "क्रिश्चियन डी डुवे (1955)"],
+        ["माइटोकॉन्ड्रिया का नामकरण", "कार्ल बेंडा (खोज: अल्टमैन/कोलिकर)"],
+        ["अंतःप्रद्रव्यी जालिका (ER) के दो प्रकार", "खुरदरी ER (प्रोटीन) व चिकनी ER (लिपिड/वसा निर्माण)"],
+        ["पादप कोशिका का 'रसोईघर' (Kitchen of Cell)", "हरितलवक (Chloroplast)"],
+        ["टमाटर का लाल रंग किस लवक/वर्णक के कारण", "लाइकोपीन (क्रोमोप्लास्ट)"],
+        ["गाजर का नारंगी रंग किस वर्णक के कारण", "कैरोटीन"],
+        ["चुकंदर का गहरा लाल रंग किस वर्णक के कारण", "बीटानिन (Betanin)"],
+        ["अवर्णी लवक (Leucoplast) का मुख्य कार्य", "जड़ों व भूमिगत भागों में भोजन (स्टार्च/वसा) संग्रहण"],
+        ["केवल जंतु कोशिका में पाया जाने वाला विभाजन अंगक", "तारककाय (Centrosome — टी. बोवेरी)"],
+        ["पादप कोशिका में जल व रस संचय करने वाली थैली", "रिक्तिका (Vacuole — टोनोप्लास्ट झिल्ली)"],
+        ["ऊतकों के अध्ययन (Study of Tissues) की शाखा", "हिस्टोलॉजी (Histology / औतिकी)"],
+        ["पौधों में लंबाई बढ़ाने वाला विभज्योतक ऊतक", "शीर्षस्थ विभज्योतक (Apical Meristem)"],
+        ["पौधों में मोटाई (द्वितीयक वृद्धि) बढ़ाने वाला ऊतक", "पार्श्व विभज्योतक (Lateral Meristem / कैम्बियम)"],
+        ["पौधों को यांत्रिक कठोरता देने वाला मृत ऊतक", "दृढ़ोतक (Sclerenchyma — नारियल का रेशा)"],
+        ["पौधों को लचीलापन (Flexibility) देने वाला ऊतक", "स्थूलकोण ऊतक (Collenchyma)"],
+        ["मानव शरीर में रक्त किस प्रकार का ऊतक है", "तरल संयोजी ऊतक (Fluid Connective Tissue)"],
+        ["अस्थि को अस्थि (Bone to Bone) से जोड़ने वाला ऊतक", "स्नायु (Ligament)"],
+        ["अस्थि को मांसपेशी (Bone to Muscle) से जोड़ने वाला ऊतक", "कंडरा (Tendon)"],
+        ["त्वचा के नीचे वसा संचय करने वाला ऊतक", "वसा ऊतक (Adipose Tissue)"]
+      ], (k) => `कोशिका विज्ञान व ऊतक में '${k}' का सही उत्तर चुनें:`, (k, v) => `${k}: ${v}।`, (k, v) => `'${v}' निम्नलिखित में से किस कोशिकीय तथ्य से संबंधित है?`, (k, v) => `'${v}' का संबंध '${k}' से है।`, "जीव विज्ञान PYQ");
+
+      /* ==================== TOPIC 2: जीवों का वर्गीकरण एवं पादप जगत (55 PYQs) ==================== */
+      addItems(2, [
+        ["वर्गिकी का जनक (Father of Taxonomy) और द्विनाम पद्धति के प्रतिपादक कौन हैं?", ["कैरोलस लीनियस (Carolus Linnaeus)", "आर.एच. व्हिटेकर", "अरस्तू", "थियोफ्रेस्टस"], 0, "लीनियस ने 'सिस्टेमा नेचुरी' में द्विनाम नामकरण पद्धति (जैसे Homo sapiens) दी।", "MP पुलिस PYQ"],
+        ["जीवों का पाँच जगत वर्गीकरण (Five Kingdom Classification, 1969) किसने प्रस्तुत किया?", ["आर.एच. व्हिटेकर (R.H. Whittaker)", "कैरोलस लीनियस", "अर्नस्ट हेकेल", "कोपलैंड"], 0, "व्हिटेकर ने मोनेरा, प्रोटिस्टा, कवक, पादप और जंतु — 5 जगतों में जीवों को बाँटा।", "MPSI PYQ"],
+        ["पादप जगत का उभयचर (Amphibians of Plant Kingdom) किस समूह को कहा जाता है?", ["ब्रायोफाइटा (Bryophyta — मॉस, रिक्सिया)", "थैलोफाइटा", "टेरिडोफाइटा", "जिम्नोस्पर्म"], 0, "ब्रायोफाइटा भूमि पर उगते हैं लेकिन निषेचन हेतु जल पर निर्भर रहते हैं।", "MP वनरक्षक PYQ"],
+        ["कवक (Fungi) की कोशिका भित्ति किस जटिल शर्करा की बनी होती है?", ["काइटिन (Chitin)", "सेल्यूलोज", "स्टार्च", "लिग्निन"], 0, "कवक परपोषी होते हैं जिनकी कोशिका भित्ति काइटिन की बनी होती है और संचित भोजन ग्लाइकोजन होता है।", "MPESB PYQ"],
+        ["लाइकेन (Lichen) किन दो जीवों के बीच सहजीवी (Symbiotic) संबंध का उदाहरण है?", ["शैवाल (Algae) और कवक (Fungi)", "जीवाणु और विषाणु", "मॉस और फर्न", "प्रोटोजोआ और जीवाणु"], 0, "लाइकेन वायु प्रदूषण (SO2) के श्रेष्ठ प्राकृतिक सूचक (Bio-indicator) होते हैं।", "SSC / MP Police PYQ"],
+        ["किस पादप समूह में सर्वप्रथम संवहन ऊतक (जाइलम व फ्लोएम) विकसित हुए?", ["टेरिडोफाइटा (Pteridophyta — फर्न)", "थैलोफाइटा", "ब्रायोफाइटा", "शैवाल"], 0, "टेरिडोफाइटा प्रथम संवहनीय अपुष्पी पादप हैं जिनमें जड़, तना व पत्ती स्पष्ट होती हैं।", "MPSI PYQ"],
+        ["नग्न बीजी (Naked Seeded) पौधे किस पादप वर्ग के अंतर्गत आते हैं?", ["अनावृतबीजी (Gymnosperms — साइकस, पाइनस)", "आवृतबीजी (Angiosperms)", "ब्रायोफाइटा", "थैलोफाइटा"], 0, "जिम्नोस्पर्म में बीज फल के अंदर बंद नहीं होते (नग्न होते हैं); विश्व का सबसे ऊँचा वृक्ष सिकोया इसी वर्ग का है।", "MP जेल प्रहरी PYQ"],
+        ["अंतरिक्ष यात्री भोजन व ऑक्सीजन के स्रोत के रूप में किस एककोशिकीय शैवाल का उपयोग करते हैं?", ["क्लोरेला (Chlorella)", "स्पाइरोगायरा", "यूलोथ्रिक्स", "फ्यूकस"], 0, "क्लोरेला प्रोटीन से भरपूर होता है और प्रकाश संश्लेषण द्वारा ऑक्सीजन मुक्त करता है।", "Railway / MPESB PYQ"],
+        ["सजीव और निर्जीव के बीच की योजक कड़ी (Connecting Link) किसे माना जाता है?", ["विषाणु (Virus)", "जीवाणु", "अमीबा", "यीस्ट"], 0, "विषाणु मेजबान कोशिका के बाहर निर्जीव क्रिस्टल की तरह और भीतर सजीव की तरह गुणन करता है।", "MP पुलिस PYQ"],
+        ["लिटमस पेपर (Litmus Paper) किस जीव/पौधे से प्राप्त किया जाता है?", ["लाइकेन (रोसेला प्रजाति)", "लाल शैवाल", "फर्न", "कवक"], 0, "लिटमस एक प्राकृतिक अम्ल-क्षार सूचक है जो लाइकेन से प्राप्त होता है।", "MP आबकारी PYQ"]
+      ]);
+      expandFacts(2, [
+        ["मोनेरा जगत (Monera)", "एककोशिकीय प्रोकैरियोटिक जीव (जीवाणु, नील-हरित शैवाल/साइनोबैक्टीरिया)"],
+        ["प्रोटिस्टा जगत (Protista)", "एककोशिकीय यूकैरियोटिक जीव (अमीबा, पैरामीशियम, यूग्लीना)"],
+        ["यूग्लीना (Euglena)", "पादप और जंतु के बीच की योजक कड़ी (हरा प्रोटोजोआ)"],
+        ["यीस्ट (Yeast / खमीर)", "एककोशिकीय कवक जिसका उपयोग बेकरी व किण्वन (अल्कोहल) में होता है"],
+        ["पेनिसिलिन एंटीबायोटिक (1928) का स्रोत", "पेनिसिलियम नोटेटम नामक कवक (खोज: अलेक्जेंडर फ्लेमिंग)"],
+        ["आयोडीन प्राप्त करने वाला प्रमुख भूरा शैवाल", "लैमिनेरिया (Laminaria / केल्प)"],
+        ["अगर-अगर (Agar-Agar) प्राप्त करने वाला लाल शैवाल", "जेलिडियम व ग्रैसिलेरिया"],
+        ["चिलगोज़ा (Chilgoza) किस अनावृतबीजी से प्राप्त होता है", "पाइनस जिरार्डियाना (चीड़)"],
+        ["साबूदाना (Sago) किस अनावृतबीजी पौधे के तने के मंड से बनता है", "साइकस (Cycas)"],
+        ["जीवित जीवाश्म (Living Fossil) कहलाने वाला पादप", "जिन्को बाइलोबा व साइकस"],
+        ["विश्व का सबसे बड़ा पुष्प (Flower)", "रैफ्लेसिया अर्नोल्डी (परजीवी पौधा)"],
+        ["विश्व का सबसे छोटा पुष्प", "वुल्फिया (Wolffia)"],
+        ["एकबीजपत्री (Monocot) पौधों के उदाहरण", "गेहूँ, धान, मक्का, गन्ना, प्याज, केला, बाँस"],
+        ["द्विबीजपत्री (Dicot) पौधों के उदाहरण", "चना, मटर, आम, सरसों, मूँगफली, गुलाब"],
+        ["वर्गीकरण की सबसे छोटी मूलभूत इकाई", "जाति (Species)"],
+        ["मानव का वैज्ञानिक नाम", "होमो सेपियन्स (Homo sapiens)"],
+        ["मेंढक का वैज्ञानिक नाम", "राना टिग्रीना (Rana tigrina)"],
+        ["आम का वैज्ञानिक नाम", "मैंगीफेरा इंडिका (Mangifera indica)"],
+        ["गेहूँ का वैज्ञानिक नाम", "ट्रिटिकम एस्टिवम (Triticum aestivum)"],
+        ["मटर का वैज्ञानिक नाम", "पाइसम सैटाइवम (Pisum sativum)"],
+        ["शैवालों का अध्ययन (Study of Algae)", "फाइकोलॉजी (Phycology)"],
+        ["कवकों का अध्ययन (Study of Fungi)", "माइकोलॉजी (Mycology)"],
+        ["थैलोफाइटा समूह की विशेषता", "जड़, तना व पत्ती में अविभाजित सरल थैलस शरीर"],
+        ["जीवाणु (Bacteria) की खोज (1676)", "एंटनी वॉन ल्यूवेनहॉक"]
+      ], (k) => `वर्गीकरण एवं पादप जगत में '${k}' के लिए सही उत्तर चुनें:`, (k, v) => `${k}: ${v}।`, (k, v) => `'${v}' किस वर्गीकरण/पादप तथ्य से जुड़ा है?`, (k, v) => `'${v}' का संबंध '${k}' से है।`, "जीव विज्ञान PYQ");
+
+      /* ==================== TOPIC 3: जंतु जगत एवं जैव विकास (55 PYQs) ==================== */
+      addItems(3, [
+        ["जंतु जगत का सबसे बड़ा संघ (Largest Phylum of Animal Kingdom) कौन-सा है?", ["आर्थ्रोपोडा (Arthropoda — कीट, मकड़ी, केकड़ा)", "मोलस्का", "कॉर्डेटा", "एनेलिडा"], 0, "आर्थ्रोपोडा सबसे बड़ा संघ है जिसमें संधियुक्त पैर व काइटिन का बाह्य कंकाल होता है; दूसरा सबसे बड़ा मोलस्का है।", "MP पुलिस PYQ"],
+        ["'प्राकृतिक वरण का सिद्धांत' (Theory of Natural Selection) और 'ओरिजिन ऑफ स्पीशीज़' पुस्तक के लेखक कौन हैं?", ["चार्ल्स डार्विन (1859)", "जीन बैप्टिस्ट लैमार्क", "ह्यूगो डी ब्रीज़", "ग्रेगर मेंडल"], 0, "चार्ल्स डार्विन ने 1859 में प्राकृतिक चयन द्वारा जैव विकास का सिद्धांत दिया।", "MPSI PYQ"],
+        ["सरीसृप (Reptiles) और पक्षियों (Birds) के बीच की योजक कड़ी (जीवाश्म) कौन-सा है?", ["आर्कियोप्टेरिक्स (Archaeopteryx)", "पेरिपेटस", "प्लैटीपस", "व्हेल"], 0, "आर्कियोप्टेरिक्स में सरीसृपों जैसे दाँत-पूंछ और पक्षियों जैसे पंख दोनों लक्षण थे।", "MP वनरक्षक PYQ"],
+        ["स्तनधारियों में कौन-सा जीव अंडे देता है (Oviparous Mammal)?", ["प्लैटीपस और एकिड्ना", "चमगादड़", "व्हेल", "कंगारू"], 0, "डैक-बिल्ड प्लैटीपस और एकिड्ना अंडे देने वाले आदिम स्तनधारी (प्रोटोथीरिया) हैं।", "SSC / MPESB PYQ"],
+        ["उड़ने वाला एकमात्र स्तनधारी (Flying Mammal) जीव कौन-सा है?", ["चमगादड़ (Bat — पराश्रव्य तरंगें)", "शुतुरमुर्ग", "पेंगुइन", "उड़न गिलहरी"], 0, "चमगादड़ स्तनधारी वर्ग का जीव है जो इकोलोकेशन (पराश्रव्य ध्वनि) से रात में उड़ता है।", "MP पुलिस PYQ"],
+        ["मछलियों का हृदय कितने कोष्ठीय (Chambers) होता है और उनमें कैसा रक्त बहता है?", ["2 कोष्ठीय (1 आलिंद, 1 निलय — अशुद्ध रक्त)", "3 कोष्ठीय", "4 कोष्ठीय", "13 कोष्ठीय"], 0, "मछली में 2, उभयचर व अधिकांश सरीसृप में 3, मगरमच्छ-पक्षी-स्तनधारी में 4 तथा कॉकरोच में 13 कोष्ठ होते हैं।", "MPSI PYQ"],
+        ["किस जीव में रक्त तो होता है लेकिन हीमोग्लोबिन न होने से रक्त का रंग सफेद (रंगहीन) होता है?", ["कॉकरोच (तिलचट्टा — हीमोलिम्फ)", "केंचुआ", "ऑक्टोपस", "मानव"], 0, "कॉकरोच का रक्त सफेद होता है, जबकि ऑक्टोपस में हीमोसायनिन (ताँबा) के कारण रक्त नीला होता है।", "MP आबकारी PYQ"],
+        ["'उपार्जित लक्षणों की वंशागति' (Inheritance of Acquired Characters) का सिद्धांत किसने दिया था?", ["लैमार्क (फिलॉसफी जूलॉजिक पुस्तक)", "डार्विन", "मेंडल", "लिनियस"], 0, "लैमार्क ने जिराफ की लंबी गर्दन का उदाहरण देकर उपार्जित लक्षणों की वंशागति समझाई।", "MP पुलिस PYQ"],
+        ["उत्परिवर्तनवाद (Mutation Theory) के प्रतिपादक वैज्ञानिक कौन हैं?", ["ह्यूगो डी ब्रीज़ (Hugo de Vries)", "चार्ल्स डार्विन", "वाइसमैन", "हैल्डेन"], 0, "ह्यूगो डी ब्रीज़ ने ईवनिंग प्रिमरोज़ पौधे पर प्रयोग कर उत्परिवर्तन का सिद्धांत दिया।", "MPSI PYQ"],
+        ["मानव शरीर में कौन-सा अंग एक अवशेषी अंग (Vestigial Organ) का उदाहरण है?", ["कृमिरूपी परिशेषिका (Appendix) व अक्ल दाढ़", "हृदय", "यकृत", "फेफड़े"], 0, "अपेंडिक्स, अक्ल दाढ़, कर्ण पल्लव की पेशियाँ और कॉक्सिक्स (पुच्छ अस्थि) मानव के अवशेषी अंग हैं।", "MP जेल प्रहरी PYQ"]
+      ]);
+      expandFacts(3, [
+        ["पोरीफेरा (Porifera) संघ के जीव", "स्पंज (साइकन, यूप्लेक्टेला) — छिद्रयुक्त शरीर"],
+        ["सीलेन्ट्रेटा / निडेरिया संघ के जीव", "हाइड्रा, जेलीफिश (ऑरेलिया), मूँगा (कोरल)"],
+        ["प्लेटिहेल्मिंथीज (चपटे कृमि) के उदाहरण", "फीताकृमि (टीनिया), प्लेनेरिया, लिवर फ्लूक"],
+        ["एस्केल्मिंथीज (गोल कृमि) के उदाहरण", "एस्केरिस, वुचेरेरिया (फाइलेरिया कृमि)"],
+        ["एनेलिडा संघ के उदाहरण", "केंचुआ (किसान का मित्र), जोंक (हीरुडिन प्रतिस्कंदक)"],
+        ["मोलस्का संघ के उदाहरण", "घोंघा (पाइला), सीपी (मोती), ऑक्टोपस (डेविल फिश)"],
+        ["इकाइनोडर्मेटा (काँटेदार त्वचा, केवल समुद्री)", "तारा मछली (स्टारफिश), समुद्री अर्चिन, समुद्री खीरा"],
+        ["पृथ्वी का सबसे बड़ा स्तनधारी जंतु", "नीली व्हेल (Blue Whale)"],
+        ["विश्व का सबसे बड़ा जीवित पक्षी (न उड़ने वाला)", "शुतुरमुर्ग (Ostrich)"],
+        ["विश्व का सबसे छोटा पक्षी (पीछे की ओर भी उड़ने वाला)", "हमिंग बर्ड (गुंजन पक्षी)"],
+        ["सरीसृप वर्ग का अपवाद जिसका हृदय 4 कोष्ठीय है", "मगरमच्छ और घड़ियाल"],
+        ["मछली न होने के बावजूद 'फिश' नाम वाले जीव", "जेलीफिश, स्टारफिश, सिल्वरफिश, कटलफिश, क्रेफिश"],
+        ["वास्तविक मछलियाँ (True Fishes)", "समुद्री घोड़ा (हिप्पोकैम्पस), शार्क, रोहू, कतला, महाशीर"],
+        ["समजात अंग (Homologous Organs) के उदाहरण", "मानव का हाथ, घोड़े का अगला पैर, व्हेल का फ्लिपर (उत्पत्ति समान)"],
+        ["समरूप अंग (Analogous Organs) के उदाहरण", "कीट के पंख व पक्षी के पंख (कार्य समान, उत्पत्ति भिन्न)"],
+        ["पेरिपेटस किन दो संघों की योजक कड़ी है", "एनेलिडा और आर्थ्रोपोडा"],
+        ["नियोटिनी व कायांतरण दर्शाने वाला उभयचर लार्वा", "टैडपोल (मेंढक का लार्वा — गलफड़ों से श्वसन)"],
+        ["शीत रक्त (Cold-Blooded) प्राणी वर्ग", "मत्स्य, उभयचर और सरीसृप"],
+        ["उष्ण रक्त (Warm-Blooded) प्राणी वर्ग", "पक्षी (Aves) और स्तनधारी (Mammalia)"],
+        ["शिशुधानी (थैली) वाला मार्सूपियल स्तनधारी", "कंगारू (ऑस्ट्रेलिया)"],
+        ["ऑक्टोपस के रक्त का नीला रंग किसके कारण", "हीमोसायनिन (ताँबा युक्त वर्णक)"],
+        ["जीवविज्ञान व जंतु विज्ञान का जनक", "अरस्तू (Aristotle — हिस्टोरिया एनिमेलियम)"],
+        ["वनस्पति विज्ञान (Botany) का जनक", "थियोफ्रेस्टस (हिस्टोरिया प्लांटरम)"]
+      ], (k) => `जंतु जगत एवं जैव विकास में '${k}' के लिए सही उत्तर चुनें:`, (k, v) => `${k}: ${v}।`, (k, v) => `'${v}' निम्नलिखित में से किस जंतु/विकास तथ्य से जुड़ा है?`, (k, v) => `'${v}' का संबंध '${k}' से है।`, "जीव विज्ञान PYQ");
+
+      /* ==================== TOPIC 4: मानव पाचन तंत्र, पोषण एवं विटामिन (55 PYQs) ==================== */
+      addItems(4, [
+        ["मानव शरीर में भोजन का पाचन कहाँ से प्रारंभ होता है और कहाँ पूर्ण होता है?", ["मुखगुहा (स्टार्च) से प्रारंभ और छोटी आँत में पूर्ण", "आमाशय से प्रारंभ और बड़ी आँत में पूर्ण", "ग्रासनली से प्रारंभ और यकृत में पूर्ण", "मुख से प्रारंभ और आमाशय में पूर्ण"], 0, "लार में स्थित टायलिन (एमाइलेज) मुख में ही स्टार्च का पाचन शुरू करता है और छोटी आँत (इलियम) में पाचन व अवशोषण पूर्ण होता है।", "MP पुलिस PYQ"],
+        ["पित्त रस (Bile Juice) का निर्माण कहाँ होता है और यह कहाँ संचित (Store) होता है?", ["निर्माण यकृत (Liver) में, संचय पित्ताशय (Gall Bladder) में", "निर्माण पित्ताशय में, संचय यकृत में", "निर्माण अग्न्याशय में, संचय आमाशय में", "निर्माण आमाशय में, संचय छोटी आँत में"], 0, "पित्त में कोई एंजाइम नहीं होता फिर भी यह वसा का पायसीकरण (Emulsification) करता है।", "MPSI PYQ"],
+        ["आमाशय (Stomach) के जठर रस में कौन-सा अम्ल पाया जाता है जो जीवाणु नष्ट करता है?", ["हाइड्रोक्लोरिक अम्ल (HCl)", "सल्फ्यूरिक अम्ल", "नाइट्रिक अम्ल", "एसिटिक अम्ल"], 0, "HCl भोजन को अम्लीय माध्यम देता है, जीवाणु नष्ट करता है और पेप्सिनोजेन को सक्रिय पेप्सिन में बदलता है।", "MPESB PYQ"],
+        ["दूध के कैसीन प्रोटीन को पचाने वाला एंजाइम कौन-सा है जो बच्चों में अधिक सक्रिय होता है?", ["रेनिन (Rennin)", "टायलिन", "लाइपेज", "माल्टेज"], 0, "रेनिन दूध को दही (कैल्शियम पैराकैसीनेट) में बदलकर पाचन सुगम बनाता है।", "MP वनरक्षक PYQ"],
+        ["जल में घुलनशील (Water-Soluble) और वसा में घुलनशील (Fat-Soluble) विटामिन क्रमशः कौन-से हैं?", ["जल में: B व C | वसा में: A, D, E, K", "जल में: A व D | वसा में: B व C", "जल में: K व E | वसा में: B व C", "सभी केवल जल में घुलनशील हैं"], 0, "विटामिन B-कॉम्प्लेक्स और C जल में घुलनशील हैं (शरीर में संचित नहीं होते); A, D, E, K वसा में घुलनशील हैं।", "MP पुलिस PYQ"],
+        ["मानव शरीर की सबसे बड़ी ग्रंथि (Largest Gland) कौन-सी है?", ["यकृत (Liver — लगभग 1.5 किग्रा)", "अग्न्याशय", "थायरॉइड", "पीयूष ग्रंथि"], 0, "यकृत सबसे बड़ी ग्रंथि है जो पित्त निर्माण, ग्लाइकोजन संचय और अमोनिया को यूरिया में बदलने का काम करती है।", "SSC / MP Police PYQ"],
+        ["दाँतों का सबसे कठोर भाग (मानव शरीर का सर्वाधिक कठोर पदार्थ) कौन-सा है?", ["इनेमल (Enamel)", "डेंटाइन", "पल्प", "सीमेंटम"], 0, "इनेमल कैल्शियम फॉस्फेट व कैल्शियम कार्बोनेट से बना शरीर का सबसे कठोर पदार्थ है।", "MP जेल प्रहरी PYQ"],
+        ["किस विटामिन को 'सनशाइन विटामिन' और 'हार्मोन विटामिन' दोनों कहा जाता है?", ["विटामिन D (कैल्सीफेरॉल)", "विटामिन A", "विटामिन C", "विटामिन K"], 0, "सूर्य के प्रकाश की UV किरणों से त्वचा में कोलेस्ट्रॉल द्वारा विटामिन D का संश्लेषण होता है।", "MPSI PYQ"],
+        ["विटामिन B12 (सायनोकोबालामिन) में कौन-सी धातु पाई जाती है?", ["कोबाल्ट (Cobalt)", "लोहा", "मैग्नीशियम", "जस्ता"], 0, "विटामिन B12 में कोबाल्ट धातु होती है; इसकी कमी से पर्नीशियस एनीमिया होता है।", "MP आबकारी PYQ"],
+        ["एथलीटों को तत्काल ऊर्जा (Instant Energy) प्रदान करने के लिए क्या दिया जाता है?", ["ग्लूकोज (मोनोसैकेराइड कार्बोहाइड्रेट)", "वसा", "प्रोटीन", "विटामिन"], 0, "ग्लूकोज (C6H12O6) तुरंत रक्त में अवशोषित होकर कोशिकीय श्वसन द्वारा ऊर्जा देता है; प्रति ग्राम सर्वाधिक ऊर्जा वसा (9.3 kcal) देती है।", "MP पुलिस PYQ"]
+      ]);
+      expandFacts(4, [
+        ["विटामिन A — रासायनिक नाम व कमी का रोग", "रेटिनॉल — रतौंधी व जीरोफ्थैल्मिया (स्रोत: गाजर)"],
+        ["विटामिन B1 — रासायनिक नाम व कमी का रोग", "थायमिन — बेरी-बेरी"],
+        ["विटामिन B2 — रासायनिक नाम", "राइबोफ्लेविन (त्वचा व होंठ फटना)"],
+        ["विटामिन B3 — रासायनिक नाम व कमी का रोग", "नियासिन — पेलाग्रा (4D सिंड्रोम)"],
+        ["विटामिन B5 — रासायनिक नाम", "पैंटोथेनिक अम्ल"],
+        ["विटामिन B6 — रासायनिक नाम", "पाइरिडॉक्सिन"],
+        ["विटामिन B7 — रासायनिक नाम (विटामिन H)", "बायोटिन (बालों का झड़ना)"],
+        ["विटामिन B9 — रासायनिक नाम", "फोलिक अम्ल (मेगालोब्लास्टिक एनीमिया)"],
+        ["विटामिन C — रासायनिक नाम व कमी का रोग", "एस्कॉर्बिक अम्ल — स्कर्वी (मसूड़ों से रक्त; स्रोत: आँवला)"],
+        ["विटामिन D — कमी से बच्चों व वयस्कों में रोग", "बच्चों में रिकेट्स, वयस्कों में ऑस्टियोमलेशिया"],
+        ["विटामिन E — रासायनिक नाम (सौंदर्य विटामिन)", "टोकोफेरॉल (कमी से जनन क्षमता में कमी)"],
+        ["विटामिन K — रासायनिक नाम व मुख्य कार्य", "फिलोक्विनोन — रक्त का थक्का जमाना"],
+        ["प्रोटीन की कमी से बच्चों में होने वाले दो रोग", "क्वाशिओरकोर और मरास्मस"],
+        ["लार (Saliva) का pH मान", "लगभग 6.8 (हल्का अम्लीय)"],
+        ["आमाशय में पेप्सिन एंजाइम का कार्य", "प्रोटीन को पेप्टोन में तोड़ना"],
+        ["अग्न्याशय रस (पूर्ण पाचक रस) के तीन एंजाइम", "ट्रिप्सिन (प्रोटीन), एमाइलेज (स्टार्च), लाइपेज (वसा)"],
+        ["छोटी आँत में अवशोषण हेतु उँगलीनुमा संरचनाएँ", "रसांकुर (Villi)"],
+        ["बड़ी आँत (Large Intestine) का मुख्य कार्य", "जल और खनिज लवणों का अवशोषण"],
+        ["वयस्क मानव का दंत सूत्र (Dental Formula)", "2123 / 2123 (कुल 32 दाँत; दूध के दाँत 20)"],
+        ["दूध में पाई जाने वाली प्राकृतिक शर्करा", "लैक्टोज (Lactose)"],
+        ["फलों में पाई जाने वाली सबसे मीठी प्राकृतिक शर्करा", "फ्रक्टोज (Fructose)"],
+        ["विटामिन शब्द के जनक (1911-12)", "कैसिमिर फंक (Casimir Funk)"],
+        ["प्रोटीन की मूल संरचनात्मक इकाई", "अमीनो अम्ल (20 प्रकार के)"],
+        ["1 ग्राम कार्बोहाइड्रेट व 1 ग्राम वसा से प्राप्त ऊर्जा", "कार्बोहाइड्रेट ~4.2 kcal, वसा ~9.3 kcal"]
+      ], (k) => `पाचन तंत्र व पोषण में '${k}' के लिए सही उत्तर चुनें:`, (k, v) => `${k}: ${v}।`, (k, v) => `'${v}' किस पोषण/विटामिन तथ्य से संबंधित है?`, (k, v) => `'${v}' का संबंध '${k}' से है।`, "जीव विज्ञान PYQ");
+
+      /* ==================== TOPIC 5: रक्त परिसंचरण एवं श्वसन तंत्र (55 PYQs) ==================== */
+      addItems(5, [
+        ["रक्त परिसंचरण तंत्र (Blood Circulation System) की खोज 1628 में किसने की थी?", ["विलियम हार्वे (William Harvey)", "कार्ल लैंडस्टीनर", "लुई पाश्चर", "एडवर्ड जेनर"], 0, "विलियम हार्वे ने 1628 में बंद रक्त परिसंचरण तंत्र की खोज की।", "MP पुलिस PYQ"],
+        ["ABO रक्त समूह प्रणाली (1900) और Rh कारक (1940) की खोज किसने की?", ["कार्ल लैंडस्टीनर (Rh में वीनर सहित)", "विलियम हार्वे", "रॉबर्ट कोच", "फ्लेमिंग"], 0, "कार्ल लैंडस्टीनर को रक्त समूह की खोज के लिए 1930 का नोबेल पुरस्कार मिला।", "MPSI PYQ"],
+        ["कौन-सा रक्त समूह 'सर्वदाता' (Universal Donor) और कौन-सा 'सर्वग्राही' (Universal Recipient) कहलाता है?", ["सर्वदाता: O- (O नेगेटिव) | सर्वग्राही: AB+ (AB पॉजिटिव)", "सर्वदाता: AB+ | सर्वग्राही: O-", "सर्वदाता: A+ | सर्वग्राही: B+", "सर्वदाता: O+ | सर्वग्राही: O-"], 0, "O- में कोई एंटीजन व Rh नहीं होता (सर्वदाता), जबकि AB+ में कोई एंटीबॉडी नहीं होती (सर्वग्राही)।", "MPESB PYQ"],
+        ["लाल रक्त कणिकाओं (RBC / एरिथ्रोसाइट्स) का कब्रिस्तान (Graveyard of RBC) किसे कहा जाता है?", ["प्लीहा / तिल्ली (Spleen)", "यकृत", "अस्थि मज्जा", "वृक्क"], 0, "RBC का निर्माण लाल अस्थि मज्जा में होता है, जीवनकाल 120 दिन है और मृत्यु प्लीहा (ब्लड बैंक) में होती है।", "MP पुलिस PYQ"],
+        ["रक्त का थक्का (Blood Clotting) जमाने में कौन-सा प्रोटीन, कणिका, खनिज और विटामिन सहायक हैं?", ["फाइब्रिनोजेन, प्लेटलेट्स, कैल्शियम (Ca²⁺) और विटामिन K", "हीमोग्लोबिन, RBC, लोहा और विटामिन A", "एल्ब्यूमिन, WBC, सोडियम और विटामिन C", "केराटिन, प्लाज्मा, आयोडीन और विटामिन D"], 0, "प्लेटलेट्स (थ्रोम्बोसाइट्स), फाइब्रिनोजेन, Ca²⁺ आयन व विटामिन K मिलकर रक्त का थक्का जमाते हैं।", "MPSI PYQ"],
+        ["शरीर के भीतर रक्त वाहिकाओं में रक्त को जमने से रोकने वाला प्रतिस्कंदक (Anticoagulant) पदार्थ है:", ["हिपैरिन (Heparin — यकृत द्वारा निर्मित)", "फाइब्रिन", "इंसुलिन", "थायरॉक्सिन"], 0, "हिपैरिन शरीर के भीतर रक्त का थक्का जमने से रोकता है।", "MP वनरक्षक PYQ"],
+        ["सामान्य वयस्क मानव का रक्तचाप (Blood Pressure) कितना होता है और किस यंत्र से मापा जाता है?", ["120/80 mmHg — स्फिग्मोमैनोमीटर", "80/120 mmHg — स्टेथोस्कोप", "140/90 mmHg — ईसीजी", "100/60 mmHg — बैरोमीटर"], 0, "120 mmHg सिस्टोलिक (प्रकुंचन) और 80 mmHg डायस्टोलिक (अनुशिथिलन) दाब होता है।", "MP पुलिस PYQ"],
+        ["हृदय का प्राकृतिक 'पेसमेकर' (Pacemaker) किसे कहा जाता है?", ["SA नोड (Sino-Atrial Node — दाएँ आलिंद में)", "AV नोड", "महाधमनी", "बायाँ निलय"], 0, "SA नोड हृदय की धड़कन (72 बार/मिनट) प्रारंभ करने हेतु विद्युत आवेग उत्पन्न करता है।", "SSC / Railway PYQ"],
+        ["कोशिकीय श्वसन के दौरान 1 अणु ग्लूकोज के पूर्ण ऑक्सीकरण (वायवीय श्वसन) से कितने ATP ऊर्जा बनती है?", ["38 ATP (ग्लाइकोलाइसिस + क्रेब्स चक्र)", "2 ATP", "18 ATP", "100 ATP"], 0, "वायवीय श्वसन में 38 ATP (क्रेब्स चक्र माइटोकॉन्ड्रिया में) तथा अवायवीय श्वसन में केवल 2 ATP बनते हैं।", "MPSI PYQ"],
+        ["मांसपेशियों में ऑक्सीजन की कमी (अवायवीय श्वसन) से किस अम्ल के जमाव के कारण थकान व दर्द होता है?", ["लैक्टिक अम्ल (Lactic Acid)", "पायरुविक अम्ल", "सिट्रिक अम्ल", "यूरिक अम्ल"], 0, "तीव्र व्यायाम के समय मांसपेशियों में ग्लूकोज का अपूर्ण ऑक्सीकरण होकर लैक्टिक अम्ल बनता है।", "MP पुलिस PYQ"]
+      ]);
+      expandFacts(5, [
+        ["मानव रक्त का pH मान", "7.4 (हल्का क्षारीय)"],
+        ["वयस्क मानव शरीर में रक्त की औसत मात्रा", "5 से 6 लीटर (शरीर के भार का लगभग 7%)"],
+        ["रक्त में प्लाज्मा (Plasma) का प्रतिशत", "लगभग 55% (जिसमें 90-92% जल)"],
+        ["हीमोग्लोबिन में पाई जाने वाली धातु", "लोहा (Iron — Fe²⁺)"],
+        ["श्वेत रक्त कणिकाओं (WBC / ल्यूकोसाइट्स) का मुख्य कार्य", "रोग प्रतिरोधक क्षमता (शरीर का सैनिक)"],
+        ["WBC का औसत जीवनकाल", "2 से 4 दिन (कुछ लिम्फोसाइट्स अधिक)"],
+        ["डेंगू बुखार में रक्त के किस घटक की संख्या तेजी से घटती है", "प्लेटलेट्स (थ्रोम्बोसाइट्स)"],
+        ["हृदय की ध्वनि ('लब-डब') सुनने का यंत्र", "स्टेथोस्कोप (Stethoscope — रेने लेनिक)"],
+        ["हृदय की विद्युत गतिविधि दर्ज करने वाला परीक्षण", "ECG (इलेक्ट्रोकार्डियोग्राम)"],
+        ["शुद्ध (ऑक्सीजनयुक्त) रक्त हृदय से शरीर तक ले जाने वाली वाहिका", "धमनी (Artery — अपवाद: फुफ्फुसीय धमनी)"],
+        ["अशुद्ध (CO2 युक्त) रक्त शरीर से हृदय तक लाने वाली वाहिका", "शिरा (Vein — अपवाद: फुफ्फुसीय शिरा)"],
+        ["मानव शरीर की सबसे बड़ी धमनी", "महाधमनी (Aorta)"],
+        ["स्तनधारियों में किन दो जीवों की RBC में केंद्रक पाया जाता है", "ऊँट और लामा (अपवाद)"],
+        ["हृदय का एक धड़कन चक्र (Cardiac Cycle) समय", "0.8 सेकंड (72 धड़कन/मिनट)"],
+        ["श्वसन तंत्र में गैसों (O2 व CO2) का वास्तविक आदान-प्रदान स्थल", "कूपिकाएँ (Alveoli — फेफड़ों में)"],
+        ["मनुष्य में श्वास नली में भोजन जाने से रोकने वाला ढक्कन", "एपिग्लॉटिस (घाँटी ढक्कन)"],
+        ["ग्लाइकोलाइसिस की प्रक्रिया कोशिका में कहाँ संपन्न होती है", "कोशिका द्रव्य (Cytoplasm — ऑक्सीजन रहित)"],
+        ["क्रेब्स चक्र (सिट्रिक अम्ल चक्र) कहाँ संपन्न होता है", "माइटोकॉन्ड्रिया के मैट्रिक्स में"],
+        ["कीटों (कॉकरोच, टिड्डा) का श्वसन अंग", "श्वासनली (Trachea)"],
+        ["केंचुए का मुख्य श्वसन अंग", "नम त्वचा (Skin)"],
+        ["रक्त का ऑक्सीजन वाहक वर्णक", "हीमोग्लोबिन (1 अणु 4 O2 अणुओं का वहन करता है)"],
+        ["स्वस्थ व्यक्ति की सामान्य श्वसन दर", "12 से 16 बार प्रति मिनट"],
+        ["फेफड़ों की सुरक्षा करने वाली दोहरी झिल्ली", "प्लूरा (Pleura)"]
+      ], (k) => `परिसंचरण एवं श्वसन तंत्र में '${k}' का सही उत्तर चुनें:`, (k, v) => `${k}: ${v}।`, (k, v) => `'${v}' निम्नलिखित में से किस तथ्य से संबंधित है?`, (k, v) => `'${v}' का संबंध '${k}' से है।`, "जीव विज्ञान PYQ");
+
+      /* ==================== TOPIC 6: तंत्रिका, उत्सर्जन एवं कंकाल तंत्र (55 PYQs) ==================== */
+      addItems(6, [
+        ["मानव मस्तिष्क का सबसे बड़ा भाग जो बुद्धि, स्मृति, चिंतन और तर्क का केंद्र है:", ["प्रमस्तिष्क (Cerebrum)", "अनुमस्तिष्क (Cerebellum)", "मेडुला ऑब्लोंगेटा", "थैलेमस"], 0, "सेरिब्रम अग्रमस्तिष्क का सबसे बड़ा (~2/3) भाग है।", "MP पुलिस PYQ"],
+        ["शरीर का संतुलन (Balance) बनाए रखने और ऐच्छिक पेशियों के समन्वय का कार्य मस्तिष्क का कौन-सा भाग करता है?", ["अनुमस्तिष्क (Cerebellum — शराब से प्रभावित)", "हाइपोथैलेमस", "मेडुला", "पॉन्स"], 0, "सेरिबेलम शरीर का संतुलन नियंत्रित करता है; शराब पीने पर यही भाग सर्वाधिक प्रभावित होता है।", "MPSI PYQ"],
+        ["शरीर के तापमान, भूख, प्यास और भावनाओं का नियंत्रण मस्तिष्क के किस भाग द्वारा होता है?", ["हाइपोथैलेमस (Hypothalamus)", "सेरिबेलम", "मेरुदंड", "कॉर्पस कैलोसम"], 0, "हाइपोथैलेमस को शरीर का थर्मोस्टेट (ताप नियंत्रक) कहा जाता है।", "MPESB PYQ"],
+        ["प्रतिवर्ती क्रियाओं (Reflex Actions — जैसे गर्म वस्तु से हाथ खींचना) का नियंत्रण कौन करता है?", ["मेरुरज्जु (Spinal Cord)", "प्रमस्तिष्क", "हाइपोथैलेमस", "अनुमस्तिष्क"], 0, "मेरुरज्जु त्वरित प्रतिवर्ती क्रियाओं का संचालन करता है (खोज: मार्शल हॉल)।", "MP वनरक्षक PYQ"],
+        ["वृक्क (Kidney) की संरचनात्मक एवं क्रियात्मक इकाई (Functional Unit) क्या है?", ["नेफ्रॉन (Nephron — लगभग 10 लाख प्रति वृक्क)", "न्यूरॉन", "एल्वियोली", "सार्कोमियर"], 0, "नेफ्रॉन रक्त को छानकर (अतिसूक्ष्म निस्यंदन) मूत्र का निर्माण करता है।", "MP पुलिस PYQ"],
+        ["मानव मूत्र का हल्का पीला रंग किस वर्णक के कारण होता है?", ["यूरोक्रोम (Urochrome — हीमोग्लोबिन के विखंडन से)", "बिलिरुबिन", "मेलानिन", "कैरोटीन"], 0, "मूत्र में ~95% जल, ~2% यूरिया होता है और इसका pH लगभग 6.0 होता है।", "SSC / MP Police PYQ"],
+        ["वयस्क मानव कंकाल तंत्र में कुल कितनी अस्थियाँ (Bones) होती हैं?", ["206 अस्थियाँ (नवजात शिशु में ~300)", "208 अस्थियाँ", "212 अस्थियाँ", "180 अस्थियाँ"], 0, "206 अस्थियों में 80 अक्षीय (Axial) और 126 उपांगीय (Appendicular) कंकाल की होती हैं।", "MP पुलिस PYQ"],
+        ["मानव शरीर की सबसे लंबी व मजबूत अस्थि और सबसे छोटी अस्थि क्रमशः कौन-सी हैं?", ["सबसे लंबी: फीमर (जाँघ) | सबसे छोटी: स्टेपीज़ (मध्य कान)", "सबसे लंबी: ह्यूमरस | सबसे छोटी: टिबिया", "सबसे लंबी: रीढ़ | सबसे छोटी: नाक की हड्डी", "सबसे लंबी: पटेला | सबसे छोटी: मैलियस"], 0, "फीमर जाँघ में और स्टेपीज़ मध्य कान में स्थित होती है।", "MPSI PYQ"],
+        ["किडनी फेल होने पर रक्त को कृत्रिम रूप से शुद्ध करने की प्रक्रिया क्या कहलाती है?", ["डायलिसिस (अपोहन / Hemodialysis)", "एंजियोप्लास्टी", "ईसीजी", "बायोप्सी"], 0, "डायलिसिस परासरण व विसरण सिद्धांत पर रक्त से यूरिया व अपशिष्ट अलग करता है।", "MP जेल प्रहरी PYQ"],
+        ["मानव गुर्दे (Kidney) में बनने वाली पथरी (Stone) मुख्य रूप से किस रासायनिक यौगिक की बनी होती है?", ["कैल्शियम ऑक्सालेट (Calcium Oxalate)", "सोडियम क्लोराइड", "मैग्नीशियम सल्फेट", "कैल्शियम कार्बोनेट"], 0, "टमाटर/पालक के अधिक ऑक्सालेट व कम जल सेवन से कैल्शियम ऑक्सालेट की पथरी बनती है।", "MP आबकारी PYQ"]
+      ]);
+      expandFacts(6, [
+        ["तंत्रिका तंत्र की संरचनात्मक व क्रियात्मक इकाई", "न्यूरॉन (तंत्रिका कोशिका — सबसे लंबी कोशिका)"],
+        ["दो न्यूरॉन के बीच का सूक्ष्म रिक्त स्थान", "सिनेप्स (Synapse — न्यूरोट्रांसमीटर द्वारा संचार)"],
+        ["हृदय धड़कन, श्वसन व उल्टी जैसी अनैच्छिक क्रियाओं का केंद्र", "मेडुला ऑब्लोंगेटा (पश्चमस्तिष्क)"],
+        ["मस्तिष्क की विद्युत तरंगों की जाँच का यंत्र", "EEG (इलेक्ट्रोएन्सेफैलोग्राम)"],
+        ["मानव मस्तिष्क का औसत भार", "लगभग 1350 से 1400 ग्राम"],
+        ["मस्तिष्क को सुरक्षा देने वाली त्रिस्तरीय झिल्ली", "मेनिन्जेस (सूजन होने पर मेनिन्जाइटिस रोग)"],
+        ["मानव में कपाल तंत्रिकाओं (Cranial) व मेरु तंत्रिकाओं की संख्या", "12 जोड़ी कपाल व 31 जोड़ी मेरु तंत्रिकाएँ"],
+        ["नेफ्रॉन का प्यालेनुमा भाग जहाँ रक्त छनता है", "बोमन संपुट (Bowman's Capsule) व ग्लोमेरुलस"],
+        ["स्तनधारियों (मानव) का मुख्य उत्सर्जी पदार्थ", "यूरिया (यूरियोटेलिक प्राणी)"],
+        ["पक्षियों व सरीसृपों का मुख्य उत्सर्जी पदार्थ", "यूरिक अम्ल (यूरिकोटेलिक प्राणी)"],
+        ["मछलियों व जलीय जीवों का मुख्य उत्सर्जी पदार्थ", "अमोनिया (अमोनोटेलिक प्राणी)"],
+        ["मानव खोपड़ी (Skull) में कुल अस्थियाँ", "22 अस्थियाँ (8 कपाल + 14 चेहरा; कान व हायॉइड सहित 29)"],
+        ["मानव चेहरे (Face) में कुल अस्थियों की संख्या", "14 अस्थियाँ"],
+        ["मानव कशेरुक दंड (रीढ़ की हड्डी) में वयस्क कशेरुकाएँ", "26 कशेरुकाएँ (बचपन में 33)"],
+        ["मानव वक्ष में पसलियों (Ribs) की संख्या", "12 जोड़ी (कुल 24 पसलियाँ)"],
+        ["मानव शरीर की सबसे मजबूत मांसपेशी", "जबड़े की मांसपेशी (मैसटर)"],
+        ["मानव शरीर की सबसे बड़ी मांसपेशी", "ग्लूटियस मैक्सिमस (कूल्हे की)"],
+        ["मानव शरीर की सबसे छोटी मांसपेशी", "स्टेपीडियस (मध्य कान में)"],
+        ["मानव शरीर में कुल मांसपेशियों की संख्या", "लगभग 639 मांसपेशियाँ"],
+        ["कंधे व कूल्हे में पाया जाने वाला जोड़", "कंदुक-खल्लिका संधि (Ball and Socket Joint)"],
+        ["घुटने व कोहनी में पाया जाने वाला जोड़", "कब्जा संधि (Hinge Joint)"],
+        ["अस्थियों के निर्माण के दो प्रमुख तत्व", "कैल्शियम और फॉस्फोरस"],
+        ["मध्य कान की तीन अस्थियाँ", "मैलियस, इनकस और स्टेपीज़ (MIS)"]
+      ], (k) => `तंत्रिका, उत्सर्जन व कंकाल तंत्र में '${k}' के लिए सही उत्तर चुनें:`, (k, v) => `${k}: ${v}।`, (k, v) => `'${v}' किस शरीर तंत्र के तथ्य से जुड़ा है?`, (k, v) => `'${v}' का संबंध '${k}' से है।`, "जीव विज्ञान PYQ");
+
+      /* ==================== TOPIC 7: अंतःस्रावी तंत्र, हार्मोन एवं प्रजनन (55 PYQs) ==================== */
+      addItems(7, [
+        ["किस अंतःस्रावी ग्रंथि को 'मास्टर ग्रंथि' (Master Gland) कहा जाता है?", ["पीयूष ग्रंथि (Pituitary Gland — मस्तिष्क के आधार पर)", "थायरॉइड ग्रंथि", "अधिवृक्क ग्रंथि", "पीनियल ग्रंथि"], 0, "पीयूष ग्रंथि अधिकांश अन्य अंतःस्रावी ग्रंथियों को नियंत्रित करती है (जबकि हाइपोथैलेमस मास्टर ऑफ मास्टर है)।", "MP पुलिस PYQ"],
+        ["मानव शरीर की सबसे बड़ी अंतःस्रावी ग्रंथि (Largest Endocrine Gland) कौन-सी है?", ["थायरॉइड / अवटु ग्रंथि (गले में)", "पीयूष ग्रंथि", "अग्न्याशय", "थाइमस ग्रंथि"], 0, "थायरॉइड ग्रंथि थायरॉक्सिन हार्मोन स्रावित करती है जिसमें आयोडीन आवश्यक होता है।", "MPSI PYQ"],
+        ["मानव शरीर की सबसे बड़ी मिश्रित ग्रंथि (Mixed Gland — अंतःस्रावी व बहिःस्रावी दोनों) कौन-सी है?", ["अग्न्याशय (Pancreas — लैंगरहैंस द्वीपिकाएँ)", "यकृत", "लार ग्रंथि", "अधिवृक्क ग्रंथि"], 0, "अग्न्याशय पाचक रस (बहिःस्रावी) और इंसुलिन/ग्लूकागन हार्मोन (अंतःस्रावी) दोनों स्रावित करता है।", "MPESB PYQ"],
+        ["रक्त में शर्करा (ग्लूकोज) का स्तर नियंत्रित करने वाला 'इंसुलिन' हार्मोन अग्न्याशय की किन कोशिकाओं से निकलता है?", ["बीटा (β) कोशिकाओं से", "अल्फा (α) कोशिकाओं से", "डेल्टा कोशिकाओं से", "यकृत कोशिकाओं से"], 0, "बीटा कोशिकाओं से इंसुलिन (जस्ता धातु युक्त; खोज: बैंटिंग व बेस्ट) तथा अल्फा से ग्लूकागन निकलता है।", "MP पुलिस PYQ"],
+        ["किस हार्मोन को 'लड़ो या उड़ो हार्मोन' (Fight or Flight / आपातकालीन हार्मोन) कहा जाता है?", ["एड्रेनालिन (एपिनेफ्रिन — अधिवृक्क ग्रंथि)", "ऑक्सीटोसिन", "थायरॉक्सिन", "मेलाटोनिन"], 0, "भय, क्रोध या तनाव की स्थिति में एड्रेनालिन हृदय गति व रक्तचाप बढ़ाकर शरीर को तैयार करता है।", "MP वनरक्षक PYQ"],
+        ["निषेचन (Fertilization) की प्रक्रिया मानव मादा के किस अंग में संपन्न होती है?", ["अंडवाहिनी (Fallopian Tube / डिंबवाहिनी)", "गर्भाशय", "अंडाशय", "योनि"], 0, "शुक्राणु और अंडाणु का संलयन फैलोपियन ट्यूब में होता है और भ्रूण का विकास गर्भाशय में होता है।", "MPSI PYQ"],
+        ["किस हार्मोन को 'बर्थ हार्मोन' या 'लव हार्मोन' कहा जाता है जो प्रसव व दुग्ध स्रवण में सहायक है?", ["ऑक्सीटोसिन (Oxytocin — पीयूष ग्रंथि)", "टेस्टोस्टेरोन", "इंसुलिन", "पैराथार्मोन"], 0, "ऑक्सीटोसिन गर्भाशय संकुचन और स्तन ग्रंथियों से दूध स्राव को उत्तेजित करता है।", "SSC / MP Police PYQ"],
+        ["शरीर की जैविक घड़ी (Biological Clock) और निद्रा-जागृति चक्र को नियंत्रित करने वाली ग्रंथि है:", ["पीनियल ग्रंथि (मेलाटोनिन हार्मोन)", "थाइमस ग्रंथि", "पैराथायरॉइड", "अधिवृक्क"], 0, "मस्तिष्क में स्थित पीनियल ग्रंथि रात के अंधेरे में मेलाटोनिन स्रावित कर नींद नियंत्रित करती है।", "MP जेल प्रहरी PYQ"],
+        ["कौन-सी ग्रंथि बचपन में बड़ी होती है लेकिन वृद्धावस्था तक धीरे-धीरे लुप्त हो जाती है?", ["थाइमस ग्रंथि (T-लिम्फोसाइट प्रतिरक्षा हेतु)", "थायरॉइड ग्रंथि", "पीयूष ग्रंथि", "यकृत"], 0, "थाइमस वक्ष में स्थित होती है और थायमोसिन हार्मोन द्वारा प्रतिरक्षा तंत्र विकसित करती है।", "MP आबकारी PYQ"],
+        ["मानव में लिंग निर्धारण (Sex Determination) मुख्य रूप से किसके गुणसूत्र पर निर्भर करता है?", ["पिता के (XY गुणसूत्र)", "माता के (XX गुणसूत्र)", "केवल भोजन पर", "केवल तापमान पर"], 0, "माता से सदैव X और पिता से X या Y गुणसूत्र मिलता है; XX = पुत्री, XY = पुत्र।", "MP पुलिस PYQ"]
+      ]);
+      expandFacts(7, [
+        ["वृद्धि हार्मोन (STH / Somatotropin) का स्रोत", "अग्र पीयूष ग्रंथि (कमी से बौनापन, अधिकता से भीमकायता)"],
+        ["ADH (वैसोप्रेसिन) हार्मोन का कार्य", "वृक्क में जल का पुनःअवशोषण (कमी से डायबिटीज इन्सिपिडस)"],
+        ["आयोडीन की कमी से थायरॉइड में होने वाला रोग", "घेंघा / गलगंड (Goitre)"],
+        ["रक्त में कैल्शियम स्तर नियंत्रित करने वाली ग्रंथि", "पैराथायरॉइड ग्रंथि (पैराथार्मोन)"],
+        ["प्रमुख नर लैंगिक हार्मोन (वृषण से स्रावित)", "टेस्टोस्टेरोन (Testosterone)"],
+        ["प्रमुख मादा लैंगिक हार्मोन (अंडाशय से स्रावित)", "एस्ट्रोजन और प्रोजेस्टेरोन (गर्भधारण हार्मोन)"],
+        ["इंसुलिन हार्मोन में पाई जाने वाली धातु", "जस्ता (Zinc — Zn)"],
+        ["इंसुलिन की खोज (1921)", "फ्रेडरिक बैंटिंग और चार्ल्स बेस्ट"],
+        ["मास्टर ऑफ मास्टर ग्रंथि (सुपर मास्टर)", "हाइपोथैलेमस"],
+        ["त्वचा व बालों का रंग निर्धारित करने वाला वर्णक", "मेलानिन (MSH हार्मोन द्वारा नियंत्रित)"],
+        ["दुग्ध निर्माण (Milk Production) प्रेरित करने वाला हार्मोन", "प्रोलैक्टिन (Prolactin — पीयूष ग्रंथि)"],
+        ["मानव गर्भावधि (Gestation Period)", "लगभग 280 दिन (9 माह / 40 सप्ताह)"],
+        ["गर्भ में भ्रूण को पोषण व ऑक्सीजन देने वाला अंग", "अपरा / प्लेसेंटा (Placenta)"],
+        ["पुरुष नसबंदी और महिला नसबंदी के वैज्ञानिक नाम", "क्रमशः वैसेक्टॉमी (Vasectomy) और ट्यूबेक्टॉमी (Tubectomy)"],
+        ["अमीबा और जीवाणु में अलैंगिक जनन विधि", "द्विखंडन (Binary Fission)"],
+        ["हाइड्रा और यीस्ट में अलैंगिक जनन विधि", "मुकुलन (Budding)"],
+        ["पहली परखनली शिशु (Test Tube Baby — 1978)", "लुईस ब्राउन (भारत में: दुर्गा/कनुप्रिया अग्रवाल)"],
+        ["बहिःस्रावी (नलिकायुक्त) ग्रंथियों के उदाहरण", "लार, अश्रु, स्वेद (पसीना), दुग्ध व यकृत ग्रंथियाँ"],
+        ["अंतःस्रावी (नलिकाविहीन) ग्रंथियों का स्राव", "सीधे रक्त में स्रावित होने वाले हार्मोन"],
+        ["इंसुलिन की कमी से होने वाला रोग", "मधुमेह (Diabetes Mellitus)"],
+        ["अधिवृक्क ग्रंथि (Adrenal) शरीर में कहाँ स्थित है", "दोनों वृक्कों (Kidneys) के ठीक ऊपर"],
+        ["4S ग्रंथि (Sugar, Salt, Sex, Stress)", "अधिवृक्क ग्रंथि (Adrenal Gland)"],
+        ["ग्लूकागन हार्मोन का कार्य", "यकृत में संचित ग्लाइकोजन को ग्लूकोज में बदलना"]
+      ], (k) => `अंतःस्रावी तंत्र व प्रजनन में '${k}' के लिए सही उत्तर चुनें:`, (k, v) => `${k}: ${v}।`, (k, v) => `'${v}' किस हार्मोन/ग्रंथि तथ्य से जुड़ा है?`, (k, v) => `'${v}' का संबंध '${k}' से है।`, "जीव विज्ञान PYQ");
+
+      /* ==================== TOPIC 8: मानव रोग, टीकाकरण एवं प्रतिरक्षा (55 PYQs) ==================== */
+      addItems(8, [
+        ["मलेरिया रोग किस परजीवी के कारण और किस मच्छर के काटने से फैलता है?", ["प्लाज्मोडियम प्रोटोजोआ — मादा एनाफिलीज मच्छर", "डेंगू वायरस — एडीज मच्छर", "बैक्टीरिया — क्यूलेक्स मच्छर", "कवक — सीसी मक्खी"], 0, "मलेरिया की दवा कुनैन सिनकोना वृक्ष की छाल से प्राप्त होती है (रोनाल्ड रॉस ने वाहक खोजा)।", "MP पुलिस PYQ"],
+        ["AIDS (एड्स) का पूर्ण रूप क्या है और इसकी जाँच के लिए कौन-सा परीक्षण किया जाता है?", ["Acquired Immuno Deficiency Syndrome — ELISA टेस्ट", "Auto Immune Disease — विडाल टेस्ट", "Acute Infection Syndrome — मोंटॉक्स टेस्ट", "Allergic Immune Disorder — ईसीजी"], 0, "एड्स HIV (रेट्रोवायरस) से होता है जो T-लिम्फोसाइट (WBC) को नष्ट करता है; 1 दिसंबर को विश्व एड्स दिवस मनाया जाता है।", "MPSI PYQ"],
+        ["टाइफाइड (मियादी बुखार) किस जीवाणु से होता है और इसकी पहचान का परीक्षण कौन-सा है?", ["साल्मोनेला टाइफी — विडाल टेस्ट (Widal Test)", "विब्रियो कोलेरी — ELISA", "माइकोबैक्टीरियम — BCG", "क्लॉस्ट्रीडियम — डॉट्स"], 0, "टाइफाइड दूषित जल/भोजन से फैलकर छोटी आँत को प्रभावित करता है।", "MPESB PYQ"],
+        ["BCG (बैसिलस कैलमेट-गुएरिन) का टीका किस रोग से बचाव हेतु जन्म के समय लगाया जाता है?", ["क्षय रोग / टीबी (Tuberculosis)", "पोलियो", "टिटनेस", "खसरा"], 0, "टीबी माइकोबैक्टीरियम ट्यूबरकुलोसिस जीवाणु से होता है और इसके उपचार में DOTS प्रणाली प्रयुक्त होती है।", "MP वनरक्षक PYQ"],
+        ["DPT (ट्रिपल एंटीजन) का टीका बच्चों को किन तीन जीवाणु रोगों से बचाता है?", ["डिप्थीरिया, काली खाँसी (पर्टुसिस) और टिटनेस", "डेंगू, पोलियो और टाइफाइड", "दस्त, प्लेग और टीबी", "दाद, पीलिया और टिटनेस"], 0, "DPT = Diphtheria, Pertussis (Whooping Cough) और Tetanus।", "MP पुलिस PYQ"],
+        ["विश्व का पहला टीका (चेचक / Smallpox Vaccine, 1796) किसने विकसित किया था?", ["एडवर्ड जेनर (प्रतिरक्षा विज्ञान के जनक)", "लुई पाश्चर", "जोनास सॉल्क", "रॉबर्ट कोच"], 0, "एडवर्ड जेनर ने चेचक का टीका, लुई पाश्चर ने रेबीज का टीका तथा जोनास सॉल्क ने पोलियो का टीका खोजा।", "SSC / MP Police PYQ"],
+        ["कालाजार (Kala-azar) रोग का परजीवी और वाहक मक्खी क्रमशः हैं:", ["लीशमैनिया डोनोवानी — बालू मक्खी (Sand Fly)", "ट्रिपैनोसोमा — सीसी मक्खी", "प्लाज्मोडियम — एनाफिलीज", "एंटअमीबा — घरेलू मक्खी"], 0, "कालाजार अस्थि मज्जा व प्लीहा को प्रभावित करता है।", "MPSI PYQ"],
+        ["मिनामाता (Minamata) और इटाई-इटाई (Itai-Itai) रोग क्रमशः किन भारी धातुओं के प्रदूषण से होते हैं?", ["मिनामाता: पारा (Hg) | इटाई-इटाई: कैडमियम (Cd)", "मिनामाता: सीसा | इटाई-इटाई: आर्सेनिक", "मिनामाता: नाइट्रेट | इटाई-इटाई: फ्लोराइड", "दोनों लोहे की कमी से"], 0, "पारे से मिनामाता, कैडमियम से इटाई-इटाई, नाइट्रेट से ब्लू बेबी सिंड्रोम और आर्सेनिक से ब्लैक फुट रोग होता है।", "MP जेल प्रहरी PYQ"],
+        ["डेंगू (हड्डी तोड़ बुखार) और चिकनगुनिया किस मच्छर के काटने से फैलते हैं?", ["मादा एडीज इजिप्टी मच्छर", "मादा एनाफिलीज मच्छर", "क्यूलेक्स मच्छर", "बालू मक्खी"], 0, "एडीज इजिप्टी साफ रुके हुए पानी में पनपता है और दिन में काटता है।", "MP आबकारी PYQ"],
+        ["हीमोफीलिया (शाही रोग) और वर्णांधता (Color Blindness) किस प्रकार के रोग हैं?", ["X-सहलग्न आनुवंशिक रोग (Genetic Disorders)", "जीवाणु जनित रोग", "विषाणु जनित रोग", "विटामिन की कमी के रोग"], 0, "हीमोफीलिया में रक्त का थक्का नहीं जमता और वर्णांधता में लाल-हरे रंग की पहचान नहीं हो पाती।", "MPSI PYQ"]
+      ]);
+      expandFacts(8, [
+        ["हैजा (Cholera) का जीवाणु व प्रभावित अंग", "विब्रियो कोलेरी — छोटी आँत (दस्त व निर्जलीकरण)"],
+        ["टिटनेस (धनुष्टंकार / लॉकजॉ) का जीवाणु", "क्लॉस्ट्रीडियम टिटैनी — तंत्रिका तंत्र"],
+        ["कुष्ठ रोग (Leprosy / हैनसेन रोग) का जीवाणु", "माइकोबैक्टीरियम लेप्री (उपचार: MDT)"],
+        ["प्लेग (काली मौत / Black Death) का जीवाणु व वाहक", "यर्सिनिया पेस्टिस — चूहे का पिस्सू"],
+        ["निमोनिया (Pneumonia) का जीवाणु व प्रभावित अंग", "स्ट्रेप्टोकोकस निमोनी — फेफड़े"],
+        ["रेबीज (हाइड्रोफोबिया) का कारण व टीका खोजकर्ता", "रैब्डो वायरस (कुत्ते के काटने से) — लुई पाश्चर"],
+        ["पोलियो (Poliomyelitis) का कारण व ओरल ड्रॉप खोजकर्ता", "पोलियो वायरस — अल्बर्ट सेबिन (इंजेक्शन: जोनास सॉल्क)"],
+        ["हेपेटाइटिस / पीलिया (Jaundice) से प्रभावित अंग", "यकृत (Liver — रक्त में बिलिरुबिन बढ़ना)"],
+        ["चेचक (Smallpox) व छोटी माता (Chickenpox) के वायरस", "क्रमशः वेरियोला वायरस व वेरिसेला ज़ोस्टर वायरस"],
+        ["कोविड-19 (COVID-19) का विषाणु व जाँच परीक्षण", "SARS-CoV-2 — RT-PCR टेस्ट"],
+        ["निद्रा रोग (Sleeping Sickness) का परजीवी व वाहक", "ट्रिपैनोसोमा प्रोटोजोआ — सीसी मक्खी (Tse-tse fly)"],
+        ["अमीबियासिस (पेचिश) का परजीवी", "एंटअमीबा हिस्टोलिटिका (बड़ी आँत)"],
+        ["पायरिया (Pyorrhea) का परजीवी व प्रभावित अंग", "एंटअमीबा जिन्जिवेलिस — मसूड़े"],
+        ["एथलीट फुट, दाद (Ringworm) व गंजापन का कारण", "कवक (Fungi — टीनिया/ट्राइकोफाइटॉन)"],
+        ["फाइलेरिया (हाथीपाँव) का कारण व वाहक", "वुचेरेरिया बैंक्रॉफ्टी कृमि — क्यूलेक्स मच्छर"],
+        ["डाउन सिंड्रोम (मंगोलिज़्म) में गुणसूत्र स्थिति", "21वें जोड़े में ट्राइसोमी (कुल 47 गुणसूत्र)"],
+        ["टर्नर सिंड्रोम (महिलाओं में) गुणसूत्र संख्या", "45 गुणसूत्र (44 + XO)"],
+        ["क्लाइनफेल्टर सिंड्रोम (पुरुषों में) गुणसूत्र संख्या", "47 गुणसूत्र (44 + XXY)"],
+        ["कैंसर के अध्ययन व उपचार में प्रयुक्त समस्थानिक", "ऑन्कोलॉजी — कोबाल्ट-60 (गामा किरणें)"],
+        ["ल्यूकेमिया (रक्त कैंसर) में क्या बढ़ जाता है", "श्वेत रक्त कणिकाओं (WBC) की अनियंत्रित वृद्धि"],
+        ["ऑस्टियोपोरोसिस रोग किसकी कमी से होता है", "कैल्शियम व विटामिन D (हड्डियाँ कमजोर व छिद्रिल)"],
+        ["पेयजल में नाइट्रेट की अधिकता से शिशुओं में रोग", "ब्लू बेबी सिंड्रोम (मीथेमोग्लोबिनेमिया)"],
+        ["मलेरिया की प्रसिद्ध औषधि कुनैन का प्राकृतिक स्रोत", "सिनकोना वृक्ष की छाल"]
+      ], (k) => `मानव रोग व प्रतिरक्षा में '${k}' के लिए सही उत्तर चुनें:`, (k, v) => `${k}: ${v}।`, (k, v) => `'${v}' किस रोग या स्वास्थ्य तथ्य से संबंधित है?`, (k, v) => `'${v}' का संबंध '${k}' से है।`, "जीव विज्ञान PYQ");
+
+      /* ==================== TOPIC 9: आनुवंशिकी, DNA/RNA एवं जैव प्रौद्योगिकी (55 PYQs) ==================== */
+      addItems(9, [
+        ["आनुवंशिकी का जनक (Father of Genetics) किसे कहा जाता है और उन्होंने किस पौधे पर प्रयोग किया?", ["ग्रेगर जॉन मेंडल — उद्यान मटर (Pisum sativum)", "चार्ल्स डार्विन — गुलाब", "वाटसन एवं क्रिक — मक्का", "हरगोविंद खुराना — गेहूँ"], 0, "मेंडल ने मटर के 7 जोड़ी विपर्यासी लक्षणों पर प्रयोग कर वंशागति के 3 नियम दिए।", "MP पुलिस PYQ"],
+        ["DNA की द्विकुंडलिनी संरचना (Double Helix Model, 1953) किसने प्रस्तुत की थी?", ["जेम्स वाटसन और फ्रांसिस क्रिक", "फ्रेडरिक मिशर", "हरगोविंद खुराना", "ग्रेगर मेंडल"], 0, "वाटसन व क्रिक (विल्किंस व रोज़ालिंड फ्रैंकलिन के एक्स-रे डेटा से) को 1962 का नोबेल मिला।", "MPSI PYQ"],
+        ["DNA और RNA में कौन-सा नाइट्रोजनी क्षार (Nitrogenous Base) भिन्न होता है?", ["DNA में थायमिन (T), जबकि RNA में यूरेसिल (U)", "DNA में एडेनिन, RNA में ग्वानिन", "DNA में साइटोसिन, RNA में थायमिन", "दोनों के क्षार बिल्कुल समान हैं"], 0, "DNA में A, T, G, C तथा RNA में A, U, G, C क्षार होते हैं (A=T, G≡C)।", "MPESB PYQ"],
+        ["मानव की प्रत्येक कायिक कोशिका में कुल कितने गुणसूत्र (Chromosomes) होते हैं?", ["46 गुणसूत्र (23 जोड़ी: 22 जोड़ी अलिंग + 1 जोड़ी लिंग)", "44 गुणसूत्र", "48 गुणसूत्र", "23 गुणसूत्र"], 0, "युग्मकों (शुक्राणु/अंडाणु) में अगुणित 23 गुणसूत्र होते हैं।", "MP वनरक्षक PYQ"],
+        ["प्रयोगशाला में कृत्रिम जीन संश्लेषण व आनुवंशिक कूट (Genetic Code) की व्याख्या के लिए किस भारतीय वैज्ञानिक को 1968 का नोबेल मिला?", ["डॉ. हरगोविंद खुराना", "सी.वी. रमन", "जगदीश चंद्र बोस", "वेंकटरमन रामकृष्णन"], 0, "डॉ. हरगोविंद खुराना ने प्रोटीन संश्लेषण में न्यूक्लियोटाइड क्रम (जेनेटिक कोड) की भूमिका सिद्ध की।", "MP पुलिस PYQ"],
+        ["DNA फिंगरप्रिंटिंग (DNA Profiling) तकनीक के विश्व जनक और भारत में जनक क्रमशः कौन हैं?", ["विश्व: एलेक जेफ्रीज | भारत: डॉ. लालजी सिंह", "विश्व: वाटसन | भारत: खुराना", "विश्व: मेंडल | भारत: स्वामीनाथन", "विश्व: मुल्लिस | भारत: भाभा"], 0, "DNA फिंगरप्रिंटिंग अपराध जाँच व पितृत्व पहचान में प्रयुक्त होती है (हैदराबाद में CDFD स्थित है)।", "MPSI PYQ"],
+        ["विश्व का पहला क्लोन स्तनधारी जीव कौन-सा था (1996, इयान विलमुट द्वारा)?", ["डॉली भेड़ (Dolly Sheep)", "गरिमा भैंस", "नूरी बकरी", "समरूपा"], 0, "स्कॉटलैंड के रोज़लिन इंस्टीट्यूट में 1996 में डॉली भेड़ का क्लोन तैयार किया गया।", "SSC / MP Police PYQ"],
+        ["DNA को विशिष्ट स्थानों से काटने वाले एंजाइम ('आण्विक कैंची' / Molecular Scissors) क्या कहलाते हैं?", ["प्रतिबंधन एंडोन्यूक्लिएज (Restriction Endonuclease)", "DNA लाइगेज", "DNA पॉलीमरेज", "एमाइलेज"], 0, "प्रतिबंधन एंजाइम DNA काटते हैं और DNA लाइगेज ('आण्विक गोंद') DNA के खंडों को जोड़ता है।", "MP जेल प्रहरी PYQ"],
+        ["PCR (Polymerase Chain Reaction — DNA की लाखों प्रतियाँ बनाने की तकनीक) के आविष्कारक कौन हैं?", ["कैरी मुल्लिस (Kary Mullis)", "एलेक जेफ्रीज", "इयान विलमुट", "रॉबर्ट हुक"], 0, "PCR में ताप-स्थायी Taq पॉलीमरेज एंजाइम का उपयोग होता है।", "MPESB PYQ"],
+        ["CRISPR-Cas9 तकनीक किस क्षेत्र से संबंधित है?", ["जीन एडिटिंग (Gene Editing — सटीक DNA संशोधन)", "सौर ऊर्जा", "रॉकेट प्रक्षेपण", "मृदा परीक्षण"], 0, "CRISPR-Cas9 से जीवों के DNA में सटीक संशोधन किया जाता है (2020 रसायन नोबेल: डौडना व चारपेंटियर)।", "MPSI PYQ"]
+      ]);
+      expandFacts(9, [
+        ["'जीन' (Gene) शब्द का सर्वप्रथम प्रयोग (1909)", "विल्हेम जोहानसन (आनुवंशिकता की मूल इकाई)"],
+        ["'जेनेटिक्स' (Genetics) शब्द किसने दिया (1905)", "विलियम बेटसन"],
+        ["DNA में पाई जाने वाली शर्करा", "डीऑक्सीराइबोज़ (5-कार्बन पेंटोज शर्करा)"],
+        ["RNA में पाई जाने वाली शर्करा", "राइबोज़ शर्करा (एकल रज्जुक / Single Stranded)"],
+        ["DNA से RNA बनने की प्रक्रिया", "अनुलेखन (Transcription)"],
+        ["RNA से प्रोटीन बनने की प्रक्रिया", "अनुवादन (Translation)"],
+        ["RNA से DNA बनने की प्रक्रिया (रेट्रोवायरस में)", "रिवर्स ट्रांसक्रिप्शन (टेमिन व बाल्टीमोर)"],
+        ["मेंडल का एकसंकर क्रॉस (F2 पीढ़ी) लक्षणप्ररूप अनुपात", "3 : 1 (जीनप्ररूप 1 : 2 : 1)"],
+        ["मेंडल का द्विसंकर क्रॉस (F2 पीढ़ी) लक्षणप्ररूप अनुपात", "9 : 3 : 3 : 1"],
+        ["गुणसूत्र (Chromosome) का नामकरण (1888)", "वाल्डेयर (खोज: हॉफमीस्टर/स्ट्रासबर्गर)"],
+        ["गुणसूत्र किस रासायनिक पदार्थ के बने होते हैं", "DNA और हिस्टोन प्रोटीन"],
+        ["DNA की न्यूक्लियोटाइड इकाई के तीन घटक", "शर्करा, फॉस्फेट समूह और नाइट्रोजनी क्षार"],
+        ["DNA के दो रज्जुकों को जोड़ने वाला बंध", "हाइड्रोजन बंध (A=T दो बंध, G≡C तीन बंध)"],
+        ["संदेशवाहक, राइबोसोमल व स्थानांतरण RNA", "क्रमशः mRNA, rRNA और tRNA"],
+        ["जेनेटिक कोड में कुल कोडॉन की संख्या", "64 कोडॉन (प्रारंभ कोडॉन AUG, 3 स्टॉप कोडॉन)"],
+        ["Bt कपास (आनुवंशिकतः रूपांतरित फसल) में Bt का अर्थ", "बैसिलस थ्यूरिनजिएंसिस जीवाणु (कीट प्रतिरोधी)"],
+        ["गोल्डन राइस (Golden Rice) किस विटामिन से समृद्ध है", "विटामिन A (बीटा-कैरोटीन)"],
+        ["DNA के खंडों को जोड़ने वाला 'आण्विक गोंद'", "DNA लाइगेज (DNA Ligase)"],
+        ["जंपिंग जीन (ट्रांसपोज़ॉन) की खोजकर्ता", "बारबरा मैक्लिंटॉक (मक्का पर प्रयोग)"],
+        ["मानव जीनोम परियोजना (HGP) कब पूर्ण हुई", "2003 ई. (लगभग 20,000–25,000 जीन)"],
+        ["केंद्रक अम्ल (न्यूक्लिक अम्ल / DNA) के प्रथम खोजकर्ता", "फ्रेडरिक मिशर (1869, न्यूक्लिन नाम दिया)"],
+        ["एक जीन-एक एंजाइम परिकल्पना", "बीडल और टैटम"],
+        ["DNA से DNA की प्रतिलिपि बनना", "प्रतिकृतिकरण (Replication)"]
+      ], (k) => `आनुवंशिकी एवं जैव प्रौद्योगिकी में '${k}' के लिए सही उत्तर चुनें:`, (k, v) => `${k}: ${v}।`, (k, v) => `'${v}' किस आनुवंशिक तथ्य से संबंधित है?`, (k, v) => `'${v}' का संबंध '${k}' से है।`, "जीव विज्ञान PYQ");
+
+      /* ==================== TOPIC 10: पादप कार्यिकी: प्रकाश संश्लेषण, हार्मोन व रोग (55 PYQs) ==================== */
+      addItems(10, [
+        ["प्रकाश संश्लेषण (Photosynthesis) की प्रक्रिया में मुक्त होने वाली ऑक्सीजन (O2) किससे प्राप्त होती है?", ["जल (H2O) के प्रकाश-अपघटन से", "कार्बन डाइऑक्साइड (CO2) से", "ग्लूकोज से", "वायुमंडल से"], 0, "प्रकाश संश्लेषण में जल के प्रकाशिक अपघटन से O2 मुक्त होती है और CO2 का अपचयन होकर ग्लूकोज बनता है।", "MP पुलिस PYQ"],
+        ["पर्णहरित (Chlorophyll) के केंद्र में कौन-सी धातु का परमाणु उपस्थित होता है?", ["मैग्नीशियम (Magnesium — Mg)", "लोहा", "कैल्शियम", "ताँबा"], 0, "क्लोरोफिल में मैग्नीशियम (Mg) तथा हीमोग्लोबिन में लोहा (Fe) धातु पाई जाती है।", "MPSI PYQ"],
+        ["प्रकाश संश्लेषण की दर किस रंग के प्रकाश में सर्वाधिक और किस रंग में न्यूनतम होती है?", ["सर्वाधिक: लाल व नीला प्रकाश | न्यूनतम: हरा प्रकाश", "सर्वाधिक: हरा | न्यूनतम: लाल", "सर्वाधिक: बैंगनी | न्यूनतम: नीला", "सभी रंगों में समान"], 0, "पत्तियाँ हरे प्रकाश को परावर्तित करती हैं, अतः हरे रंग में प्रकाश संश्लेषण न्यूनतम होता है।", "MPESB PYQ"],
+        ["पौधों में जड़ों से जल व खनिज ऊपर ले जाने और पत्तियों से भोजन सभी भागों तक पहुँचाने वाले ऊतक क्रमशः हैं:", ["जल: जाइलम (Xylem) | भोजन: फ्लोएम (Phloem)", "जल: फ्लोएम | भोजन: जाइलम", "दोनों जाइलम", "दोनों फ्लोएम"], 0, "जाइलम (ज से जल) एकदिशीय जल परिवहन और फ्लोएम (फ से फूड) द्विदिशीय भोजन परिवहन करता है।", "MP पुलिस PYQ"],
+        ["कौन-सा एकमात्र पादप हार्मोन गैसीय अवस्था में पाया जाता है और फलों को प्राकृतिक रूप से पकाता है?", ["एथिलीन (Ethylene — C2H4)", "ऑक्सिन", "जिबरेलिन", "साइटोकाइनिन"], 0, "एथिलीन प्राकृतिक फल पकाने वाला गैसीय हार्मोन है (कृत्रिम रूप से एसिटिलीन/कैल्शियम कार्बाइड का उपयोग होता है)।", "MP वनरक्षक PYQ"],
+        ["धान का प्रसिद्ध 'खैरा रोग' (Khaira Disease) किस सूक्ष्म पोषक तत्व की कमी से होता है?", ["जस्ता (Zinc — Zn) की कमी", "लोहे की कमी", "बोरॉन की कमी", "नाइट्रोजन की कमी"], 0, "धान में खैरा रोग जस्ते की कमी से, नींबू में डाईबैक ताँबे की कमी से और फूलगोभी में व्हिपटेल मोलिब्डेनम की कमी से होता है।", "MPSI PYQ"],
+        ["पौधों की पत्तियों से जल का वाष्प के रूप में उड़ना क्या कहलाता है और यह किस यंत्र से मापा जाता है?", ["वाष्पोत्सर्जन (Transpiration) — पोटोमीटर (Potometer)", "प्रकाश संश्लेषण — ऑक्सैनोमीटर", "परासरण — बैरोमीटर", "श्वसन — कैलोरीमीटर"], 0, "वाष्पोत्सर्जन रंध्रों (Stomata) द्वारा होता है और इसकी दर पोटोमीटर से मापी जाती है।", "SSC / MP Police PYQ"],
+        ["पौधों की वृद्धि दर (Growth Rate) मापने के लिए किस यंत्र का उपयोग होता है (भारतीय वैज्ञानिक जे.सी. बोस से संबद्ध)?", ["क्रेस्कोग्राफ / ऑक्सैनोमीटर", "पोटोमीटर", "लैक्टोमीटर", "अमीटर"], 0, "जगदीश चंद्र बोस ने पौधों में संवेदनशीलता व वृद्धि मापने हेतु क्रेस्कोग्राफ का आविष्कार किया।", "MP आबकारी PYQ"],
+        ["किस पादप हार्मोन को 'वृद्धि रोधक' या 'तनाव हार्मोन' (Stress Hormone) कहा जाता है?", ["एब्सिसिक अम्ल (ABA — Abscisic Acid)", "ऑक्सिन", "जिबरेलिन", "साइटोकाइनिन"], 0, "ABA बीजों की सुप्तावस्था बनाए रखता है, रंध्र बंद करता है और पत्तियों के झड़ने (विलगन) को प्रेरित करता है।", "MP जेल प्रहरी PYQ"],
+        ["आलू का प्रसिद्ध 'पछेती अंगमारी' (Late Blight of Potato — आयरिश अकाल कारण) किससे होता है?", ["फाइटोफ्थोरा इन्फेस्टैंस (कवक)", "ज़ैन्थोमोनास जीवाणु", "TMV विषाणु", "जस्ते की कमी"], 0, "गन्ने का लाल सड़न रोग (Red Rot) भी कोलेटोट्राइकम फॉल्केटम कवक से होता है।", "MPESB PYQ"]
+      ]);
+      expandFacts(10, [
+        ["ऑक्सिन (Auxin) पादप हार्मोन का कार्य", "शीर्ष प्रमुखता, कोशिका दीर्गीकरण व खरपतवार नाशी (2,4-D)"],
+        ["जिबरेलिन (Gibberellin) हार्मोन का कार्य", "बौने पौधों की लंबाई बढ़ाना व बीजों की सुप्तावस्था तोड़ना"],
+        ["साइटोकाइनिन (Cytokinin) हार्मोन का कार्य", "कोशिका विभाजन को तीव्र करना व जीर्णता रोकना"],
+        ["फ्लोरिजेन (Florigen) हार्मोन का कार्य", "पौधों में पुष्प खिलने (Flowering) को प्रेरित करना"],
+        ["ट्रॉमैटिन (Traumatin) हार्मोन का कार्य", "पौधों के घाव भरने (Wound Healing) में सहायक"],
+        ["प्रकाश संश्लेषण की प्रकाशिक अभिक्रिया (Light Reaction)", "हरितलवक के ग्रैना (Grana) भाग में संपन्न"],
+        ["प्रकाश संश्लेषण की अप्रकाशिक अभिक्रिया (कैल्विन चक्र)", "हरितलवक के स्ट्रोमा (Stroma) भाग में संपन्न"],
+        ["पौधों में भोजन किस रूप में संचित होता है", "स्टार्च (मंड) के रूप में"],
+        ["कीटभक्षी पौधे (घटपर्णी / वीनस फ्लाईट्रैप) कीट क्यों खाते हैं", "मृदा में नाइट्रोजन की कमी पूरी करने हेतु"],
+        ["दलहनी फसलों की जड़ों की गाँठों में नाइट्रोजन स्थिरीकरण जीवाणु", "राइज़ोबियम (Rhizobium)"],
+        ["नींबू का कैंकर (Citrus Canker) रोग का कारक", "ज़ैन्थोमोनास सिट्राई (जीवाणु)"],
+        ["तम्बाकू का मोज़ेक रोग (TMV) का कारक", "टोबैको मोज़ेक वायरस (पहला खोजा गया विषाणु — इवानोवस्की)"],
+        ["मूँगफली का टिक्का (Tikka) रोग का कारक", "सर्कोस्पोरा पर्सोनेटा (कवक)"],
+        ["गन्ने का लाल सड़न (Red Rot) रोग का कारक", "कोलेटोट्राइकम फॉल्केटम (कवक)"],
+        ["गेहूँ का किट्ट (Rust) व कंडुआ (Smut) रोग", "पक्सीनिया व अस्टिलैगो (कवक)"],
+        ["सेब का आंतरिक कॉर्क व चुकंदर का हार्ट रॉट", "बोरॉन (Boron) तत्व की कमी से"],
+        ["मटर का मार्श रोग किस तत्व की कमी से", "मैंगनीज (Mn) की कमी से"],
+        ["पौधों के तीन प्राथमिक वृहद पोषक तत्व (NPK)", "नाइट्रोजन (N), फॉस्फोरस (P) और पोटेशियम (K)"],
+        ["पत्ती के रंध्र (Stomata) खुलने-बंद होने का नियंत्रण", "द्वार कोशिकाएँ (Guard Cells) व पोटेशियम आयन"],
+        ["वृक्ष की आयु (Age of Tree) ज्ञात करने की विधि", "वार्षिक वलयों (Annual Rings) की गिनती — डेंड्रोक्रोनोलॉजी"],
+        ["छुई-मुई (Mimosa pudica) की पत्तियों का स्पर्श से सिकुड़ना", "कंपानुकुंचन (Seismonastic Movement)"],
+        ["हल्दी, अदरक व आलू पौधे के किस भाग के रूपांतरण हैं", "भूमिगत तना (प्रकंद व कंद)"],
+        ["गाजर, मूली, शलजम व शकरकंद पौधे का कौन-सा भाग हैं", "जड़ (Root)"]
+      ], (k) => `पादप कार्यिकी एवं पादप रोगों में '${k}' के लिए सही उत्तर चुनें:`, (k, v) => `${k}: ${v}।`, (k, v) => `'${v}' किस पादप तथ्य से संबंधित है?`, (k, v) => `'${v}' का संबंध '${k}' से है।`, "जीव विज्ञान PYQ");
+
+      /* ==================== TOPIC 11: पारिस्थितिकी, जैव विविधता एवं जीवविज्ञान की शाखाएँ (55 PYQs) ==================== */
+      addItems(11, [
+        ["'पारिस्थितिकी तंत्र' (Ecosystem) शब्द का सर्वप्रथम प्रयोग 1935 में किसने किया था?", ["ए.जी. टैंसले (A.G. Tansley)", "अर्नस्ट हेकेल", "रेमंड लिंडमैन", "ई.ओ. विल्सन"], 0, "अर्नस्ट हेकेल ने 'इकोलॉजी' (1869) और ए.जी. टैंसले ने 'इकोसिस्टम' (1935) शब्द दिया।", "MP पुलिस PYQ"],
+        ["खाद्य श्रृंखला में एक पोषण स्तर से अगले स्तर में ऊर्जा स्थानांतरण का '10% नियम' किसने दिया?", ["रेमंड लिंडमैन (1942)", "चार्ल्स एल्टन", "ओडम", "डार्विन"], 0, "लिंडमैन के 10% नियम के अनुसार केवल 10% ऊर्जा अगले पोषण स्तर में जाती है और 90% ऊष्मा रूप में व्यय होती है।", "MPSI PYQ"],
+        ["किसी भी पारिस्थितिकी तंत्र में ऊर्जा का पिरामिड (Pyramid of Energy) सदैव कैसा होता है?", ["सदैव सीधा (Always Upright)", "सदैव उल्टा", "सीधा या उल्टा दोनों", "वृत्ताकार"], 0, "ऊर्जा प्रवाह सदैव एकदिशीय होता है, अतः ऊर्जा का पिरामिड हर पारिस्थितिकी तंत्र में सीधा बनता है।", "MPESB PYQ"],
+        ["विश्व में सर्वाधिक जैव विविधता (Biodiversity) किस प्रकार के बायोम में पाई जाती है?", ["उष्णकटिबंधीय वर्षावन (Tropical Rainforests)", "टुंड्रा प्रदेश", "मरुस्थल", "शीतोष्ण घास मैदान"], 0, "भूमध्यरेखीय उष्णकटिबंधीय वर्षावनों (जैसे अमेज़न — 'पृथ्वी के फेफड़े') में सर्वाधिक जैव विविधता होती है।", "MP वनरक्षक PYQ"],
+        ["संकटापन्न (Endangered) प्रजातियों की 'रेड डेटा बुक' (Red Data Book) किस संस्था द्वारा जारी की जाती है?", ["IUCN (स्विट्जरलैंड)", "WWF", "UNEP", "WHO"], 0, "IUCN (International Union for Conservation of Nature) 1964 से रेड डेटा बुक प्रकाशित करता है।", "MP पुलिस PYQ"],
+        ["भारत में 'जैव विविधता के हॉटस्पॉट' (Biodiversity Hotspots) कितने हैं और प्रमुख कौन-से हैं?", ["4 हॉटस्पॉट (हिमालय, पश्चिमी घाट, इंडो-बर्मा, सुंडालैंड)", "2 हॉटस्पॉट", "8 हॉटस्पॉट", "10 हॉटस्पॉट"], 0, "हॉटस्पॉट अवधारणा नॉर्मन मायर्स ने दी थी; भारत में पश्चिमी घाट व पूर्वी हिमालय प्रमुख हैं।", "MPSI PYQ"],
+        ["'प्रोजेक्ट टाइगर' (1973) और 'वन्यजीव संरक्षण अधिनियम' (1972) भारत में किस उद्देश्य से लागू हुए?", ["वन्यजीवों व बाघों के संरक्षण हेतु", "केवल खनन बढ़ाने हेतु", "केवल शहरीकरण हेतु", "विदेशी व्यापार हेतु"], 0, "1972 में वन्यजीव संरक्षण अधिनियम और 1 अप्रैल 1973 को प्रोजेक्ट टाइगर प्रारंभ हुआ।", "MP जेल प्रहरी PYQ"],
+        ["पृथ्वी का सबसे बड़ा और सबसे स्थायी पारिस्थितिकी तंत्र कौन-सा है?", ["महासागर (समुद्री पारिस्थितिकी तंत्र)", "मरुस्थल", "वन", "घास का मैदान"], 0, "पृथ्वी के ~71% भाग पर फैले महासागर सबसे बड़े व स्थायी पारिस्थितिकी तंत्र हैं।", "MP पुलिस PYQ"],
+        ["पारिस्थितिकी तंत्र में 'प्रकृति का मेहतर' (Scavengers / अपघटक) किसे कहा जाता है?", ["जीवाणु और कवक (Decomposers)", "हरे पौधे", "शाकाहारी जंतु", "मांसाहारी जंतु"], 0, "जीवाणु व कवक मृत कार्बनिक पदार्थों को सरल अकार्बनिक तत्वों में अपघटित कर पोषक चक्र चलाते हैं।", "SSC / MP Police PYQ"],
+        ["चिपको आंदोलन (1973, उत्तराखंड — वृक्ष संरक्षण) के प्रमुख प्रणेता कौन थे?", ["सुंदरलाल बहुगुणा (व चंडी प्रसाद भट्ट)", "मेधा पाटकर", "सालिम अली", "एम.एस. स्वामीनाथन"], 0, "सुंदरलाल बहुगुणा ने पेड़ों को कटने से बचाने हेतु चिपको आंदोलन का नेतृत्व किया।", "MP आबकारी PYQ"]
+      ]);
+      expandFacts(11, [
+        ["एपीकल्चर (Apiculture)", "मधुमक्खी पालन का अध्ययन"],
+        ["सेरीकल्चर (Sericulture)", "रेशम कीट पालन का अध्ययन"],
+        ["पिसीकल्चर (Pisciculture)", "मत्स्य (मछली) पालन का अध्ययन"],
+        ["वर्मीकल्चर (Vermiculture)", "केंचुआ पालन (जैविक खाद निर्माण)"],
+        ["विटीकल्चर (Viticulture)", "अंगूर की खेती का अध्ययन"],
+        ["हॉर्टिकल्चर (Horticulture)", "बागवानी (फल, फूल, सब्जी) का अध्ययन"],
+        ["सिल्वीकल्चर (Silviculture)", "वनों व काष्ठीय पेड़ों का संवर्धन"],
+        ["हाइड्रोपोनिक्स (Hydroponics)", "बिना मिट्टी के केवल जल में पौधे उगाना"],
+        ["ऑर्निथोलॉजी (Ornithology)", "पक्षियों का वैज्ञानिक अध्ययन (भारत के बर्डमैन: सालिम अली)"],
+        ["एंटोमोलॉजी (Entomology)", "कीटों का वैज्ञानिक अध्ययन"],
+        ["इक्थियोलॉजी (Ichthyology)", "मछलियों का वैज्ञानिक अध्ययन"],
+        ["हर्पेटोलॉजी (Herpetology)", "सरीसृपों एवं उभयचरों का अध्ययन"],
+        ["ऑफियोलॉजी (Ophiology)", "साँपों का वैज्ञानिक अध्ययन"],
+        ["पोमोलॉजी (Pomology)", "फलों का वैज्ञानिक अध्ययन"],
+        ["एंथोलॉजी (Anthology)", "पुष्पों (फूलों) का अध्ययन"],
+        ["पेडोलॉजी (Pedology)", "मृदा (मिट्टी) का वैज्ञानिक अध्ययन"],
+        ["पैलियोन्टोलॉजी (Paleontology)", "जीवाश्मों का वैज्ञानिक अध्ययन"],
+        ["जिरोंटोलॉजी (Gerontology)", "वृद्धावस्था व आयु वृद्धि का अध्ययन"],
+        ["विश्व पर्यावरण दिवस", "5 जून (1974 से प्रारंभ)"],
+        ["विश्व जैव विविधता दिवस", "22 मई"],
+        ["विश्व आर्द्रभूमि (रामसर) दिवस", "2 फरवरी (रामसर संधि 1971, ईरान)"],
+        ["विश्व ओजोन परत संरक्षण दिवस", "16 सितंबर (मॉन्ट्रियल प्रोटोकॉल 1987)"],
+        ["स्व-स्थाने (In-situ) संरक्षण के उदाहरण", "राष्ट्रीय उद्यान, अभयारण्य, बायोस्फीयर रिजर्व"]
+      ], (k) => `पारिस्थितिकी व जीवविज्ञान की शाखाओं में '${k}' का सही अर्थ चुनें:`, (k, v) => `${k}: ${v}।`, (k, v) => `'${v}' को जीवविज्ञान में किस नाम से जाना जाता है?`, (k, v) => `'${v}' का संबंध '${k}' से है।`, "जीव विज्ञान PYQ");
+
+      /* ==================== TOPIC 12: भौतिक विज्ञान (Physics — 180 UNIQUE PYQs) ==================== */
+      addItems(12, [
+        ["बल (Force) का SI मात्रक क्या है और यह किस नियम से परिभाषित होता है?", ["न्यूटन (Newton) — न्यूटन का प्रथम व द्वितीय नियम (F = ma)", "जूल — तृतीय नियम", "वाट — गुरुत्वाकर्षण नियम", "पास्कल — आर्किमिडीज नियम"], 0, "न्यूटन के प्रथम नियम से बल की परिभाषा (जड़त्व) और द्वितीय नियम से बल का व्यंजक F = ma मिलता है।", "MP पुलिस PYQ"],
+        ["रॉकेट का प्रक्षेपण (Rocket Propulsion) भौतिकी के किस सिद्धांत पर कार्य करता है?", ["न्यूटन का तृतीय नियम व रेखीय संवेग संरक्षण", "ओम का नियम", "पास्कल का नियम", "बर्नौली का सिद्धांत"], 0, "प्रत्येक क्रिया के बराबर व विपरीत प्रतिक्रिया (तीसरा नियम) और संवेग संरक्षण से रॉकेट ऊपर उठता है।", "MPSI PYQ"],
+        ["पृथ्वी से किसी वस्तु का पलायन वेग (Escape Velocity) कितना होता है?", ["11.2 किमी/सेकंड", "9.8 मी/सेकंड", "7.9 किमी/सेकंड", "2.4 किमी/सेकंड"], 0, "11.2 km/s वेग से फेंकी गई वस्तु पृथ्वी के गुरुत्वाकर्षण से बाहर निकल जाती है (चंद्रमा पर 2.38 km/s)।", "MPESB PYQ"],
+        ["वर्षा की बूँदों का गोलाकार होना और सुई का पानी पर तैरना किस गुण के कारण होता है?", ["पृष्ठ तनाव (Surface Tension)", "श्यानता", "केशिकत्व", "प्रत्यास्थता"], 0, "पृष्ठ तनाव द्रव के पृष्ठ क्षेत्रफल को न्यूनतम (गोलाकार) करने का प्रयास करता है।", "MP वनरक्षक PYQ"],
+        ["लालटेन की बत्ती में तेल का ऊपर चढ़ना और पौधों में जल का चढ़ना किस घटना के उदाहरण हैं?", ["केशिकत्व (Capillarity)", "पृष्ठ तनाव", "उत्प्लावन बल", "अपवर्तन"], 0, "पतली केशनली में द्रव के ऊपर चढ़ने या नीचे उतरने को केशिकत्व कहते हैं।", "MP पुलिस PYQ"],
+        ["हीरे का चमकना, रेगिस्तान में मरीचिका और ऑप्टिकल फाइबर प्रकाश की किस घटना पर आधारित हैं?", ["पूर्ण आंतरिक परावर्तन (Total Internal Reflection)", "प्रकाश का विवर्तन", "प्रकाश का प्रकीर्णन", "व्यतिकरण"], 0, "क्रांतिक कोण से अधिक कोण पर आपतन होने पर पूर्ण आंतरिक परावर्तन होता है।", "MPSI PYQ"],
+        ["आकाश का नीला रंग और सूर्योदय-सूर्यास्त के समय सूर्य का लाल दिखना किस घटना के कारण होता है?", ["प्रकाश का प्रकीर्णन (Scattering of Light)", "अपवर्तन", "परावर्तन", "ध्रुवण"], 0, "नीले रंग की तरंगदैर्घ्य कम होने से प्रकीर्णन सर्वाधिक और लाल का प्रकीर्णन न्यूनतम होता है।", "SSC / MP Police PYQ"],
+        ["तारों का टिमटिमाना और पानी में डूबी पेंसिल का मुड़ा दिखना किस घटना के कारण होता है?", ["प्रकाश का अपवर्तन (Refraction of Light)", "प्रकीर्णन", "विवर्तन", "परावर्तन"], 0, "माध्यम बदलने पर प्रकाश किरण का अपने पथ से विचलित होना अपवर्तन कहलाता है।", "MP जेल प्रहरी PYQ"],
+        ["निकट दृष्टि दोष (Myopia) और दूर दृष्टि दोष (Hypermetropia) के निवारण में क्रमशः कौन-से लेंस प्रयुक्त होते हैं?", ["निकट: अवतल लेंस (Concave) | दूर: उत्तल लेंस (Convex)", "निकट: उत्तल | दूर: अवतल", "दोनों में बेलनाकार लेंस", "दोनों में समतल कांच"], 0, "निकट दृष्टि में अवतल, दूर दृष्टि में उत्तल, जरा दृष्टि में द्विफोकसी और अबिंदुकता में बेलनाकार लेंस लगता है।", "MP पुलिस PYQ"],
+        ["वाहनों के साइड मिरर (पश्च दृश्य दर्पण) में और हेडलाइट/दाढ़ी बनाने में क्रमशः कौन-से दर्पण प्रयुक्त होते हैं?", ["साइड मिरर: उत्तल दर्पण | हेडलाइट व दाढ़ी: अवतल दर्पण", "साइड मिरर: अवतल | हेडलाइट: उत्तल", "दोनों में समतल दर्पण", "दोनों में उत्तल लेंस"], 0, "उत्तल दर्पण बड़ा दृश्य क्षेत्र व सीधा छोटा प्रतिबिंब देता है; अवतल दर्पण समानांतर किरण पुंज व बड़ा प्रतिबिंब देता है।", "MPSI PYQ"],
+        ["निर्वात (Vacuum) में प्रकाश की चाल कितनी होती है?", ["3 × 10⁸ मीटर/सेकंड", "332 मीटर/सेकंड", "1.5 × 10⁸ मीटर/सेकंड", "3 × 10⁵ मीटर/सेकंड"], 0, "प्रकाश विद्युत-चुंबकीय अनुप्रस्थ तरंग है जिसकी चाल निर्वात में 3 × 10⁸ m/s होती है।", "MP पुलिस PYQ"],
+        ["ध्वनि तरंगें किस प्रकार की तरंगें हैं और किस माध्यम में ध्वनि की चाल सर्वाधिक होती है?", ["अनुदैर्ध्य यांत्रिक तरंगें — ठोस (इस्पात) में सर्वाधिक", "अनुप्रस्थ तरंगें — निर्वात में सर्वाधिक", "विद्युत-चुंबकीय — गैस में सर्वाधिक", "अनुदैर्ध्य — निर्वात में सर्वाधिक"], 0, "ध्वनि निर्वात में नहीं चल सकती; चाल क्रम: ठोस > द्रव > गैस (वायु में 0°C पर 332 m/s)।", "MPESB PYQ"],
+        ["मनुष्य की श्रव्य आवृत्ति सीमा (Audible Range) कितनी होती है?", ["20 Hz से 20,000 Hz (20 kHz)", "20 Hz से कम", "20,000 Hz से अधिक", "100 Hz से 1000 Hz"], 0, "20 Hz से कम अवश्रव्य (Infrasonic) और 20,000 Hz से अधिक पराश्रव्य (Ultrasonic — सोनार/चमगादड़) होती हैं।", "MP वनरक्षक PYQ"],
+        ["किस तापमान पर सेल्सियस (°C) और फ़ारेनहाइट (°F) पैमाने का पाठ्यांक समान होता है?", ["-40° (माइनस 40 डिग्री)", "0°", "-273°", "32°"], 0, "C/5 = (F-32)/9 में C = F = -40 रखने पर दोनों बराबर आते हैं।", "MP पुलिस PYQ"],
+        ["जल का घनत्व (Density) अधिकतम और आयतन न्यूनतम किस तापमान पर होता है?", ["4°C पर", "0°C पर", "100°C पर", "-4°C पर"], 0, "4°C पर जल का घनत्व सर्वाधिक (1 g/cm³) होने के कारण ही सर्दियों में झील के नीचे मछलियाँ जीवित रहती हैं।", "MPSI PYQ"],
+        ["विद्युत बल्ब का फिलामेंट और विद्युत हीटर का तार क्रमशः किस धातु/मिश्रधातु के बने होते हैं?", ["बल्ब: टंगस्टन (उच्च गलनांक) | हीटर: नाइक्रोम", "बल्ब: ताँबा | हीटर: एल्युमिनियम", "बल्ब: नाइक्रोम | हीटर: टंगस्टन", "दोनों चाँदी के"], 0, "टंगस्टन का गलनांक ~3400°C तथा नाइक्रोम (Ni+Cr) का उच्च प्रतिरोध व उच्च गलनांक होता है।", "MP आबकारी PYQ"],
+        ["घरों में विद्युत उपकरण किस क्रम में जोड़े जाते हैं और फ्यूज तार की विशेषता क्या है?", ["समानांतर क्रम (Parallel) — फ्यूज तार: निम्न गलनांक, उच्च प्रतिरोध", "श्रेणी क्रम — उच्च गलनांक", "समानांतर क्रम — उच्च गलनांक", "श्रेणी क्रम — शून्य प्रतिरोध"], 0, "समानांतर क्रम में सभी उपकरणों को समान वोल्टेज (220V) मिलता है; फ्यूज तार सीसा + टिन का बनता है।", "MP पुलिस PYQ"],
+        ["विद्युत जनित्र (डायनेमो) और विद्युत मोटर क्रमशः किस ऊर्जा को किसमें बदलते हैं?", ["डायनेमो: यांत्रिक → विद्युत | मोटर: विद्युत → यांत्रिक", "डायनेमो: विद्युत → यांत्रिक | मोटर: यांत्रिक → विद्युत", "दोनों रासायनिक → विद्युत", "दोनों प्रकाश → विद्युत"], 0, "डायनेमो माइकल फैराडे के विद्युत-चुंबकीय प्रेरण के सिद्धांत पर कार्य करता है।", "MPSI PYQ"],
+        ["परमाणु बम (Atom Bomb) और हाइड्रोजन बम / सूर्य की ऊर्जा क्रमशः किन अभिक्रियाओं पर आधारित हैं?", ["परमाणु बम: नाभिकीय विखंडन | सूर्य व हाइड्रोजन बम: नाभिकीय संलयन", "परमाणु बम: संलयन | सूर्य: विखंडन", "दोनों विखंडन", "दोनों रासायनिक दहन"], 0, "सूर्य में हाइड्रोजन नाभिक जुड़कर हीलियम (संलयन) बनाते हैं; परमाणु रिएक्टर नियंत्रित विखंडन पर चलता है।", "MPESB PYQ"],
+        ["वायुयान की कार्यप्रणाली (लिफ्ट) और स्प्रेयर/एटमाइज़र किस वैज्ञानिक सिद्धांत पर कार्य करते हैं?", ["बर्नौली का प्रमेय (Bernoulli's Principle)", "पास्कल का नियम", "बॉयल का नियम", "कूलॉम का नियम"], 0, "बर्नौली प्रमेय के अनुसार तरल का वेग बढ़ने पर दाब घट जाता है।", "MP पुलिस PYQ"]
+      ]);
+      expandFacts(12, [
+        ["कार्य एवं ऊर्जा का SI मात्रक", "जूल (Joule)"],
+        ["शक्ति (Power) का SI मात्रक", "वाट (Watt — 1 अश्वशक्ति = 746 वाट)"],
+        ["दाब (Pressure) का SI मात्रक", "पास्कल (Pascal = N/m²)"],
+        ["विद्युत धारा का SI मात्रक", "एम्पियर (Ampere)"],
+        ["विभवांतर (Potential Difference) का मात्रक", "वोल्ट (Volt)"],
+        ["विद्युत प्रतिरोध का SI मात्रक", "ओम (Ohm — Ω)"],
+        ["विद्युत आवेश का SI मात्रक", "कूलॉम (Coulomb)"],
+        ["आवृत्ति (Frequency) का SI मात्रक", "हर्ट्ज़ (Hertz)"],
+        ["लेंस की क्षमता का SI मात्रक", "डायोप्टर (Dioptre — P = 1/f मीटर)"],
+        ["ध्वनि की प्रबलता/तीव्रता का मात्रक", "डेसीबल (Decibel — dB)"],
+        ["ज्योति तीव्रता का SI मात्रक", "कैंडेला (Candela)"],
+        ["चुंबकीय क्षेत्र की तीव्रता का मात्रक", "टेस्ला (Tesla)"],
+        ["चुंबकीय फ्लक्स का मात्रक", "वेबर (Weber)"],
+        ["विद्युत धारिता का मात्रक", "फैराड (Farad)"],
+        ["खगोलीय दूरी मापने का मात्रक (9.46 × 10¹⁵ मी.)", "प्रकाश वर्ष (Light Year — सबसे बड़ा पारसेक)"],
+        ["तरंगदैर्घ्य (Wavelength) मापने का मात्रक", "एंगस्ट्रॉम (1 Å = 10⁻¹⁰ मीटर)"],
+        ["वायुमंडलीय दाब मापने का यंत्र", "बैरोमीटर (अचानक गिरना = आँधी-तूफान)"],
+        ["वायु की आर्द्रता मापने का यंत्र", "हाइग्रोमीटर (Hygrometer)"],
+        ["द्रव का आपेक्षिक घनत्व मापने का यंत्र", "हाइड्रोमीटर (Hydrometer)"],
+        ["समुद्र की गहराई मापने का यंत्र", "फैदोमीटर (Fathometer)"],
+        ["दूध की शुद्धता मापने का यंत्र", "लैक्टोमीटर (Lactometer)"],
+        ["भूकंप की तीव्रता मापने का यंत्र", "सिस्मोग्राफ (रिक्टर स्केल)"],
+        ["अत्यधिक उच्च तापमान (सूर्य आदि) मापने का यंत्र", "पायरोमीटर (Pyrometer)"],
+        ["पवन का वेग मापने का यंत्र", "एनीमोमीटर (Anemometer)"],
+        ["विमान की ऊँचाई मापने का यंत्र", "अल्टीमीटर (Altimeter)"],
+        ["वाहन द्वारा तय दूरी मापने का यंत्र", "ओडोमीटर (Odometer)"],
+        ["पानी के नीचे डूबी वस्तुओं का पता लगाने की तकनीक", "सोनार (SONAR — पराश्रव्य तरंगें)"],
+        ["वायुयानों की स्थिति व गति जानने की तकनीक", "रडार (RADAR — रेडियो/माइक्रोवेव)"],
+        ["अदिश राशियों (Scalar Quantities) के उदाहरण", "दूरी, चाल, द्रव्यमान, समय, कार्य, ऊर्जा, दाब"],
+        ["सदिश राशियों (Vector Quantities) के उदाहरण", "विस्थापन, वेग, त्वरण, बल, संवेग, भार"],
+        ["गुरुत्वीय त्वरण (g) का मान अधिकतम व न्यूनतम", "ध्रुवों पर अधिकतम, विषुवत रेखा पर न्यूनतम (केंद्र पर 0)"],
+        ["चंद्रमा पर किसी वस्तु का भार पृथ्वी की तुलना में", "1/6 भाग (किंतु द्रव्यमान अपरिवर्तित रहता है)"],
+        ["हाइड्रोलिक ब्रेक व हाइड्रोलिक लिफ्ट का सिद्धांत", "पास्कल का नियम (Pascal's Law)"],
+        ["जहाज का समुद्र में तैरना व उत्प्लावन बल", "आर्किमिडीज का सिद्धांत"],
+        ["दूध से मक्खन निकालना व वाशिंग मशीन का सिद्धांत", "अपकेंद्रीय बल (Centrifugal Force)"],
+        ["प्राथमिक रंग (प्रकाश के — टीवी/मॉनिटर)", "लाल, हरा और नीला (RGB)"],
+        ["श्वेत प्रकाश का प्रिज्म से 7 रंगों में विभक्त होना", "वर्ण विक्षेपण (VIBGYOR — लाल विचलन कम, बैंगनी अधिक)"],
+        ["साबुन के बुलबुले व तेल की परत का रंगीन दिखना", "प्रकाश का व्यतिकरण (Interference)"],
+        ["स्पष्ट प्रतिध्वनि (Echo) सुनने की न्यूनतम दूरी", "लगभग 17 मीटर (16.6 मी.)"],
+        ["स्रोत व श्रोता की सापेक्ष गति से ध्वनि आवृत्ति में बदलाव", "डॉप्लर प्रभाव (Doppler Effect)"],
+        ["सूर्य से पृथ्वी तक ऊष्मा पहुँचने की विधि", "विकिरण (Radiation — माध्यम आवश्यक नहीं)"],
+        ["ठोसों में व द्रवों/गैसों में ऊष्मा संचरण विधि", "ठोस: चालन (Conduction) | द्रव/गैस: संवहन (Convection)"],
+        ["मानव शरीर का सामान्य तापमान", "37°C या 98.6°F या 310 K"],
+        ["परम शून्य तापमान (Absolute Zero)", "-273.15°C या 0 केल्विन"],
+        ["रेफ्रिजरेटर में थर्मोस्टेट का कार्य", "एक समान तापमान बनाए रखना"],
+        ["विद्युत का सर्वोत्तम चालक (Best Conductor)", "चाँदी (Silver), उसके बाद ताँबा"],
+        ["अर्धचालक (Semiconductor — डायोड/ट्रांजिस्टर) पदार्थ", "सिलिकॉन (Si) और जर्मेनियम (Ge)"],
+        ["ओम का नियम (Ohm's Law)", "V = IR (नियत ताप पर वोल्टेज धारा के समानुपाती)"],
+        ["ट्रांसफार्मर (Transformer) का कार्य", "केवल AC वोल्टेज को बढ़ाना (Step-up) या घटाना (Step-down)"],
+        ["रेक्टिफायर (Rectifier) और इनवर्टर का कार्य", "रेक्टिफायर: AC → DC | इनवर्टर: DC → AC"],
+        ["1 किलोवाट-घंटा (1 यूनिट बिजली) का मान", "3.6 × 10⁶ जूल"],
+        ["स्थायी चुंबक और अस्थायी विद्युत चुंबक का निर्माण", "स्थायी: इस्पात | अस्थायी: नरम लोहा"],
+        ["परमाणु रिएक्टर में मंदक (Moderator) व नियंत्रक छड़ें", "मंदक: भारी जल (D2O)/ग्रेफाइट | नियंत्रक: कैडमियम/बोरॉन"],
+        ["एक्स-रे (X-Rays) के खोजकर्ता", "विल्हेम रॉन्टजेन (1895)"],
+        ["रेडियोधर्मिता (Radioactivity) के खोजकर्ता", "हेनरी बेकरेल (रेडियम: मैडम क्यूरी)"],
+        ["सापेक्षता का सिद्धांत (E = mc²)", "अल्बर्ट आइंस्टीन (प्रकाश विद्युत प्रभाव हेतु नोबेल)"],
+        ["रमन प्रभाव (प्रकाश प्रकीर्णन — 28 फरवरी विज्ञान दिवस)", "डॉ. सी.वी. रमन (1930 भौतिकी नोबेल)"],
+        ["घड़ी की चाबी भरने पर संचित ऊर्जा", "स्थितिज ऊर्जा (Potential Energy)"],
+        ["बल्ब के अंदर भरी जाने वाली अक्रिय गैसें", "आर्गन और नाइट्रोजन"],
+        ["समतल दर्पण में पूरा प्रतिबिंब देखने हेतु न्यूनतम दर्पण ऊँचाई", "वस्तु की ऊँचाई का आधा (h/2)"],
+        ["समतल दर्पण की फोकस दूरी व क्षमता", "फोकस दूरी अनंत (∞), क्षमता शून्य (0)"],
+        ["स्वस्थ मानव नेत्र के लिए स्पष्ट दृष्टि की न्यूनतम दूरी", "25 सेंटीमीटर"],
+        ["आँख के किस भाग पर वस्तु का वास्तविक व उल्टा प्रतिबिंब बनता है", "रेटिना (दृष्टिपटल)"],
+        ["नेत्रदान (Eye Donation) में आँख का कौन-सा भाग दान होता है", "कॉर्निया (Cornea)"],
+        ["सोलर सेल (सौर ऊर्जा को विद्युत में बदलना) की सामग्री", "सिलिकॉन अर्धचालक"],
+        ["ध्वनि की चाल से अधिक वेग से चलने वाले विमान", "पराध्वनिक (Supersonic — मैक संख्या > 1)"],
+        ["उबलते पानी की अपेक्षा भाप से जलना अधिक कष्टदायक क्यों", "भाप में गुप्त ऊष्मा (Latent Heat) अधिक होती है"],
+        ["प्रेशर कुकर में खाना जल्दी क्यों पकता है", "उच्च दाब पर जल का क्वथनांक 100°C से बढ़ जाता है"],
+        ["थर्मस फ्लास्क की दीवारों पर चाँदी की पॉलिश क्यों", "विकिरण द्वारा ऊष्मा हानि रोकने हेतु"],
+        ["लोलक घड़ी (Pendulum Clock) गर्मियों में सुस्त क्यों पड़ती है", "लंबाई बढ़ने से आवर्तकाल (T = 2π√(l/g)) बढ़ जाता है"],
+        ["बर्फ पर स्केटिंग करना संभव क्यों है", "दाब बढ़ने से बर्फ का गलनांक घटकर पतली जल परत बनती है"],
+        ["मोबाइल चार्जर में लगा प्रमुख विद्युत उपकरण", "स्टेप-डाउन ट्रांसफार्मर व रेक्टिफायर"],
+        ["तड़ित चालक (Lightning Conductor — बेंजामिन फ्रैंकलिन)", "ताँबे का बना जो आकाशीय बिजली को पृथ्वी में भेजता है"],
+        ["अमीटर व वोल्टमीटर को परिपथ में जोड़ने का क्रम", "अमीटर: श्रेणी क्रम | वोल्टमीटर: समानांतर क्रम"],
+        ["1 नैनोमीटर (1 nm) का मान", "10⁻⁹ मीटर"],
+        ["विश्व की सबसे प्रबल मूलभूत शक्ति (नाभिक में)", "प्रबल नाभिकीय बल (Strong Nuclear Force)"],
+        ["प्रकाश तरंगों के अनुप्रस्थ होने का प्रमाण", "ध्रुवण (Polarization)"],
+        ["MRI (मेडिकल इमेजिंग) का पूर्ण रूप", "Magnetic Resonance Imaging"],
+        ["लेज़र (LASER) का आविष्कार", "थियोडोर मेमैन (1960)"],
+        ["इंद्रधनुष बनने में शामिल तीन प्रकाशीय घटनाएँ", "अपवर्तन, पूर्ण आंतरिक परावर्तन और वर्ण विक्षेपण"]
+      ], (k) => `भौतिक विज्ञान में '${k}' के लिए सही उत्तर चुनें:`, (k, v) => `${k}: ${v}।`, (k, v) => `'${v}' किस भौतिकी सिद्धांत/मात्रक/यंत्र से संबंधित है?`, (k, v) => `'${v}' का संबंध '${k}' से है।`, "भौतिक विज्ञान PYQ");
+
+      /* ==================== TOPIC 13: रसायन विज्ञान (Chemistry — 180 UNIQUE PYQs) ==================== */
+      addItems(13, [
+        ["परमाणु के तीन मूल कणों—इलेक्ट्रॉन, प्रोटॉन और न्यूट्रॉन के खोजकर्ता क्रमशः कौन हैं?", ["जे.जे. थॉमसन, गोल्डस्टीन (रदरफोर्ड) और जेम्स चैडविक", "डाल्टन, बोर और मेंडलीफ", "फैराडे, न्यूटन और आइंस्टीन", "मैडम क्यूरी, मोसले और पाश्चर"], 0, "ट्रिक: ईंट पर नाच — इलेक्ट्रॉन (थॉमसन), प्रोटॉन (रदरफोर्ड/गोल्डस्टीन), न्यूट्रॉन (चैडविक)।", "MP पुलिस PYQ"],
+        ["आधुनिक आवर्त सारणी (Modern Periodic Table, 1913) किस वैज्ञानिक ने और किस आधार पर बनाई?", ["हेनरी मोसले — परमाणु क्रमांक (Atomic Number) के आधार पर", "मेंडलीफ — परमाणु भार के आधार पर", "न्यूलैंड्स — अष्टक नियम पर", "डॉबेराइनर — त्रिक नियम पर"], 0, "आधुनिक आवर्त सारणी में 18 वर्ग (समूह) और 7 आवर्त (Periods) हैं।", "MPSI PYQ"],
+        ["अम्ल (Acid) और क्षार (Base) लिटमस पेपर पर क्रमशः क्या प्रभाव डालते हैं?", ["अम्ल: नीले को लाल | क्षार: लाल को नीला", "अम्ल: लाल को नीला | क्षार: नीले को लाल", "दोनों लाल कर देते हैं", "कोई परिवर्तन नहीं करते"], 0, "ट्रिक: अनिल (अम्ल नीले को लाल करता है); अम्ल का pH < 7, उदासीन = 7, क्षार का pH > 7।", "MPESB PYQ"],
+        ["सोने (Gold) और प्लैटिनम को घोलने वाले 'अम्लराज' (Aqua Regia) का अनुपात क्या होता है?", ["3 भाग सांद्र HCl + 1 भाग सांद्र HNO3 (3:1)", "3 भाग HNO3 + 1 भाग HCl", "1 भाग H2SO4 + 1 भाग HCl", "केवल नाइट्रिक अम्ल"], 0, "एक्वा रेजिया (3 HCl : 1 HNO3) उत्कृष्ट धातुओं को भी घोल देता है।", "MP वनरक्षक PYQ"],
+        ["किस रसायन को 'रसायनों का राजा' (King of Chemicals) या 'ऑयल ऑफ विट्रियोल' कहा जाता है?", ["सल्फ्यूरिक अम्ल (H2SO4 — कार बैटरी में प्रयुक्त)", "हाइड्रोक्लोरिक अम्ल", "नाइट्रिक अम्ल", "एसिटिक अम्ल"], 0, "सीसा संचायक बैटरी में सल्फ्यूरिक अम्ल (H2SO4) विद्युत अपघट्य के रूप में प्रयुक्त होता है।", "MP पुलिस PYQ"],
+        ["पीतल (Brass) और काँसा (Bronze) क्रमशः किन धातुओं की मिश्रधातुएँ हैं?", ["पीतल: ताँबा + जस्ता (Cu+Zn) | काँसा: ताँबा + टिन (Cu+Sn)", "पीतल: ताँबा + टिन | काँसा: ताँबा + जस्ता", "दोनों लोहा + कार्बन", "पीतल: सीसा + टिन | काँसा: निकल + क्रोमियम"], 0, "ट्रिक: पिताजी (पीतल = ताँबा + जिंक) तथा काँसा = ताँबा + टिन।", "MPSI PYQ"],
+        ["कमरे के सामान्य तापमान पर द्रव अवस्था में पाई जाने वाली धातु और अधातु क्रमशः कौन-सी हैं?", ["धातु: पारा (Mercury - Hg) | अधातु: ब्रोमीन (Bromine - Br)", "धातु: सोडियम | अधातु: आयोडीन", "धातु: सोना | अधातु: कार्बन", "धातु: गैलियम | अधातु: क्लोरीन"], 0, "पारा एकमात्र द्रव धातु और ब्रोमीन एकमात्र द्रव अधातु है।", "SSC / MP Police PYQ"],
+        ["चाकू से आसानी से काटी जा सकने वाली व मिट्टी के तेल (केरोसिन) में रखी जाने वाली अत्यधिक अभिक्रियाशील धातु है:", ["सोडियम (Na) व पोटेशियम (K)", "लोहा", "ताँबा", "सोना"], 0, "सोडियम हवा व पानी से तुरंत आग पकड़ लेता है, इसलिए इसे केरोसिन में डुबोकर रखते हैं।", "MP जेल प्रहरी PYQ"],
+        ["सबसे कठोर प्राकृतिक पदार्थ और विद्युत का सुचालक अधातु (दोनों कार्बन के अपरूप) क्रमशः हैं:", ["सबसे कठोर: हीरा (Diamond) | सुचालक अधातु: ग्रेफाइट (Graphite)", "हीरा और कोयला", "ग्रेफाइट और हीरा", "फुलरीन और सल्फर"], 0, "हीरा sp³ संकरित कठोरतम पदार्थ है और ग्रेफाइट में मुक्त इलेक्ट्रॉन होने से यह विद्युत का सुचालक है।", "MP पुलिस PYQ"],
+        ["एलपीजी (LPG — रसोई गैस) का मुख्य घटक क्या है और रिसाव की गंध हेतु क्या मिलाया जाता है?", ["ब्यूटेन व प्रोपेन — गंध हेतु एथिल मर्कैप्टन", "मीथेन — क्लोरीन", "हाइड्रोजन — अमोनिया", "एसिटिलीन — बेंजीन"], 0, "LPG गंधहीन होती है, अतः सुरक्षा हेतु तीक्ष्ण गंध वाला एथिल मर्कैप्टन मिलाते हैं; CNG में मुख्यतः मीथेन (CH4) है।", "MPSI PYQ"],
+        ["लोहे में जंग लगना (Rusting of Iron) किस प्रकार का परिवर्तन है और इससे लोहे के भार पर क्या प्रभाव पड़ता है?", ["रासायनिक परिवर्तन (ऑक्सीकरण) — लोहे का भार बढ़ जाता है", "भौतिक परिवर्तन — भार घट जाता है", "रासायनिक परिवर्तन — भार अपरिवर्तित", "भौतिक परिवर्तन — भार बढ़ जाता है"], 0, "लोहे को जंग से बचाने हेतु उस पर जस्ते (Zinc) की परत चढ़ाना गैल्वेनीकरण (यशदलेपन) कहलाता है।", "MP आबकारी PYQ"],
+        ["हँसाने वाली गैस (Laughing Gas) का रासायनिक नाम और सूत्र क्या है?", ["नाइट्रस ऑक्साइड (N2O)", "नाइट्रिक ऑक्साइड (NO)", "नाइट्रोजन डाइऑक्साइड (NO2)", "अमोनिया (NH3)"], 0, "N2O का उपयोग निश्चेतक (दंत चिकित्सा) व लाफिंग गैस के रूप में होता है।", "MP पुलिस PYQ"],
+        ["शुष्क बर्फ (Dry Ice) वास्तव में क्या होता है?", ["ठोस कार्बन डाइऑक्साइड (Solid CO2)", "जमा हुआ भारी जल", "ठोस नाइट्रोजन", "कैल्शियम कार्बोनेट"], 0, "ठोस CO2 बिना द्रव में बदले सीधे गैस में परिवर्तित (ऊर्ध्वपातन) हो जाती है।", "MPESB PYQ"],
+        ["जल की अस्थायी कठोरता और स्थायी कठोरता क्रमशः किन लवणों के कारण होती है?", ["अस्थायी: Ca/Mg बाइकार्बोनेट | स्थायी: Ca/Mg सल्फेट व क्लोराइड", "अस्थायी: सोडियम क्लोराइड | स्थायी: पोटाश", "दोनों केवल ऑक्सीजन से", "अस्थायी: सल्फेट | स्थायी: बाइकार्बोनेट"], 0, "अस्थायी कठोरता उबालकर दूर होती है; स्थायी कठोरता धावन सोडा (Na2CO3) मिलाकर दूर की जाती है।", "MPSI PYQ"],
+        ["आधुनिक रसायन विज्ञान के जनक (Father of Modern Chemistry) किसे कहा जाता है?", ["एंटोनी लावोज़ियर (Antoine Lavoisier)", "जॉन डाल्टन", "मेंडलीफ", "रदरफोर्ड"], 0, "लावोज़ियर ने द्रव्यमान संरक्षण का नियम दिया और ऑक्सीजन व हाइड्रोजन का नामकरण किया।", "MP पुलिस PYQ"],
+        ["स्टेनलेस स्टील (जंगरहित इस्पात) किन तत्वों की मिश्रधातु है?", ["लोहा (Fe), क्रोमियम (Cr), निकेल (Ni) और कार्बन", "ताँबा, जस्ता और टिन", "सीसा और टिन", "एल्युमिनियम और मैग्नीशियम"], 0, "क्रोमियम (15-18%) स्टेनलेस स्टील को जंगरोधी बनाता है।", "MP वनरक्षक PYQ"],
+        ["कृत्रिम वर्षा (Cloud Seeding) कराने के लिए किस रासायनिक यौगिक का छिड़काव किया जाता है?", ["सिल्वर आयोडाइड (AgI)", "सिल्वर नाइट्रेट", "सिल्वर ब्रोमाइड", "सोडियम क्लोराइड"], 0, "सिल्वर आयोडाइड कृत्रिम वर्षा, सिल्वर नाइट्रेट चुनावी स्याही और सिल्वर ब्रोमाइड फोटोग्राफी में प्रयुक्त होता है।", "MPSI PYQ"],
+        ["सिरका (Vinegar), नींबू, इमली और चींटी के डंक में क्रमशः कौन-से अम्ल पाए जाते हैं?", ["एसिटिक, सिट्रिक, टार्टरिक और फॉर्मिक (मेथेनॉइक) अम्ल", "लैक्टिक, ऑक्सालिक, HCl और बोरिक", "सल्फ्यूरिक, नाइट्रिक, कार्बोनिक और मैलिक", "मैलिक, फॉर्मिक, सिट्रिक और एसिटिक"], 0, "सेब में मैलिक अम्ल, दही में लैक्टिक अम्ल और टमाटर/पालक में ऑक्सालिक अम्ल पाया जाता है।", "MP पुलिस PYQ"],
+        ["माचिस की तीली के सिरे पर किस तत्व का उपयोग किया जाता है?", ["लाल फॉस्फोरस (Red Phosphorus)", "श्वेत फॉस्फोरस", "सोडियम", "पारा"], 0, "श्वेत फॉस्फोरस अत्यधिक ज्वलनशील होने से जल में रखा जाता है; सुरक्षा माचिस में लाल फॉस्फोरस लगता है।", "MP आबकारी PYQ"],
+        ["गुब्बारों और वायुयान के टायरों में कौन-सी हल्की अक्रिय गैस भरी जाती है?", ["हीलियम (He — अक्रिय व अज्वलनशील)", "ऑक्सीजन", "कार्बन डाइऑक्साइड", "क्लोरीन"], 0, "हीलियम हल्की व अज्वलनशील अक्रिय गैस है; गोताखोरों के सिलेंडर में भी O2 + He मिश्रण होता है।", "MP पुलिस PYQ"]
+      ]);
+      expandFacts(13, [
+        ["बेकिंग सोडा (खाने का सोडा) का सूत्र व नाम", "NaHCO3 — सोडियम बाइकार्बोनेट"],
+        ["वाशिंग सोडा (धावन सोडा) का सूत्र व नाम", "Na2CO3·10H2O — सोडियम कार्बोनेट"],
+        ["विरंजक चूर्ण (Bleaching Powder) का सूत्र", "CaOCl2 — कैल्शियम ऑक्सीक्लोराइड"],
+        ["प्लास्टर ऑफ पेरिस (POP) का सूत्र", "CaSO4·½H2O (जिप्सम को 373 K पर गर्म कर बनता है)"],
+        ["जिप्सम (Gypsum) का रासायनिक सूत्र", "CaSO4·2H2O (सीमेंट का जमना धीमा करने हेतु)"],
+        ["बिना बुझा चूना (Quick Lime)", "CaO — कैल्शियम ऑक्साइड"],
+        ["बुझा हुआ चूना (Slaked Lime)", "Ca(OH)2 — कैल्शियम हाइड्रॉक्साइड"],
+        ["संगमरमर / खड़िया / चूना पत्थर का सूत्र", "CaCO3 — कैल्शियम कार्बोनेट"],
+        ["कास्टिक सोडा (साबुन निर्माण में प्रयुक्त)", "NaOH — सोडियम हाइड्रॉक्साइड"],
+        ["साधारण नमक (टेबल सॉल्ट) का सूत्र", "NaCl — सोडियम क्लोराइड"],
+        ["नीला थोथा (Blue Vitriol)", "CuSO4·5H2O — कॉपर सल्फेट"],
+        ["हरा कसीस (Green Vitriol)", "FeSO4·7H2O — फेरस सल्फेट"],
+        ["फिटकरी (पोटाश एलम) का उपयोग", "रक्त का थक्का जमाना व गंदा जल शुद्ध करना"],
+        ["मिल्क ऑफ मैग्नीशिया (एंटासिड — अम्लीयता दूर करने हेतु)", "Mg(OH)2 — मैग्नीशियम हाइड्रॉक्साइड (pH ~10.5)"],
+        ["बॉक्साइट (Bauxite — Al2O3·2H2O) किसका प्रमुख अयस्क है", "एल्युमिनियम (Al) का"],
+        ["हेमेटाइट व मैग्नेटाइट किस धातु के प्रमुख अयस्क हैं", "लोहा (Iron — Fe)"],
+        ["सिनेबार (HgS) किस धातु का प्रमुख अयस्क है", "पारा (Mercury — Hg)"],
+        ["गैलेना (PbS) किस धातु का प्रमुख अयस्क है", "सीसा (Lead — Pb)"],
+        ["पिचब्लेंड (Pitchblende) किसका प्रमुख अयस्क है", "यूरेनियम (Uranium — U)"],
+        ["सोल्डर (टाँका) मिश्रधातु के घटक", "सीसा (Pb) और टिन (Sn)"],
+        ["जर्मन सिल्वर मिश्रधातु (इसमें चाँदी 0% होती है)", "ताँबा (Cu), जस्ता (Zn) और निकेल (Ni)"],
+        ["गन मेटल मिश्रधातु के घटक", "ताँबा, टिन और जस्ता"],
+        ["अमलगम (Amalgam) में अनिवार्य धातु", "पारा (Mercury — लोहा अमलगम नहीं बनाता)"],
+        ["24 कैरेट बनाम 22 कैरेट सोना", "24 कैरेट 100% शुद्ध; आभूषण हेतु 22 कैरेट (91.6% सोना)"],
+        ["सबसे हल्की धातु और सबसे भारी प्राकृतिक धातु", "सबसे हल्की: लिथियम (Li) | सबसे भारी: ऑस्मियम (Os)"],
+        ["सर्वाधिक तन्य (Ductile) व आघातवर्धनीय धातु", "सोना (Gold — Au)"],
+        ["आवर्त सारणी का सबसे अधिक विद्युत ऋणात्मक तत्व", "फ्लोरीन (F — वर्ग 17 हैलोजन)"],
+        ["शून्य समूह (वर्ग 18) की अक्रिय (नोबल) गैसें", "He, Ne, Ar, Kr, Xe, Rn (रेडॉन सबसे भारी व रेडियोधर्मी)"],
+        ["वायुमंडल में सर्वाधिक पाई जाने वाली अक्रिय गैस", "आर्गन (Argon — ~0.93%)"],
+        ["'अजनबी गैस' (Stranger Gas) किसे कहा जाता है", "ज़ेनॉन (Xenon — Xe)"],
+        ["भूपर्पटी (Earth Crust) में सर्वाधिक तत्व व धातु", "तत्व: ऑक्सीजन (~46%) | धातु: एल्युमिनियम (~8%)"],
+        ["ब्रह्मांड में सर्वाधिक पाया जाने वाला तत्व", "हाइड्रोजन (भविष्य का ईंधन)"],
+        ["अम्लीय वर्षा (Acid Rain) के लिए उत्तरदायी दो गैसें", "सल्फर डाइऑक्साइड (SO2) और नाइट्रोजन ऑक्साइड (NO2)"],
+        ["भोपाल गैस त्रासदी (1984) में रिसने वाली गैस", "मिथाइल आइसोसाइनेट (MIC)"],
+        ["मार्श गैस (दलदली भूमि व धान के खेत से निकलने वाली)", "मीथेन (CH4)"],
+        ["बायोगैस / गोबर गैस का प्रमुख घटक", "मीथेन (55-75% CH4)"],
+        ["वाटर गैस (Water Gas) का रासायनिक मिश्रण", "कार्बन मोनोऑक्साइड + हाइड्रोजन (CO + H2)"],
+        ["प्रोड्यूसर गैस का रासायनिक मिश्रण", "कार्बन मोनोऑक्साइड + नाइट्रोजन (CO + N2)"],
+        ["अग्निशामक यंत्र (Fire Extinguisher) में गैस", "कार्बन डाइऑक्साइड (CO2)"],
+        ["चिप्स के पैकेट में ऑक्सीकरण रोकने हेतु भरी गैस", "नाइट्रोजन (N2)"],
+        ["नॉन-स्टिक बर्तनों पर लेपित बहुलक", "टेफ्लॉन (PTFE — पॉलीटेट्राफ्लोरोएथिलीन)"],
+        ["प्राकृतिक रबर का एकलक (Monomer)", "आइसोप्रीन (वल्कनीकरण में सल्फर मिलाते हैं)"],
+        ["विश्व का प्रथम पूर्णतः कृत्रिम रेशा (1935)", "नायलॉन (Nylon)"],
+        ["थर्मोसेटिंग प्लास्टिक (बिजली स्विच व कुकर हैंडल)", "बैकेलाइट (फिनॉल + फॉर्मेल्डिहाइड)"],
+        ["शुद्ध जल और नींबू के रस का pH मान", "शुद्ध जल = 7.0 | नींबू का रस ≈ 2.2–2.4"],
+        ["pH स्केल (0 से 14) के आविष्कारक", "सोरेन्सन (S.P.L. Sorensen, 1909)"],
+        ["समस्थानिक (Isotopes) की परिभाषा", "परमाणु क्रमांक समान, लेकिन द्रव्यमान संख्या भिन्न (जैसे ¹H, ²H, ³H)"],
+        ["समभारिक (Isobars) की परिभाषा", "द्रव्यमान संख्या समान, लेकिन परमाणु क्रमांक भिन्न (जैसे Ar-40, Ca-40)"],
+        ["जीवाश्मों की आयु ज्ञात करने वाला समस्थानिक", "कार्बन-14 (C-14 रेडियोकार्बन डेटिंग)"],
+        ["चट्टानों व पृथ्वी की आयु ज्ञात करने की विधि", "यूरेनियम-लेड डेटिंग विधि"],
+        ["थायरॉइड/घेंघा उपचार में प्रयुक्त समस्थानिक", "आयोडीन-131 (I-131)"],
+        ["सफेद कपड़े व कागज से स्याही/जंग के धब्बे हटाना", "ऑक्सालिक अम्ल"],
+        ["कपूर, नेफ्थलीन व नौसादर का ठोस से सीधे गैस बनना", "ऊर्ध्वपातन (Sublimation)"],
+        ["कच्चे तेल (पेट्रोलियम) से पेट्रोल-डीजल पृथक्करण विधि", "प्रभाजी आसवन (Fractional Distillation)"],
+        ["दही का जमना और मोमबत्ती का जलना", "दही जमना रासायनिक; मोमबत्ती जलना भौतिक + रासायनिक दोनों"],
+        ["ऑक्सीकरण (Oxidation) व अपचयन (Reduction)", "ऑक्सीकरण: इलेक्ट्रॉन त्यागना | अपचयन: इलेक्ट्रॉन ग्रहण करना"],
+        ["परमाणु के नाभिक (Nucleus) के खोजकर्ता", "अर्नेस्ट रदरफोर्ड (स्वर्ण पन्नी प्रयोग 1911)"],
+        ["नाभिक में उपस्थित दो कण (न्यूक्लियॉन)", "प्रोटॉन (+) और न्यूट्रॉन (उदासीन)"],
+        ["फोटोग्राफी में फिक्सर (स्थायीकरण) रसायन", "सोडियम थायोसल्फेट (हाइपो)"],
+        ["बुलेटप्रूफ जैकेट बनाने में प्रयुक्त बहुलक", "केवलर (Kevlar — पॉलीएमाइड)"],
+        ["बुलेटप्रूफ कांच बनाने में प्रयुक्त बहुलक", "पॉलीकार्बोनेट (लेक्सन)"],
+        ["हड्डियों व दाँतों में सर्वाधिक पाया जाने वाला यौगिक", "कैल्शियम फॉस्फेट"],
+        ["अश्रु गैस (Tear Gas) का रासायनिक नाम", "क्लोरोपिक्रिन / क्लोरोएसिटोफेनोन"],
+        ["पावर अल्कोहल (ईंधन मिश्रण)", "पेट्रोल + एथेनॉल + बेंजीन"],
+        ["वुड स्पिरिट (जहरीली शराब — अंधापन कारण)", "मेथिल अल्कोहल / मेथेनॉल (CH3OH)"],
+        ["पीने योग्य अल्कोहल (सैनिटाइज़र व शराब में)", "एथिल अल्कोहल / एथेनॉल (C2H5OH)"],
+        ["एस्पिरिन (दर्द निवारक दवा) का रासायनिक नाम", "एसिटिल सैलिसिलिक अम्ल"],
+        ["बेंजीन (C6H6) की वलय संरचना के खोजकर्ता", "केकुले (August Kekule)"],
+        ["सीमेंट के मुख्य घटक", "चूना (CaO ~60%), सिलिका (SiO2) व एलुमिना"],
+        ["पीने के पानी को जीवाणुरहित करने हेतु गैस", "क्लोरीन (Cl2) या ओजोन (O3)"],
+        ["एंटि-फ्रीज़ के रूप में ठंडे देशों में रेडिएटर में प्रयुक्त", "एथिलीन ग्लाइकॉल"],
+        ["सोडा वाटर व कोल्ड ड्रिंक में घुली गैस", "कार्बन डाइऑक्साइड (कार्बोनिक अम्ल)"],
+        ["ताँबे के बर्तनों पर नमी में जमने वाली हरी परत", "क्षारीय कॉपर कार्बोनेट"],
+        ["चाँदी का वायु में काला पड़ना", "हाइड्रोजन सल्फाइड से सिल्वर सल्फाइड (Ag2S) बनना"],
+        ["उत्प्रेरक (Catalyst) का रासायनिक अभिक्रिया पर प्रभाव", "स्वयं अपरिवर्तित रहकर अभिक्रिया की दर बदलता है"],
+        ["हैबर विधि द्वारा अमोनिया निर्माण में उत्प्रेरक", "लोहा चूर्ण (Fe) व वर्धक मोलिब्डेनम (Mo)"],
+        ["वनस्पति तेल से वनस्पति घी (हाइड्रोजनीकरण) उत्प्रेरक", "निकेल (Ni)"],
+        ["प्याज काटते समय आँखों में आँसू आने का कारण", "सल्फेनिक अम्ल (सल्फर यौगिक)"],
+        ["लहसुन की विशिष्ट गंध का कारण", "एलिसिन (सल्फर यौगिक)"],
+        ["चूहे मारने की दवा (रोडेंटिसाइड)", "जिंक फॉस्फाइड (Zn3P2)"]
+      ], (k) => `रसायन विज्ञान में '${k}' के लिए सही उत्तर चुनें:`, (k, v) => `${k}: ${v}।`, (k, v) => `'${v}' किस रासायनिक यौगिक/नियम से संबंधित है?`, (k, v) => `'${v}' का संबंध '${k}' से है।`, "रसायन विज्ञान PYQ");
+
+      /* ==================== TOPIC 14: पर्यावरण, अंतरिक्ष एवं विज्ञान-प्रौद्योगिकी (140 UNIQUE PYQs) ==================== */
+      addItems(14, [
+        ["भारतीय अंतरिक्ष अनुसंधान संगठन (ISRO) की स्थापना कब हुई और इसका मुख्यालय कहाँ है?", ["15 अगस्त 1969 — बेंगलुरु (संस्थापक: डॉ. विक्रम साराभाई)", "26 जनवरी 1958 — दिल्ली", "1 नवंबर 1956 — श्रीहरिकोटा", "15 अगस्त 1975 — मुंबई"], 0, "डॉ. विक्रम साराभाई को भारतीय अंतरिक्ष कार्यक्रम का जनक कहा जाता है।", "MP पुलिस PYQ"],
+        ["भारत का पहला कृत्रिम उपग्रह कौन-सा था और यह कब प्रक्षेपित किया गया?", ["आर्यभट्ट (19 अप्रैल 1975 — सोवियत संघ की मदद से)", "रोहिणी (1980)", "भास्कर-1", "चंद्रयान-1"], 0, "भारत की धरती से भारतीय रॉकेट (SLV-3) द्वारा छोड़ा गया पहला उपग्रह रोहिणी (1980) था।", "MPSI PYQ"],
+        ["चंद्रयान-3 का विक्रम लैंडर 23 अगस्त 2023 को चंद्रमा के किस भाग पर सफलतापूर्वक उतरा (राष्ट्रीय अंतरिक्ष दिवस)?", ["दक्षिणी ध्रुव (शिव शक्ति पॉइंट — प्रज्ञान रोवर)", "उत्तरी ध्रुव", "भूमध्य रेखा", "ओशियन ऑफ स्टॉर्म्स"], 0, "दक्षिणी ध्रुव पर सॉफ्ट लैंडिंग करने वाला भारत विश्व का पहला देश बना; 23 अगस्त राष्ट्रीय अंतरिक्ष दिवस घोषित हुआ।", "MP वनरक्षक 2026 PYQ"],
+        ["सूर्य के अध्ययन हेतु ISRO द्वारा सितंबर 2023 में प्रक्षेपित भारत का पहला सौर मिशन कौन-सा है?", ["आदित्य-L1 (लैग्रेंज बिंदु L1 पर)", "मंगलयान-2", "गगनयान", "शुक्रयान"], 0, "आदित्य-L1 को PSLV-C57 से पृथ्वी से 15 लाख किमी दूर L1 बिंदु पर स्थापित किया गया।", "Group-2 PYQ"],
+        ["भारत का पहला मानव अंतरिक्ष उड़ान मिशन (Human Spaceflight Mission) कौन-सा है?", ["गगनयान (Gaganyaan)", "समुद्रयान", "चंद्रयान-4", "निसार"], 0, "गगनयान मिशन में भारतीय अंतरिक्ष यात्रियों को पृथ्वी की निचली कक्षा (400 किमी) में भेजने का लक्ष्य है।", "MPSI PYQ"],
+        ["पृथ्वी के वायुमंडल की किस परत में ओजोन परत (Ozone Layer) स्थित है जो UV किरणों को रोकती है?", ["समतापमंडल (Stratosphere)", "क्षोभमंडल (Troposphere)", "मध्यमंडल", "आयनमंडल"], 0, "ओजोन परत की मोटाई 'डॉब्सन इकाई' (DU) में मापी जाती है और CFC गैस इसे सर्वाधिक नुकसान पहुँचाती है।", "MP पुलिस PYQ"],
+        ["वायुमंडल की किस परत में बादल, वर्षा, आँधी जैसी सभी मौसमी घटनाएँ घटित होती हैं?", ["क्षोभमंडल (Troposphere — सबसे निचली परत)", "समतापमंडल", "बाह्यमंडल", "मध्यमंडल"], 0, "क्षोभमंडल में ऊँचाई बढ़ने पर तापमान घटता है; रेडियो संचार आयनमंडल से संभव होता है।", "MPESB PYQ"],
+        ["ग्लोबल वार्मिंग (ग्रीनहाउस प्रभाव) के लिए सर्वाधिक उत्तरदायी गैस कौन-सी है?", ["कार्बन डाइऑक्साइड (CO2 — जलवाष्प व मीथेन सहित)", "नाइट्रोजन", "ऑक्सीजन", "आर्गन"], 0, "CO2, CH4, N2O, CFC और जलवाष्प प्रमुख ग्रीनहाउस गैसें हैं।", "MP पुलिस PYQ"],
+        ["'मिसाइल मैन ऑफ इंडिया' डॉ. ए.पी.जे. अब्दुल कलाम के नेतृत्व में IGMDP की पाँच प्रमुख मिसाइलें कौन-सी हैं?", ["पृथ्वी, अग्नि, त्रिशूल, नाग और आकाश (PATNA)", "ब्रह्मोस, राफेल, तेजस, अर्जुन, विक्रांत", "आर्यभट्ट, रोहिणी, भास्कर, कलाम, इनसैट", "केवल अग्नि और पृथ्वी"], 0, "IGMDP (1983) के तहत PATNA (Prithvi, Agni, Trishul, Nag, Akash) मिसाइलें विकसित हुईं।", "MP आबकारी PYQ"],
+        ["भारत और रूस के संयुक्त उपक्रम से विकसित सुपरसोनिक क्रूज़ मिसाइल कौन-सी है?", ["ब्रह्मोस (BrahMos — ब्रह्मपुत्र + मोस्कवा नदी)", "अग्नि-5", "प्रलय", "नाग"], 0, "ब्रह्मोस 'दागो और भूल जाओ' सिद्धांत पर कार्य करने वाली विश्व की सबसे तेज़ सुपरसोनिक क्रूज़ मिसाइल है।", "MPSI PYQ"],
+        ["भारत में 'हरित क्रांति' (Green Revolution) के जनक और 'श्वेत क्रांति' (दुग्ध उत्पादन) के जनक क्रमशः कौन हैं?", ["हरित: डॉ. एम.एस. स्वामीनाथन | श्वेत: डॉ. वर्गीज कुरियन", "हरित: नॉर्मन बोरलॉग | श्वेत: सलीम अली", "हरित: कुरियन | श्वेत: स्वामीनाथन", "हरित: भाभा | श्वेत: साराभाई"], 0, "विश्व में हरित क्रांति के जनक नॉर्मन बोरलॉग और भारत में डॉ. एम.एस. स्वामीनाथन (भारत रत्न 2024) हैं।", "MP पुलिस PYQ"],
+        ["भारत का पहला परमाणु परीक्षण (18 मई 1974, पोखरण) किस कोड नाम से किया गया था?", ["स्माइलिंग बुद्धा (Smiling Buddha)", "ऑपरेशन शक्ति (1998)", "ऑपरेशन विजय", "ऑपरेशन मेघदूत"], 0, "1974 में 'स्माइलिंग बुद्धा' तथा 11 व 13 मई 1998 को 'ऑपरेशन शक्ति' (पोखरण-II) हुआ।", "MPSI PYQ"]
+      ]);
+      expandFacts(14, [
+        ["DRDO (रक्षा अनुसंधान एवं विकास संगठन) की स्थापना", "1958 ई. — मुख्यालय नई दिल्ली (ध्येय: बलस्य मूलं विज्ञानम्)"],
+        ["सतीश धवन अंतरिक्ष केंद्र (प्रक्षेपण स्थल)", "श्रीहरिकोटा, आंध्र प्रदेश"],
+        ["विक्रम साराभाई अंतरिक्ष केंद्र (VSSC)", "तिरुवनंतपुरम, केरल"],
+        ["ISRO का 'वर्कहॉर्स' कहलाने वाला प्रक्षेपण यान", "PSLV (Polar Satellite Launch Vehicle)"],
+        ["ISRO का 'बाहुबली' भारी प्रक्षेपण यान (चंद्रयान-3)", "LVM3 / GSLV Mk-III"],
+        ["भारत का स्वदेशी क्षेत्रीय नेविगेशन उपग्रह तंत्र", "NavIC (IRNSS — 7 उपग्रह)"],
+        ["भारत का मंगलयान (MOM — 2013/2014)", "प्रथम प्रयास में मंगल कक्षा में पहुँचने वाला पहला एशियाई देश"],
+        ["अंतरिक्ष में जाने वाले प्रथम भारतीय (1984)", "स्क्वाड्रन लीडर राकेश शर्मा (सोयुज T-11)"],
+        ["अंतरिक्ष में जाने वाली प्रथम भारतीय मूल की महिला", "कल्पना चावला"],
+        ["भारत का पहला परमाणु ऊर्जा संयंत्र (1969)", "तारापुर परमाणु बिजलीघर (महाराष्ट्र)"],
+        ["भारत का पहला परमाणु रिएक्टर (1956, ट्रॉम्बे)", "अप्सरा (Apsara — डॉ. होमी भाभा के नेतृत्व में)"],
+        ["कुडनकुलम व कलपक्कम परमाणु संयंत्र", "तमिलनाडु राज्य"],
+        ["कैगा, काकरापार व नरौरा परमाणु संयंत्र", "क्रमशः कर्नाटक, गुजरात और उत्तर प्रदेश"],
+        ["स्वदेशी हल्का लड़ाकू विमान (LCA)", "तेजस (HAL द्वारा निर्मित)"],
+        ["भारत की एंटी-टैंक गाइडेड मिसाइल ('दागो और भूल जाओ')", "नाग (हेलीकॉप्टर संस्करण: हेलीना)"],
+        ["भारत की अंतरमहाद्वीपीय बैलिस्टिक मिसाइल (5000+ किमी)", "अग्नि-5 (MIRV तकनीक युक्त)"],
+        ["वायुमंडल की गैस संरचना (नाइट्रोजन व ऑक्सीजन)", "नाइट्रोजन 78%, ऑक्सीजन 21%, आर्गन 0.93%, CO2 0.03–0.04%"],
+        ["मॉन्ट्रियल प्रोटोकॉल (1987) का मुख्य उद्देश्य", "ओजोन परत क्षरणकारी पदार्थों (CFC) पर रोक"],
+        ["क्योटो प्रोटोकॉल (1997) व पेरिस समझौता (2015)", "ग्रीनहाउस गैस उत्सर्जन कटौती व जलवायु परिवर्तन नियंत्रण"],
+        ["पृथ्वी शिखर सम्मेलन (Earth Summit — 1992)", "रियो डी जनेरियो, ब्राज़ील (एजेंडा-21)"],
+        ["वायु गुणवत्ता सूचकांक (AQI) के प्रमुख प्रदूषक", "PM2.5, PM10, NO2, SO2, CO, O3"],
+        ["BOD (बायोलॉजिकल ऑक्सीजन डिमांड) अधिक होने का अर्थ", "जल में जैविक प्रदूषण का स्तर अत्यधिक है"],
+        ["नर्मदा बचाओ आंदोलन की प्रमुख नेत्री", "मेधा पाटकर"],
+        ["नीली क्रांति और पीली क्रांति का संबंध", "नीली: मत्स्य उत्पादन | पीली: तिलहन उत्पादन"],
+        ["रजत क्रांति और भूरी क्रांति का संबंध", "रजत: अंडा/मुर्गीपालन | भूरी: उर्वरक उत्पादन"],
+        ["राष्ट्रीय विज्ञान दिवस (28 फरवरी)", "सी.वी. रमन द्वारा रमन प्रभाव की खोज (1928) के सम्मान में"],
+        ["राष्ट्रीय प्रौद्योगिकी दिवस (11 मई)", "पोखरण-II परमाणु परीक्षण (1998) की स्मृति में"],
+        ["ISRO व NASA का संयुक्त पृथ्वी अवलोकन उपग्रह", "NISAR (NASA-ISRO Synthetic Aperture Radar)"],
+        ["ब्लैक होल, बिग बैंग व गुरुत्वाकर्षण तरंगों का अध्ययन", "खगोल भौतिकी (LIGO वेधशाला)"],
+        ["सूर्य के सबसे निकट व सबसे दूर स्थित ग्रह", "सबसे निकट: बुध (Mercury) | सबसे दूर: वरुण (Neptune)"],
+        ["सौरमंडल का सबसे बड़ा व सबसे चमकीला/गर्म ग्रह", "सबसे बड़ा: बृहस्पति | सबसे गर्म/भोर का तारा: शुक्र"],
+        ["'लाल ग्रह' (आयरन ऑक्साइड कारण) व उसके दो उपग्रह", "मंगल (Mars) — फोबोस और डीमोस"],
+        ["कंप्यूटर में 'AI' (आर्टिफिशियल इंटेलिजेंस) के जनक", "जॉन मैकार्थी"],
+        ["5G तकनीक की प्रमुख विशेषता", "अति उच्च डेटा गति व अत्यंत कम विलंबता (Low Latency)"],
+        ["ब्लॉकचेन (Blockchain) तकनीक का मुख्य गुण", "विकेंद्रीकृत व छेड़छाड़-रोधी डिजिटल बहीखाता"],
+        ["इंटरनेट ऑफ थिंग्स (IoT) का अर्थ", "सेंसर व इंटरनेट से जुड़े स्मार्ट उपकरणों का नेटवर्क"],
+        ["गहरे समुद्र अन्वेषण हेतु भारत का मानवयुक्त मिशन", "समुद्रयान (मत्स्य-6000 पनडुब्बी)"],
+        ["अंतर्राष्ट्रीय सौर गठबंधन (ISA) का मुख्यालय", "गुरुग्राम, हरियाणा (भारत)"],
+        ["राष्ट्रीय पर्यावरण अभियांत्रिकी संस्थान (NEERI)", "नागपुर, महाराष्ट्र"],
+        ["भारतीय वन अनुसंधान संस्थान (FRI)", "देहरादून, उत्तराखंड"],
+        ["सलीम अली पक्षीविज्ञान केंद्र (SACON)", "कोयंबटूर, तमिलनाडु"],
+        ["केंद्रीय चावल अनुसंधान संस्थान (CRRI)", "कटक, ओडिशा"],
+        ["केंद्रीय आलू अनुसंधान संस्थान (CPRI)", "शिमला, हिमाचल प्रदेश"],
+        ["भारतीय कृषि अनुसंधान संस्थान (IARI)", "नई दिल्ली (पूसा)"],
+        ["श्वसन हेतु हानिकारक कार्बन मोनोऑक्साइड (CO) का प्रभाव", "हीमोग्लोबिन से जुड़कर कार्बोक्सीहीमोग्लोबिन बनाना"],
+        ["फ्लाई ऐश (Fly Ash) किस उद्योग का प्रमुख प्रदूषक है", "कोयला आधारित ताप विद्युत संयंत्र (थर्मल पावर)"],
+        ["बायोडीजल (जैव ईंधन) बनाने वाला प्रमुख पौधा", "जेट्रोफा (रतनजोत) व करंज"],
+        ["इकोमार्क (Ecomark — मिट्टी का घड़ा चिह्न)", "पर्यावरण के अनुकूल भारतीय उत्पादों का प्रमाणन (1991)"],
+        ["नवीकरणीय ऊर्जा (Renewable Energy) के स्रोत", "सौर, पवन, जलविद्युत, भूतापीय और बायोमास"],
+        ["अनवीकरणीय ऊर्जा (जीवाश्म ईंधन) के उदाहरण", "कोयला, पेट्रोलियम और प्राकृतिक गैस"],
+        ["विश्व जल दिवस व विश्व पृथ्वी दिवस", "जल दिवस: 22 मार्च | पृथ्वी दिवस: 22 अप्रैल"],
+        ["सीएनजी (CNG) का पूर्ण रूप व मुख्य गैस", "Compressed Natural Gas — मुख्यतः मीथेन"],
+        ["ओजोन छिद्र (Ozone Hole) सर्वप्रथम कहाँ देखा गया", "अंटार्कटिका के ऊपर"],
+        ["ध्वनि प्रदूषण मापन की मानक इकाई", "डेसीबल (dB — 80 dB से ऊपर हानिकारक)"],
+        ["प्लास्टिक अपशिष्ट को किस श्रेणी का प्रदूषक माना जाता है", "अजैव निम्नीकरणीय (Non-biodegradable)"],
+        ["मृदा अपरदन (Soil Erosion) रोकने का सर्वश्रेष्ठ उपाय", "वृक्षारोपण (वनीकरण) व समोच्च जुताई"],
+        ["ग्रीन मफलर (Green Muffler) योजना का संबंध", "सड़कों के किनारे पेड़ लगाकर ध्वनि प्रदूषण कम करना"],
+        ["सूर्य ग्रहण और चंद्र ग्रहण की खगोलीय स्थिति", "सूर्य ग्रहण: चंद्रमा बीच में (अमावस्या) | चंद्र ग्रहण: पृथ्वी बीच में (पूर्णिमा)"],
+        ["पृथ्वी का प्राकृतिक उपग्रह व प्रकाश पहुँचने का समय", "चंद्रमा (1.3 सेकंड) | सूर्य का प्रकाश (~8 मिनट 20 सेकंड)"],
+        ["जीवाश्म ईंधन दहन से बनने वाली प्रमुख विषैली गैसें", "CO, SO2, NO2 और CO2"],
+        ["विश्व का पहला कृत्रिम उपग्रह (1957)", "स्पुतनिक-1 (सोवियत संघ)"],
+        ["चंद्रमा पर कदम रखने वाले प्रथम मानव (1969)", "नील आर्मस्ट्रांग (अपोलो-11 मिशन)"],
+        ["भारत में परमाणु ऊर्जा कार्यक्रम के जनक", "डॉ. होमी जहाँगीर भाभा"],
+        ["क्वांटम कंप्यूटर की मूल सूचना इकाई", "क्यूबिट (Qubit)"]
+      ], (k) => `पर्यावरण, अंतरिक्ष एवं विज्ञान-प्रौद्योगिकी में '${k}' के लिए सही उत्तर चुनें:`, (k, v) => `${k}: ${v}।`, (k, v) => `'${v}' निम्नलिखित में से किस विज्ञान/पर्यावरण तथ्य से संबंधित है?`, (k, v) => `'${v}' का संबंध '${k}' से है।`, "सामान्य विज्ञान PYQ");
+    })();
+
+    /* ==================== APPLICATION STATE & CBT ENGINE ==================== */
+    const AUTH_CONFIG = {
+      id: '9399866818',
+      pass: 'Rahul@123',
+      name: 'Rahul'
+    };
+    const STORAGE_KEY = 'mpesb_sci_bio_portal_scores_v1';
+
+    let isLoggedIn = false;
+    let currentScreen = 'screen-login';
+    let activeCategory = 'all'; // 'all' | 'bio' | 'gs'
+    let selectedTopicId = 1;
+    let isMegaMode = false;
+    let megaSize = 100;
+    let isRetryWrongMode = false;
+    let quizMode = 'exam';
+    let activeQuestions = [];
+    let currentIdx = 0;
+    let userAnswers = [];
+    let visitedFlags = [];
+    let reviewFlags = [];
+    let timerSecs = 0;
+    let timerHandle = null;
+    let isPaused = false;
+    let pendingConfirmFn = null;
+
+    function initApp() {
+      try {
+        initTheme();
+        let total = 0;
+        TOPICS.forEach(t => { total += (PYQ_BANK[t.id] || []).length; });
+        const badgeEl = document.getElementById('header-count-badge');
+        const heroEl = document.getElementById('hero-total-qs');
+        const kpiTot = document.getElementById('kpi-total-qs');
+        if (badgeEl) badgeEl.innerHTML = `<span class="w-2 h-2 rounded-full bg-emerald-500"></span><span>${TOPICS.length} मॉड्यूल • ${total.toLocaleString('en-IN')} PYQs</span>`;
+        if (heroEl) heroEl.textContent = total.toLocaleString('en-IN');
+        if (kpiTot) kpiTot.textContent = total.toLocaleString('en-IN');
+        renderTopicsGrid();
+        showScreen('screen-login');
+      } catch (err) {
+        console.error('Portal init error:', err);
+      }
+
+      document.addEventListener('click', (e) => {
+        const dd = document.getElementById('theme-dropdown');
+        const btn = document.getElementById('theme-btn');
+        if (dd && btn && !dd.contains(e.target) && !btn.contains(e.target)) {
+          dd.classList.add('hidden');
+        }
+      });
+    }
+
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', initApp);
+    } else {
+      initApp();
+    }
+
+    /* ==================== STRICT LOGIN & LOGOUT ==================== */
+    function toggleLoginPassword() {
+      const inp = document.getElementById('login-password');
+      const btn = document.getElementById('toggle-pass-btn');
+      const isPass = inp.type === 'password';
+      inp.type = isPass ? 'text' : 'password';
+      btn.textContent = isPass ? '🙈' : '👁';
+    }
+
+    function handleLoginSubmit(e) {
+      e.preventDefault();
+      const uid = document.getElementById('login-id').value.trim();
+      const pass = document.getElementById('login-password').value.trim();
+      const errEl = document.getElementById('login-error');
+
+      if (!uid || !pass) {
+        errEl.textContent = 'कृपया अपनी लॉगिन ID और पासवर्ड दोनों दर्ज करें।';
+        errEl.classList.remove('hidden');
+        return;
+      }
+
+      if (uid === AUTH_CONFIG.id && pass === AUTH_CONFIG.pass) {
+        isLoggedIn = true;
+        errEl.classList.add('hidden');
+        document.getElementById('login-password').value = '';
+        renderTopicsGrid();
+        showScreen('screen-home');
+        showToast('लॉगिन सफल! सामान्य विज्ञान एवं जीव विज्ञान पोर्टल में आपका स्वागत है।');
+      } else {
+        errEl.textContent = '❌ गलत ID या पासवर्ड! कृपया सही लॉगिन ID और पासवर्ड दर्ज करें।';
+        errEl.classList.remove('hidden');
+      }
+    }
+
+    function requestLogout() {
+      if (!isLoggedIn) return;
+      openConfirm(
+        'लॉगआउट करें?',
+        'क्या आप अपने खाते से लॉगआउट करना चाहते हैं? यदि कोई मॉक टेस्ट चल रहा है तो उसकी प्रगति समाप्त हो जाएगी।',
+        'हाँ, लॉगआउट करें',
+        () => {
+          if (timerHandle) { clearInterval(timerHandle); timerHandle = null; }
+          isLoggedIn = false;
+          isPaused = false;
+          document.getElementById('modal-pause').classList.add('hidden');
+          document.getElementById('modal-submit').classList.add('hidden');
+          document.getElementById('mobile-drawer').classList.add('hidden');
+          document.getElementById('login-id').value = '';
+          document.getElementById('login-password').value = '';
+          document.getElementById('login-error').classList.add('hidden');
+          showScreen('screen-login');
+          showToast('आप सफलतापूर्वक लॉगआउट हो गए हैं।');
+        }
+      );
+    }
+
+    /* ==================== THEME ENGINE ==================== */
+    const THEME_ICONS = { light: '☀️', dark: '🌙', emerald: '🌿', sepia: '📜' };
+    function toggleThemeMenu(e) {
+      e.stopPropagation();
+      document.getElementById('theme-dropdown').classList.toggle('hidden');
+    }
+    function applyTheme(t) {
+      const valid = ['light', 'dark', 'emerald', 'sepia'].includes(t) ? t : 'light';
+      document.documentElement.setAttribute('data-theme', valid);
+      document.getElementById('theme-icon').textContent = THEME_ICONS[valid];
+      document.getElementById('theme-dropdown').classList.add('hidden');
+      try { localStorage.setItem('mpesb_sci_bio_theme', valid); } catch (e) {}
+    }
+    function initTheme() {
+      let saved = 'light';
+      try { saved = localStorage.getItem('mpesb_sci_bio_theme') || 'light'; } catch (e) {}
+      applyTheme(saved);
+    }
+
+    /* ==================== STORAGE & TOAST ==================== */
+    function getScores() {
+      try { return JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}'); } catch (e) { return {}; }
+    }
+    function saveScore(key, score, total) {
+      try {
+        const all = getScores();
+        const pct = total > 0 ? Math.round((score / total) * 100) : 0;
+        if (!all[key] || pct >= all[key].pct) {
+          all[key] = { score, total, pct };
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(all));
+        }
+      } catch (e) {}
+    }
+    function showToast(msg) {
+      const el = document.getElementById('toast');
+      el.textContent = msg;
+      el.classList.remove('hidden');
+      clearTimeout(el._t);
+      el._t = setTimeout(() => el.classList.add('hidden'), 3000);
+    }
+
+    /* ==================== NAVIGATION & MODALS ==================== */
+    function openConfirm(title, msg, okText, fn) {
+      document.getElementById('confirm-title').textContent = title;
+      document.getElementById('confirm-msg').textContent = msg;
+      document.getElementById('confirm-ok').textContent = okText;
+      pendingConfirmFn = fn;
+      document.getElementById('modal-confirm').classList.remove('hidden');
+    }
+
+    function closeConfirmModal() {
+      document.getElementById('modal-confirm').classList.add('hidden');
+      pendingConfirmFn = null;
+    }
+
+    function runPendingConfirm() {
+      const fn = pendingConfirmFn;
+      closeConfirmModal();
+      if (typeof fn === 'function') fn();
+    }
+
+    function requestGoHome() {
+      if (!isLoggedIn || currentScreen === 'screen-login' || currentScreen === 'screen-home') return;
+      if (currentScreen === 'screen-exam') {
+        openConfirm(
+          'डैशबोर्ड पर वापस जाएँ?',
+          'आप अभी एक लाइव टेस्ट में हैं। डैशबोर्ड पर जाने से इस टेस्ट की वर्तमान प्रगति समाप्त हो जाएगी।',
+          'हाँ, डैशबोर्ड पर जाएँ',
+          goHomeNow
+        );
+      } else {
+        goHomeNow();
+      }
+    }
+
+    function showScreen(id) {
+      currentScreen = id;
+      ['screen-login', 'screen-home', 'screen-setup', 'screen-exam', 'screen-result'].forEach(s => {
+        const el = document.getElementById(s);
+        if (el) el.classList.toggle('hidden', s !== id);
+      });
+      const authBox = document.getElementById('header-auth-controls');
+      if (authBox) {
+        authBox.classList.toggle('hidden', !isLoggedIn || id === 'screen-login');
+        authBox.classList.toggle('flex', isLoggedIn && id !== 'screen-login');
+      }
+      const homeBtn = document.getElementById('header-home-btn');
+      if (homeBtn) {
+        homeBtn.classList.toggle('hidden', !isLoggedIn || id === 'screen-home' || id === 'screen-login');
+      }
+      try {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      } catch (e) {
+        window.scrollTo(0, 0);
+      }
+    }
+
+    function goHomeNow() {
+      if (!isLoggedIn) return;
+      if (timerHandle) { clearInterval(timerHandle); timerHandle = null; }
+      isPaused = false;
+      document.getElementById('modal-pause').classList.add('hidden');
+      document.getElementById('modal-submit').classList.add('hidden');
+      document.getElementById('mobile-drawer').classList.add('hidden');
+      renderTopicsGrid();
+      showScreen('screen-home');
+    }
+
+    function openResetModal() {
+      openConfirm('स्कोर रिकॉर्ड रीसेट करें?', 'क्या आप सामान्य विज्ञान एवं जीव विज्ञान पोर्टल के सभी सेव किए गए स्कोर हटाना चाहते हैं?', 'हाँ, रीसेट करें', () => {
+        try { localStorage.removeItem(STORAGE_KEY); } catch (e) {}
+        renderTopicsGrid();
+        showToast('सभी स्कोर रिकॉर्ड सफलतापूर्वक रीसेट कर दिए गए हैं।');
+      });
+    }
+
+    /* ==================== HOME CATEGORY, KPI & TOPICS GRID ==================== */
+    function updateDashboardKPIs(scores) {
+      let done = 0;
+      let sumPct = 0;
+      TOPICS.forEach(t => {
+        if (scores[t.id]) {
+          done++;
+          sumPct += scores[t.id].pct || 0;
+        }
+      });
+      const avg = done > 0 ? Math.round(sumPct / done) : 0;
+      const compEl = document.getElementById('kpi-completed');
+      const avgEl = document.getElementById('kpi-avg-pct');
+      if (compEl) compEl.textContent = `${done} / ${TOPICS.length}`;
+      if (avgEl) avgEl.textContent = `${avg}%`;
+    }
+
+    function setCategory(cat) {
+      activeCategory = cat;
+      ['all', 'bio', 'gs'].forEach(c => {
+        const btn = document.getElementById(`cat-${c}`);
+        btn.className = (c === cat)
+          ? 'cat-btn px-4 py-2 rounded-lg text-xs sm:text-sm font-extrabold bg-indigo-600 text-white shadow-xs cursor-pointer'
+          : 'cat-btn px-4 py-2 rounded-lg text-xs sm:text-sm font-bold text-slate-700 hover:bg-white/70 cursor-pointer';
+      });
+      renderTopicsGrid();
+    }
+
+    function renderTopicsGrid() {
+      const grid = document.getElementById('topics-grid');
+      const scores = getScores();
+      updateDashboardKPIs(scores);
+      const q = (document.getElementById('topic-search')?.value || '').trim().toLowerCase();
+      grid.innerHTML = '';
+
+      const filtered = TOPICS.filter(t => {
+        if (activeCategory !== 'all' && t.cat !== activeCategory) return false;
+        if (q && !t.title.toLowerCase().includes(q) && !t.eng.toLowerCase().includes(q) && !t.tag.toLowerCase().includes(q)) return false;
+        return true;
+      });
+
+      if (filtered.length === 0) {
+        grid.innerHTML = '<div class="col-span-full bg-white rounded-xl border border-slate-200 py-10 text-center text-slate-500 font-bold text-sm">कोई टॉपिक नहीं मिला।</div>';
+        return;
+      }
+
+      filtered.forEach(t => {
+        const list = PYQ_BANK[t.id] || [];
+        const rec = scores[t.id];
+        const pct = rec ? rec.pct : 0;
+        const accentTop = t.cat === 'bio' ? 'bg-emerald-500' : 'bg-indigo-600';
+        const codeLabel = t.cat === 'bio' ? `BIO-${String(t.id).padStart(2, '0')}` : `GS-${String(t.id - 11).padStart(2, '0')}`;
+        const catPill = t.cat === 'bio'
+          ? `<span class="px-2 py-0.5 rounded-md bg-emerald-50 text-emerald-700 border border-emerald-200 text-[10px] font-extrabold">${codeLabel} • जीव विज्ञान</span>`
+          : `<span class="px-2 py-0.5 rounded-md bg-indigo-50 text-indigo-700 border border-indigo-200 text-[10px] font-extrabold">${codeLabel} • सामान्य विज्ञान</span>`;
+
+        const card = document.createElement('div');
+        card.className = 'bg-white rounded-2xl border border-slate-200 hover:border-indigo-400 shadow-2xs hover:shadow-md overflow-hidden flex flex-col justify-between';
+        card.innerHTML = `
+          <div>
+            <div class="h-1 w-full ${accentTop}"></div>
+            <div class="p-5 space-y-3">
+              <div class="flex items-center justify-between gap-2">
+                ${catPill}
+                <span class="text-xs font-extrabold text-slate-600 bg-slate-100 px-2.5 py-0.5 rounded-md">${list.length} PYQs</span>
+              </div>
+              <div class="flex items-start gap-3">
+                <div class="w-10 h-10 rounded-xl bg-slate-100 border border-slate-200 flex items-center justify-center text-xl shrink-0">${t.icon}</div>
+                <div>
+                  <h4 class="font-extrabold text-slate-900 text-sm sm:text-base leading-snug">${t.title}</h4>
+                  <p class="text-[11px] text-slate-500 font-medium mt-1 leading-relaxed">${t.tag}</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="px-5 pb-5 pt-3 border-t border-slate-100 space-y-3">
+            <div class="space-y-1">
+              <div class="flex items-center justify-between text-[11px] font-bold">
+                <span class="text-slate-500">${rec ? `सर्वश्रेष्ठ स्कोर: ${rec.score}/${rec.total}` : 'स्थिति: प्रयास शेष'}</span>
+                <span class="${rec ? 'text-emerald-700' : 'text-slate-400'}">${pct}%</span>
+              </div>
+              <div class="w-full h-1.5 rounded-full bg-slate-100 overflow-hidden">
+                <div class="h-full ${accentTop} rounded-full" style="width: ${pct}%"></div>
+              </div>
+            </div>
+            <button type="button" onclick="openTopicSetup(${t.id})" class="w-full py-2.5 rounded-xl bg-slate-900 hover:bg-indigo-600 text-white font-bold text-xs sm:text-sm transition cursor-pointer flex items-center justify-center gap-1.5">
+              <span>मॉक टेस्ट खोलें</span>
+              <span>→</span>
+            </button>
+          </div>
+        `;
+        grid.appendChild(card);
+      });
+    }
+
+    /* ==================== SETUP & TEST LAUNCH ==================== */
+    function openTopicSetup(topicId) {
+      selectedTopicId = topicId;
+      isMegaMode = false;
+      const t = TOPICS.find(x => x.id === topicId) || TOPICS[0];
+      const len = (PYQ_BANK[t.id] || []).length;
+      document.getElementById('setup-icon').textContent = t.icon;
+      document.getElementById('setup-tag').textContent = t.cat === 'bio' ? `जीव विज्ञान • अध्याय ${t.id}` : 'सामान्य विज्ञान (विषय-वार)';
+      document.getElementById('setup-title').textContent = t.title;
+      document.getElementById('setup-desc').textContent = `${t.eng} — ${t.tag}`;
+      document.getElementById('setup-range').value = 'all';
+      document.getElementById('setup-timer').value = len > 100 ? '90' : '45';
+      updateSetupStats();
+      showScreen('screen-setup');
+    }
+
+    function syncModeCards() {
+      const val = document.querySelector('input[name="quiz-mode"]:checked')?.value || 'exam';
+      quizMode = val;
+      document.getElementById('card-mode-exam').className = val === 'exam'
+        ? 'flex items-start gap-3 p-3.5 rounded-2xl border-2 border-indigo-600 bg-indigo-50 cursor-pointer'
+        : 'flex items-start gap-3 p-3.5 rounded-2xl border-2 border-slate-200 bg-white cursor-pointer';
+      document.getElementById('card-mode-practice').className = val === 'practice'
+        ? 'flex items-start gap-3 p-3.5 rounded-2xl border-2 border-indigo-600 bg-indigo-50 cursor-pointer'
+        : 'flex items-start gap-3 p-3.5 rounded-2xl border-2 border-slate-200 bg-white cursor-pointer';
+    }
+
+    function updateSetupStats() {
+      const list = PYQ_BANK[selectedTopicId] || [];
+      const r = document.getElementById('setup-range').value;
+      const cnt = r === '50' ? Math.min(50, list.length) : r === '25' ? Math.min(25, list.length) : list.length;
+      document.getElementById('setup-qs-stat').textContent = `${cnt} Qs`;
+      document.getElementById('setup-marks-stat').textContent = String(cnt);
+    }
+
+    function shuffleQuestionsOptions(rawList) {
+      return rawList.map(item => {
+        const paired = item.opts.map((txt, idx) => ({ txt, ok: idx === item.ans }));
+        for (let i = paired.length - 1; i > 0; i--) {
+          const j = Math.floor(Math.random() * (i + 1));
+          [paired[i], paired[j]] = [paired[j], paired[i]];
+        }
+        return {
+          q: item.q,
+          opts: paired.map(p => p.txt),
+          ans: paired.findIndex(p => p.ok),
+          exp: item.exp,
+          tag: item.tag || 'MPESB / SSC PYQ',
+          rawRef: item
+        };
+      });
+    }
+
+    function startMegaTest(count, mode) {
+      isMegaMode = true;
+      megaSize = count;
+      isRetryWrongMode = false;
+      quizMode = mode;
+      const pool = [];
+      TOPICS.forEach(t => {
+        const arr = (PYQ_BANK[t.id] || []).slice();
+        for (let i = arr.length - 1; i > 0; i--) {
+          const j = Math.floor(Math.random() * (i + 1));
+          [arr[i], arr[j]] = [arr[j], arr[i]];
+        }
+        if (count >= 500) {
+          pool.push(...arr.slice(0, t.cat === 'gs' ? 110 : 20)); // ~550 balanced across Physics/Chem/Env/Bio
+        } else {
+          pool.push(...arr.slice(0, t.cat === 'gs' ? 15 : 5)); // 100 balanced mix
+        }
+      });
+      for (let i = pool.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [pool[i], pool[j]] = [pool[j], pool[i]];
+      }
+      const chosen = pool.slice(0, Math.min(count, pool.length));
+      const label = count >= 500
+        ? `सामान्य विज्ञान 500+ महा-मैराथन (${chosen.length} PYQs)`
+        : `सामान्य विज्ञान महा-मॉक टेस्ट (${chosen.length} मिक्स PYQs)`;
+      beginSession(label, chosen, mode === 'exam' ? (count >= 500 ? 180 : 60) : 0);
+    }
+
+    function launchTopicTest() {
+      syncModeCards();
+      isMegaMode = false;
+      isRetryWrongMode = false;
+      const t = TOPICS.find(x => x.id === selectedTopicId) || TOPICS[0];
+      const full = PYQ_BANK[t.id] || [];
+      const r = document.getElementById('setup-range').value;
+      const slice = r === '50' ? full.slice(0, 50) : r === '25' ? full.slice(0, 25) : full;
+      const mins = parseInt(document.getElementById('setup-timer').value, 10) || 0;
+      beginSession(t.title, slice, mins);
+    }
+
+    function beginSession(title, rawList, mins) {
+      activeQuestions = shuffleQuestionsOptions(rawList);
+      currentIdx = 0;
+      userAnswers = new Array(activeQuestions.length).fill(null);
+      visitedFlags = new Array(activeQuestions.length).fill(false);
+      reviewFlags = new Array(activeQuestions.length).fill(false);
+      isPaused = false;
+
+      document.getElementById('exam-title').textContent = title;
+      document.getElementById('exam-mode-pill').textContent = quizMode === 'practice' ? '📖 अभ्यास मोड' : '⏱ परीक्षा मोड';
+      document.getElementById('exam-total-pill').textContent = `${activeQuestions.length} प्रश्न`;
+      document.getElementById('prac-live-bar').classList.toggle('hidden', quizMode !== 'practice');
+      document.getElementById('prac-live-bar').classList.toggle('flex', quizMode === 'practice');
+      document.getElementById('modal-pause').classList.add('hidden');
+
+      startTimer(mins);
+      renderQuestion();
+      showScreen('screen-exam');
+    }
+
+    /* ==================== TIMER & LIVE EXAM ==================== */
+    function startTimer(mins) {
+      if (timerHandle) { clearInterval(timerHandle); timerHandle = null; }
+      const pauseBtn = document.getElementById('pause-btn');
+      if (mins <= 0) {
+        document.getElementById('timer-display').textContent = '∞';
+        pauseBtn.classList.add('hidden');
+        return;
+      }
+      pauseBtn.classList.remove('hidden');
+      timerSecs = mins * 60;
+      updateTimerDisplay();
+      timerHandle = setInterval(() => {
+        if (isPaused) return;
+        timerSecs--;
+        updateTimerDisplay();
+        if (timerSecs <= 0) {
+          clearInterval(timerHandle);
+          timerHandle = null;
+          showToast('समय समाप्त! आपका टेस्ट स्वतः सबमिट हो रहा है।');
+          finalizeTest();
+        }
+      }, 1000);
+    }
+
+    function updateTimerDisplay() {
+      const m = Math.floor(Math.max(0, timerSecs) / 60);
+      const s = Math.max(0, timerSecs) % 60;
+      const el = document.getElementById('timer-display');
+      el.textContent = `${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}`;
+      el.classList.toggle('text-rose-600', timerSecs <= 60);
+      el.classList.toggle('text-indigo-900', timerSecs > 60);
+    }
+
+    function togglePause() {
+      isPaused = !isPaused;
+      document.getElementById('modal-pause').classList.toggle('hidden', !isPaused);
+      document.getElementById('pause-btn').textContent = isPaused ? '▶ जारी' : '⏸ रोकें';
+    }
+
+    function renderQuestion() {
+      const qObj = activeQuestions[currentIdx];
+      if (!qObj) return;
+      visitedFlags[currentIdx] = true;
+
+      document.getElementById('q-num-badge').textContent = `प्रश्न ${currentIdx + 1} / ${activeQuestions.length}`;
+      document.getElementById('q-exam-tag').textContent = qObj.tag;
+      document.getElementById('q-text').textContent = qObj.q;
+      document.getElementById('btn-review').textContent = reviewFlags[currentIdx] ? '★ रिव्यू हटाएँ' : '★ रिव्यू मार्क';
+
+      const wrap = document.getElementById('options-wrap');
+      wrap.innerHTML = '';
+      const letters = ['A', 'B', 'C', 'D'];
+      const chosen = userAnswers[currentIdx];
+      const showPrac = (quizMode === 'practice' && chosen !== null);
+
+      qObj.opts.forEach((optTxt, i) => {
+        let cls = 'border-slate-200 bg-white text-slate-800 hover:border-indigo-400 hover:bg-indigo-50/40';
+        let bCls = 'bg-slate-100 text-slate-700';
+        let rightTag = '';
+
+        if (showPrac) {
+          if (i === qObj.ans) {
+            cls = 'border-emerald-500 bg-emerald-50 text-emerald-950 font-bold';
+            bCls = 'bg-emerald-600 text-white';
+            rightTag = '<span class="ml-auto text-xs font-extrabold text-emerald-700">✓ सही</span>';
+          } else if (i === chosen) {
+            cls = 'border-rose-500 bg-rose-50 text-rose-950 font-semibold';
+            bCls = 'bg-rose-600 text-white';
+            rightTag = '<span class="ml-auto text-xs font-extrabold text-rose-700">✗ गलत</span>';
+          }
+        } else if (chosen === i) {
+          cls = 'border-indigo-600 bg-indigo-50 text-indigo-950 font-bold';
+          bCls = 'bg-indigo-600 text-white';
+        }
+
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.onclick = () => selectOpt(i);
+        btn.className = `w-full text-left p-3.5 sm:p-4 rounded-2xl border-2 transition flex items-center gap-3 cursor-pointer ${cls}`;
+        btn.innerHTML = `
+          <span class="w-8 h-8 rounded-xl flex items-center justify-center text-xs font-extrabold shrink-0 ${bCls}">${letters[i]}</span>
+          <span class="text-sm sm:text-base leading-snug">${optTxt}</span>
+          ${rightTag}
+        `;
+        wrap.appendChild(btn);
+      });
+
+      const expBox = document.getElementById('prac-exp-box');
+      if (showPrac) {
+        const isOk = chosen === qObj.ans;
+        document.getElementById('prac-exp-status').textContent = isOk
+          ? '✅ बिल्कुल सही उत्तर!'
+          : `❌ गलत उत्तर — सही उत्तर: (${letters[qObj.ans]}) ${qObj.opts[qObj.ans]}`;
+        document.getElementById('prac-exp-status').className = isOk ? 'font-extrabold text-sm text-emerald-700' : 'font-extrabold text-sm text-rose-700';
+        document.getElementById('prac-exp-body').textContent = qObj.exp;
+        expBox.classList.remove('hidden');
+      } else {
+        expBox.classList.add('hidden');
+      }
+
+      if (quizMode === 'practice') {
+        let ok = 0, no = 0;
+        activeQuestions.forEach((q, idx) => {
+          if (userAnswers[idx] !== null) {
+            if (userAnswers[idx] === q.ans) ok++;
+            else no++;
+          }
+        });
+        document.getElementById('prac-ok').textContent = ok;
+        document.getElementById('prac-no').textContent = no;
+      }
+
+      document.getElementById('btn-prev').disabled = (currentIdx === 0);
+      document.getElementById('btn-next').textContent = (currentIdx === activeQuestions.length - 1) ? 'सबमिट करें ✓' : 'अगला ►';
+      renderPalettes();
+    }
+
+    function selectOpt(i) { userAnswers[currentIdx] = i; renderQuestion(); }
+    function clearAns() { userAnswers[currentIdx] = null; reviewFlags[currentIdx] = false; renderQuestion(); }
+    function toggleReview() { reviewFlags[currentIdx] = !reviewFlags[currentIdx]; renderQuestion(); }
+    function prevQ() { if (currentIdx > 0) { currentIdx--; renderQuestion(); } }
+    function nextQ() { if (currentIdx < activeQuestions.length - 1) { currentIdx++; renderQuestion(); } else openSubmitModal(); }
+    function jumpToQ(i) { currentIdx = i; renderQuestion(); }
+    function toggleMobilePalette() { document.getElementById('mobile-drawer').classList.toggle('hidden'); }
+
+    function renderPalettes() {
+      const desk = document.getElementById('desktop-palette');
+      const mob = document.getElementById('mobile-palette');
+      let ansCount = 0, dHtml = '', mHtml = '';
+
+      for (let i = 0; i < activeQuestions.length; i++) {
+        const isAns = userAnswers[i] !== null, isRev = reviewFlags[i], isVis = visitedFlags[i];
+        if (isAns) ansCount++;
+
+        let c = 'bg-slate-100 border border-slate-300 text-slate-700';
+        if (quizMode === 'practice' && isAns) {
+          c = userAnswers[i] === activeQuestions[i].ans ? 'bg-emerald-500 text-white font-bold' : 'bg-rose-500 text-white font-bold';
+        } else if (isAns && isRev) c = 'bg-indigo-600 text-white font-bold';
+        else if (isAns) c = 'bg-emerald-500 text-white font-bold';
+        else if (isRev) c = 'bg-purple-600 text-white font-bold';
+        else if (isVis) c = 'bg-slate-300 text-slate-900 font-semibold';
+
+        if (i === currentIdx) c += ' ring-2 ring-amber-400 ring-offset-1';
+        dHtml += `<button type="button" onclick="jumpToQ(${i})" class="h-9 rounded-lg text-xs cursor-pointer ${c}">${i + 1}</button>`;
+        mHtml += `<button type="button" onclick="jumpToQ(${i}); toggleMobilePalette();" class="h-9 rounded-lg text-xs cursor-pointer ${c}">${i + 1}</button>`;
+      }
+
+      desk.innerHTML = dHtml;
+      mob.innerHTML = mHtml;
+      document.getElementById('palette-stat').textContent = `${ansCount}/${activeQuestions.length}`;
+    }
+
+    /* ==================== SUBMIT & RESULT ==================== */
+    function openSubmitModal() {
+      const ans = userAnswers.filter(x => x !== null).length;
+      const rev = reviewFlags.filter(Boolean).length;
+      document.getElementById('sub-ans').textContent = ans;
+      document.getElementById('sub-skip').textContent = activeQuestions.length - ans;
+      document.getElementById('sub-rev').textContent = rev;
+      document.getElementById('modal-submit').classList.remove('hidden');
+    }
+    function closeSubmitModal() { document.getElementById('modal-submit').classList.add('hidden'); }
+
+    function finalizeTest() {
+      if (timerHandle) { clearInterval(timerHandle); timerHandle = null; }
+      closeSubmitModal();
+      document.getElementById('modal-pause').classList.add('hidden');
+      document.getElementById('mobile-drawer').classList.add('hidden');
+
+      let corr = 0, wrong = 0, skip = 0;
+      activeQuestions.forEach((q, i) => {
+        if (userAnswers[i] === null) skip++;
+        else if (userAnswers[i] === q.ans) corr++;
+        else wrong++;
+      });
+
+      const total = activeQuestions.length;
+      const acc = (corr + wrong > 0) ? Math.round((corr / (corr + wrong)) * 100) : 0;
+      const pct = total > 0 ? (corr / total) * 100 : 0;
+
+      let badge = 'और अभ्यास करें 📚';
+      if (pct >= 80) badge = 'उत्कृष्ट प्रदर्शन 🏆 (Top Tier)';
+      else if (pct >= 60) badge = 'अच्छा प्रदर्शन 👍 (Good)';
+      else if (pct >= 40) badge = 'संतोषजनक प्रदर्शन 📈';
+
+      document.getElementById('res-perf-badge').textContent = badge;
+      document.getElementById('res-score').textContent = corr;
+      document.getElementById('res-total').textContent = `/ ${total}`;
+      document.getElementById('res-title-sub').textContent = document.getElementById('exam-title').textContent;
+      document.getElementById('res-acc').textContent = `${acc}%`;
+      document.getElementById('res-corr').textContent = corr;
+      document.getElementById('res-wrong').textContent = wrong;
+      document.getElementById('res-skip').textContent = skip;
+
+      document.getElementById('btn-retry-wrong').classList.toggle('hidden', wrong === 0);
+
+      if (!isMegaMode && !isRetryWrongMode) saveScore(selectedTopicId, corr, total);
+
+      filterSolutions('all');
+      showScreen('screen-result');
+    }
+
+    function retryWrongOnly() {
+      const wrongRaw = [];
+      activeQuestions.forEach((q, i) => {
+        if (userAnswers[i] !== null && userAnswers[i] !== q.ans) wrongRaw.push(q.rawRef);
+      });
+      if (wrongRaw.length === 0) return;
+      isRetryWrongMode = true;
+      beginSession('गलत प्रश्नों का पुनः अभ्यास', wrongRaw, 0);
+    }
+
+    function retrySameTest() {
+      if (isMegaMode) startMegaTest(megaSize, quizMode);
+      else openTopicSetup(selectedTopicId);
+    }
+
+    function filterSolutions(flt) {
+      document.querySelectorAll('.sol-flt').forEach(b => {
+        b.className = 'sol-flt px-3 py-1.5 rounded-xl bg-slate-100 text-slate-700 cursor-pointer';
+      });
+      document.getElementById(`flt-${flt}`).className = 'sol-flt px-3 py-1.5 rounded-xl bg-indigo-600 text-white cursor-pointer';
+
+      const wrap = document.getElementById('solutions-list');
+      wrap.innerHTML = '';
+      const letters = ['A', 'B', 'C', 'D'];
+
+      activeQuestions.forEach((q, i) => {
+        const u = userAnswers[i], isOk = u === q.ans, isSkip = u === null;
+        if (flt === 'correct' && !isOk) return;
+        if (flt === 'wrong' && (isOk || isSkip)) return;
+        if (flt === 'skipped' && !isSkip) return;
+
+        let bdr = 'border-slate-200', tag = '<span class="px-2.5 py-0.5 rounded-lg bg-slate-100 text-slate-600 text-xs font-bold">छूटा हुआ</span>';
+        if (!isSkip) {
+          if (isOk) { bdr = 'border-emerald-300'; tag = '<span class="px-2.5 py-0.5 rounded-lg bg-emerald-100 text-emerald-800 text-xs font-bold">सही (+1)</span>'; }
+          else { bdr = 'border-rose-300'; tag = '<span class="px-2.5 py-0.5 rounded-lg bg-rose-100 text-rose-800 text-xs font-bold">गलत (0)</span>'; }
+        }
+
+        let optsHtml = '';
+        q.opts.forEach((oTxt, oIdx) => {
+          let s = 'border-slate-200 bg-white text-slate-700';
+          if (oIdx === q.ans) s = 'border-emerald-500 bg-emerald-50 text-emerald-950 font-bold';
+          else if (oIdx === u && !isOk) s = 'border-rose-500 bg-rose-50 text-rose-950 font-semibold';
+          optsHtml += `
+            <div class="p-2.5 rounded-xl border text-xs sm:text-sm flex items-center justify-between gap-2 ${s}">
+              <span>${letters[oIdx]}. ${oTxt}</span>
+              ${oIdx === q.ans ? '<span class="text-xs font-extrabold text-emerald-700">✓ सही उत्तर</span>' : ''}
+              ${(oIdx === u && !isOk) ? '<span class="text-xs font-extrabold text-rose-700">✗ आपका उत्तर</span>' : ''}
+            </div>
+          `;
+        });
+
+        const card = document.createElement('div');
+        card.className = `p-4 sm:p-5 rounded-2xl border ${bdr} bg-white shadow-sm space-y-3`;
+        card.innerHTML = `
+          <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-100 pb-2">
+            <div class="flex items-center gap-2">
+              <span class="font-extrabold text-sm text-slate-900">प्रश्न ${i + 1}</span>
+              <span class="px-2 py-0.5 rounded bg-amber-100 text-amber-900 text-[11px] font-bold">${q.tag}</span>
+            </div>
+            ${tag}
+          </div>
+          <p class="font-bold text-slate-900 text-sm sm:text-base whitespace-pre-line">${q.q}</p>
+          <div class="space-y-1.5">${optsHtml}</div>
+          <div class="p-3 rounded-xl bg-indigo-50 border border-indigo-100 text-xs sm:text-sm text-slate-700">
+            <span class="font-extrabold text-indigo-900">व्याख्या: </span>${q.exp}
+          </div>
+        `;
+        wrap.appendChild(card);
+      });
+
+      if (wrap.children.length === 0) {
+        wrap.innerHTML = '<div class="text-center py-10 text-slate-400 font-bold text-sm">इस फ़िल्टर के लिए कोई प्रश्न उपलब्ध नहीं है।</div>';
+      }
+    }
+  </script>
+</body>
+</html>
