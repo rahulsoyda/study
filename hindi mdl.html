@@ -1,0 +1,1518 @@
+<!DOCTYPE html>
+<html lang="hi" data-theme="light" class="h-full">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>सामान्य हिंदी CBT मॉक टेस्ट पोर्टल | Rahul Soyda</title>
+
+  <!-- Google Fonts: हिंदी के लिए Noto Sans Devanagari और अंकों के लिए Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&family=Noto+Sans+Devanagari:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    /* मूल फ़ॉन्ट एवं स्मूद रेंडरिंग */
+    body {
+      font-family: "Noto Sans Devanagari", "Inter", sans-serif;
+      -webkit-font-smoothing: antialiased;
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+    .font-mono-num {
+      font-family: "Inter", monospace;
+    }
+    .hidden { display: none !important; }
+
+    /* बैकग्राउंड ग्रिड पैटर्न (हीरो व लॉगिन पैनल के लिए) */
+    .bg-grid-subtle {
+      background-image: radial-gradient(rgba(255, 255, 255, 0.09) 1px, transparent 1px);
+      background-size: 20px 20px;
+    }
+
+    /* स्क्रीन एनिमेशन */
+    @keyframes fadeSlideUp {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .screen-enter { animation: fadeSlideUp 0.26s ease-out; }
+
+    /* परीक्षा के दौरान फ़ॉन्ट साइज नियंत्रण (A- / A / A+) */
+    .exam-fs-sm #q-text { font-size: 0.95rem; line-height: 1.65; }
+    .exam-fs-sm .opt-text { font-size: 0.875rem; }
+    .exam-fs-md #q-text { font-size: 1.125rem; line-height: 1.75; }
+    .exam-fs-md .opt-text { font-size: 0.975rem; }
+    .exam-fs-lg #q-text { font-size: 1.325rem; line-height: 1.85; }
+    .exam-fs-lg .opt-text { font-size: 1.125rem; }
+
+    /* कस्टम स्क्रॉलबार */
+    ::-webkit-scrollbar { width: 6px; height: 6px; }
+    ::-webkit-scrollbar-track { background: transparent; }
+    ::-webkit-scrollbar-thumb { background: rgba(148, 163, 184, 0.45); border-radius: 9999px; }
+
+    /* ================= 4 प्रोफेशनल थीम्स ================= */
+
+    /* 1. डार्क प्रो थीम (Dark Theme) */
+    html[data-theme="dark"] body { background-color: #090e1a !important; color: #e2e8f0 !important; }
+    html[data-theme="dark"] header { background-color: rgba(15, 23, 42, 0.94) !important; border-color: #1e293b !important; }
+    html[data-theme="dark"] .bg-white { background-color: #111827 !important; }
+    html[data-theme="dark"] .bg-slate-50 { background-color: #0b1120 !important; }
+    html[data-theme="dark"] .bg-slate-100 { background-color: #1e293b !important; }
+    html[data-theme="dark"] .text-slate-900 { color: #f8fafc !important; }
+    html[data-theme="dark"] .text-slate-800 { color: #e2e8f0 !important; }
+    html[data-theme="dark"] .text-slate-700 { color: #cbd5e1 !important; }
+    html[data-theme="dark"] .text-slate-600 { color: #94a3b8 !important; }
+    html[data-theme="dark"] .text-slate-500 { color: #94a3b8 !important; }
+    html[data-theme="dark"] .border-slate-200 { border-color: #1f2937 !important; }
+    html[data-theme="dark"] .border-slate-300 { border-color: #334155 !important; }
+    html[data-theme="dark"] input, html[data-theme="dark"] select {
+      background-color: #0f172a !important;
+      color: #f8fafc !important;
+      border-color: #334155 !important;
+    }
+    html[data-theme="dark"] .bg-indigo-50 { background-color: rgba(79, 70, 229, 0.16) !important; }
+    html[data-theme="dark"] .border-indigo-200 { border-color: rgba(99, 102, 241, 0.35) !important; }
+    html[data-theme="dark"] .text-indigo-700 { color: #a5b4fc !important; }
+    html[data-theme="dark"] .bg-emerald-50 { background-color: rgba(16, 185, 129, 0.14) !important; }
+    html[data-theme="dark"] .border-emerald-200 { border-color: rgba(16, 185, 129, 0.35) !important; }
+    html[data-theme="dark"] .text-emerald-700 { color: #6ee7b7 !important; }
+    html[data-theme="dark"] .bg-rose-50 { background-color: rgba(244, 63, 94, 0.14) !important; }
+    html[data-theme="dark"] .border-rose-200 { border-color: rgba(244, 63, 94, 0.35) !important; }
+    html[data-theme="dark"] .text-rose-700 { color: #fda4af !important; }
+    html[data-theme="dark"] .bg-purple-50 { background-color: rgba(168, 85, 247, 0.16) !important; }
+    html[data-theme="dark"] .text-purple-700 { color: #d8b4fe !important; }
+    html[data-theme="dark"] .opt-btn:hover { background-color: #1e293b !important; }
+
+    /* 2. एमराल्ड ग्रीन थीम (Emerald Theme) */
+    html[data-theme="emerald"] body { background-color: #f2fbf7 !important; color: #064e3b !important; }
+    html[data-theme="emerald"] header { background-color: rgba(255, 255, 255, 0.95) !important; border-color: #d1fae5 !important; }
+    html[data-theme="emerald"] .bg-indigo-600 { background-color: #059669 !important; }
+    html[data-theme="emerald"] .hover\:bg-indigo-700:hover { background-color: #047857 !important; }
+    html[data-theme="emerald"] .text-indigo-600, html[data-theme="emerald"] .text-indigo-700 { color: #047857 !important; }
+    html[data-theme="emerald"] .bg-indigo-50 { background-color: #ecfdf5 !important; }
+    html[data-theme="emerald"] .border-indigo-200 { border-color: #a7f3d0 !important; }
+
+    /* 3. सेपिया थीम (Sepia Eye-Comfort Theme) */
+    html[data-theme="sepia"] body { background-color: #f4eee3 !important; color: #292524 !important; }
+    html[data-theme="sepia"] header { background-color: rgba(253, 250, 243, 0.96) !important; border-color: #e7decb !important; }
+    html[data-theme="sepia"] .bg-white { background-color: #fdfaf3 !important; }
+    html[data-theme="sepia"] .bg-slate-50 { background-color: #f7f1e5 !important; }
+    html[data-theme="sepia"] .bg-slate-100 { background-color: #ede4d3 !important; }
+    html[data-theme="sepia"] .border-slate-200 { border-color: #e2d6c0 !important; }
+    html[data-theme="sepia"] .border-slate-300 { border-color: #d3c3a6 !important; }
+
+    /* प्रिंट / PDF करते समय हेडर-फुटर और बटन छिपाना */
+    @media print {
+      header, footer, .no-print { display: none !important; }
+      body { background: #fff !important; color: #000 !important; }
+      #screen-result { display: block !important; max-width: 100% !important; }
+      .shadow-lg, .shadow-xl { box-shadow: none !important; }
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 min-h-screen flex flex-col selection:bg-indigo-200 selection:text-indigo-900">
+
+  <!-- ==================== स्टिकी टॉप हेडर ==================== -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-3 sm:px-6 h-16 flex items-center justify-between gap-2">
+      <!-- बायाँ भाग: लोगो और शीर्षक -->
+      <button type="button" onclick="requestGoHome()" class="flex items-center gap-2.5 sm:gap-3 text-left group focus:outline-none">
+        <div class="w-10 h-10 rounded-xl bg-slate-900 text-amber-300 font-black text-sm flex items-center justify-center shadow-sm group-hover:scale-105 transition-transform">
+          MP
+        </div>
+        <div>
+          <h1 class="text-sm sm:text-base font-extrabold text-slate-900 leading-tight">सामान्य हिंदी CBT मॉक टेस्ट पोर्टल</h1>
+          <p class="text-[11px] text-slate-500 hidden sm:block font-medium">MPESB • MPSI • पटवारी • जेल प्रहरी • वन रक्षक</p>
+        </div>
+      </button>
+
+      <!-- दायाँ भाग: लॉगिन के बाद दिखने वाले बटन और थीम स्विचर -->
+      <div class="flex items-center gap-1.5 sm:gap-2">
+        <div id="header-auth-controls" class="hidden items-center gap-1.5 sm:gap-2">
+          <span class="hidden md:inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-slate-100 text-slate-800 text-xs font-bold border border-slate-200">
+            👤 9399866818
+          </span>
+          <button id="header-home-btn" type="button" onclick="requestGoHome()" class="hidden px-2.5 sm:px-3 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-800 text-xs font-bold border border-slate-200 transition">
+            डैशबोर्ड
+          </button>
+          <button type="button" onclick="requestLogout()" class="px-2.5 sm:px-3 py-1.5 rounded-lg bg-rose-50 hover:bg-rose-100 text-rose-700 border border-rose-200 text-xs font-bold transition">
+            लॉगआउट
+          </button>
+        </div>
+
+        <!-- थीम सेलेक्ट ड्रॉपडाउन -->
+        <select id="theme-selector" aria-label="थीम चुनें" onchange="applyTheme(this.value)" class="px-2 sm:px-2.5 py-1.5 rounded-lg bg-slate-100 border border-slate-200 text-xs font-bold text-slate-800 cursor-pointer focus:outline-none focus:ring-2 focus:ring-indigo-500">
+          <option value="light">☀️ लाइट</option>
+          <option value="dark">🌙 डार्क</option>
+          <option value="emerald">🌿 हरा</option>
+          <option value="sepia">📜 सेपिया</option>
+        </select>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== मुख्य कंटेनर ==================== -->
+  <main class="flex-1 max-w-7xl w-full mx-auto p-3 sm:p-6">
+
+    <!-- ==================== स्क्रीन 0: स्प्लिट-स्क्रीन प्रोफेशनल लॉगिन ==================== -->
+    <section id="screen-login" class="max-w-4xl mx-auto py-4 sm:py-10 screen-enter">
+      <div class="bg-white rounded-3xl shadow-xl border border-slate-200 overflow-hidden grid grid-cols-1 md:grid-cols-12">
+
+        <!-- बायाँ ब्रांडिंग पैनल -->
+        <div class="md:col-span-5 bg-gradient-to-br from-slate-900 via-indigo-950 to-slate-900 bg-grid-subtle text-white p-7 sm:p-8 flex flex-col justify-between gap-6">
+          <div>
+            <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md bg-white/10 border border-white/10 text-xs font-bold text-emerald-300">
+              ● अधिकृत CBT पोर्टल
+            </span>
+            <h2 class="text-2xl sm:text-3xl font-extrabold mt-4 leading-snug">सामान्य हिंदी संपूर्ण CBT पोर्टल</h2>
+            <p class="text-xs sm:text-sm text-slate-300 mt-2 leading-relaxed">
+              शून्य दोहराव • परीक्षा व अभ्यास मोड • विस्तृत हिंदी व्याख्या
+            </p>
+          </div>
+
+          <div class="space-y-2.5 text-xs">
+            <div class="flex items-center justify-between p-3 rounded-xl bg-white/5 border border-white/10">
+              <span class="text-slate-300">कुल मॉड्यूल</span>
+              <span class="font-extrabold text-emerald-300">16 संपूर्ण विषय</span>
+            </div>
+            <div class="flex items-center justify-between p-3 rounded-xl bg-white/5 border border-white/10">
+              <span class="text-slate-300">प्रश्न बैंक</span>
+              <span class="font-extrabold text-sky-300">240+ प्रामाणिक प्रश्न</span>
+            </div>
+            <div class="flex items-center justify-between p-3 rounded-xl bg-white/5 border border-white/10">
+              <span class="text-slate-300">परीक्षा पैटर्न</span>
+              <span class="font-extrabold text-amber-300">Aptech / NTA / MPESB</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- दायाँ लॉगिन फॉर्म -->
+        <div class="md:col-span-7 p-7 sm:p-10 flex flex-col justify-center space-y-5">
+          <div>
+            <p class="text-xs font-extrabold uppercase tracking-wider text-indigo-600">Candidate Authentication</p>
+            <h3 class="text-2xl font-extrabold text-slate-900 mt-1">अभ्यर्थी लॉगिन (Sign In)</h3>
+            <p class="text-xs text-slate-500 mt-1">कृपया अपने अधिकृत अभ्यर्थी क्रेडेंशियल से प्रवेश करें।</p>
+          </div>
+
+          <form onsubmit="handleLoginSubmit(event)" class="space-y-4">
+            <div>
+              <label for="login-id" class="block text-xs font-bold text-slate-700 mb-1.5">अभ्यर्थी आईडी (Login ID)</label>
+              <input id="login-id" type="text" autocomplete="username" placeholder="अपनी लॉगिन ID दर्ज करें" class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-300 text-sm font-semibold text-slate-900 focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500" />
+            </div>
+
+            <div>
+              <label for="login-password" class="block text-xs font-bold text-slate-700 mb-1.5">पासवर्ड (Password)</label>
+              <div class="relative">
+                <input id="login-password" type="password" autocomplete="current-password" placeholder="अपना पासवर्ड दर्ज करें" class="w-full px-4 py-3 pr-12 rounded-xl bg-slate-50 border border-slate-300 text-sm font-semibold text-slate-900 focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500" />
+                <button type="button" onclick="toggleLoginPassword()" aria-label="पासवर्ड दिखाएँ या छिपाएँ" class="absolute right-3 top-1/2 -translate-y-1/2 p-1.5 text-slate-500 hover:text-slate-800 text-sm">
+                  👁
+                </button>
+              </div>
+            </div>
+
+            <p id="login-error" class="hidden text-xs font-bold text-rose-700 bg-rose-50 border border-rose-200 px-3.5 py-2.5 rounded-xl"></p>
+
+            <button type="submit" class="w-full py-3.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-extrabold text-sm shadow-md shadow-indigo-600/20 transition active:scale-[0.99]">
+              सुरक्षित लॉगिन करें →
+            </button>
+
+            <div class="pt-2 border-t border-slate-200 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs">
+              <span class="text-slate-500">त्वरित परीक्षण के लिए: <strong class="text-slate-700">9399866818 / Rahul@123</strong></span>
+              <button type="button" onclick="fillDemoCredentials()" class="px-3 py-1.5 rounded-lg bg-indigo-50 hover:bg-indigo-100 text-indigo-700 border border-indigo-200 font-bold transition">
+                ⚡ डेमो विवरण भरें
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== स्क्रीन 1: एग्ज़ीक्यूटिव डैशबोर्ड ==================== -->
+    <section id="screen-home" class="hidden space-y-6 screen-enter">
+      <!-- 1. हीरो बैनर -->
+      <div class="rounded-2xl bg-gradient-to-br from-slate-900 via-indigo-950 to-slate-900 bg-grid-subtle text-white p-6 sm:p-7 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6 shadow-lg">
+        <div class="space-y-2.5 max-w-2xl">
+          <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-500/20 border border-emerald-400/30 text-emerald-300 text-xs font-bold">
+            ● सत्र सक्रिय: Rahul (9399866818)
+          </span>
+          <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight">सामान्य हिंदी CBT अभ्यास डैशबोर्ड</h2>
+          <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
+            नीचे दिए गए 16 संपूर्ण हिंदी व्याकरण, शब्द भंडार, काव्यशास्त्र एवं साहित्य मॉड्यूल में से कोई भी चुनें या सीधे 100 मिक्स प्रश्नों का महा-मॉक टेस्ट शुरू करें।
+          </p>
+        </div>
+        <div class="flex flex-col sm:flex-row lg:flex-col gap-2.5 w-full lg:w-72 shrink-0">
+          <button type="button" onclick="startMegaTest('exam')" class="w-full px-5 py-3 rounded-xl bg-amber-400 hover:bg-amber-300 text-slate-950 font-extrabold text-sm shadow-md transition active:scale-[0.98]">
+            🚀 महा-मॉक टेस्ट (100 प्रश्न - Exam)
+          </button>
+          <button type="button" onclick="startMegaTest('practice')" class="w-full px-5 py-3 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-extrabold text-sm shadow-md transition active:scale-[0.98]">
+            📖 महा-अभ्यास (100 प्रश्न - Practice)
+          </button>
+        </div>
+      </div>
+
+      <!-- 2. KPI एनालिटिक्स कार्ड्स -->
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4">
+        <div class="bg-white rounded-xl border border-slate-200 p-4 shadow-sm">
+          <span class="text-xs text-slate-500 font-bold">कुल प्रश्न बैंक</span>
+          <p id="kpi-total-qs" class="text-2xl sm:text-3xl font-black text-slate-900 mt-1 font-mono-num">240</p>
+          <span class="text-[11px] text-emerald-600 font-semibold">16 विषय • शून्य दोहराव</span>
+        </div>
+        <div class="bg-white rounded-xl border border-slate-200 p-4 shadow-sm">
+          <span class="text-xs text-slate-500 font-bold">पूर्ण मॉड्यूल</span>
+          <p id="kpi-completed" class="text-2xl sm:text-3xl font-black text-indigo-700 mt-1 font-mono-num">0 / 16</p>
+          <span class="text-[11px] text-slate-500 font-semibold">प्रगति सहेजी जाती है</span>
+        </div>
+        <div class="bg-white rounded-xl border border-slate-200 p-4 shadow-sm">
+          <span class="text-xs text-slate-500 font-bold">औसत स्कोर</span>
+          <p id="kpi-avg-pct" class="text-2xl sm:text-3xl font-black text-emerald-600 mt-1 font-mono-num">0%</p>
+          <span class="text-[11px] text-slate-500 font-semibold">पूर्ण मॉड्यूल के आधार पर</span>
+        </div>
+        <div class="bg-white rounded-xl border border-slate-200 p-4 shadow-sm">
+          <span class="text-xs text-slate-500 font-bold">नेगेटिव मार्किंग</span>
+          <p class="text-2xl sm:text-3xl font-black text-slate-900 mt-1 font-mono-num">0.00</p>
+          <span class="text-[11px] text-slate-500 font-semibold">+1.0 प्रति सही उत्तर</span>
+        </div>
+      </div>
+
+      <!-- 3. श्रेणी फ़िल्टर, सर्च व रीसेट बार -->
+      <div class="bg-white rounded-2xl border border-slate-200 p-3.5 sm:p-4 flex flex-col lg:flex-row lg:items-center justify-between gap-3 shadow-sm">
+        <!-- श्रेणी टैब्स -->
+        <div id="category-tabs" class="flex flex-wrap items-center gap-1.5">
+          <button type="button" onclick="setCategoryFilter('सभी')" data-cat="सभी" class="cat-tab px-3.5 py-1.5 rounded-lg text-xs font-extrabold transition bg-indigo-600 text-white">सभी</button>
+          <button type="button" onclick="setCategoryFilter('व्याकरण')" data-cat="व्याकरण" class="cat-tab px-3.5 py-1.5 rounded-lg text-xs font-bold transition bg-slate-100 text-slate-700 hover:bg-slate-200">व्याकरण</button>
+          <button type="button" onclick="setCategoryFilter('शब्द भंडार')" data-cat="शब्द भंडार" class="cat-tab px-3.5 py-1.5 rounded-lg text-xs font-bold transition bg-slate-100 text-slate-700 hover:bg-slate-200">शब्द भंडार</button>
+          <button type="button" onclick="setCategoryFilter('काव्यशास्त्र')" data-cat="काव्यशास्त्र" class="cat-tab px-3.5 py-1.5 rounded-lg text-xs font-bold transition bg-slate-100 text-slate-700 hover:bg-slate-200">काव्यशास्त्र</button>
+          <button type="button" onclick="setCategoryFilter('साहित्य व विविध')" data-cat="साहित्य व विविध" class="cat-tab px-3.5 py-1.5 rounded-lg text-xs font-bold transition bg-slate-100 text-slate-700 hover:bg-slate-200">साहित्य व विविध</button>
+        </div>
+
+        <!-- सर्च एवं स्कोर रीसेट -->
+        <div class="flex items-center gap-2 w-full lg:w-auto">
+          <input id="topic-search" type="text" oninput="renderTopicsGrid()" placeholder="🔍 टॉपिक खोजें..." class="flex-1 lg:w-64 px-3.5 py-2 rounded-xl bg-slate-50 border border-slate-300 text-xs sm:text-sm font-semibold text-slate-900 focus:outline-none focus:ring-2 focus:ring-indigo-500" />
+          <button type="button" onclick="confirmResetScores()" class="shrink-0 px-3.5 py-2 rounded-xl bg-rose-50 hover:bg-rose-100 text-rose-700 border border-rose-200 text-xs font-bold transition">
+            स्कोर रीसेट
+          </button>
+        </div>
+      </div>
+
+      <!-- 4. मॉड्यूल कार्ड्स ग्रिड -->
+      <div id="topics-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+    </section>
+
+    <!-- ==================== स्क्रीन 2: CBT परीक्षा एवं अभ्यास वर्कस्पेस ==================== -->
+    <section id="screen-exam" class="hidden space-y-4 exam-fs-md screen-enter">
+      <!-- स्टिकी टॉप बार + प्रोग्रेस बार -->
+      <div class="bg-white rounded-2xl border border-slate-200 sticky top-16 z-30 overflow-hidden shadow-sm">
+        <div class="p-3 sm:px-5 flex flex-wrap items-center justify-between gap-2.5">
+          <div class="min-w-0">
+            <h2 id="exam-title" class="font-extrabold text-sm sm:text-base text-slate-900 truncate">टॉपिक नाम</h2>
+            <div class="flex items-center gap-2 mt-0.5">
+              <span id="exam-mode-pill" class="inline-block px-2 py-0.5 rounded-md bg-indigo-50 text-indigo-700 border border-indigo-200 text-[11px] font-extrabold">परीक्षा मोड</span>
+              <span id="exam-progress-text" class="text-[11px] font-bold text-slate-500">हल किए: 0/15</span>
+            </div>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-1.5 sm:gap-2">
+            <!-- फ़ॉन्ट साइज -->
+            <div class="flex items-center bg-slate-100 rounded-lg p-0.5 border border-slate-200">
+              <button type="button" onclick="setExamFontSize('sm')" class="px-2 py-1 rounded text-xs font-bold hover:bg-white transition">A-</button>
+              <button type="button" onclick="setExamFontSize('md')" class="px-2 py-1 rounded text-xs font-bold hover:bg-white transition">A</button>
+              <button type="button" onclick="setExamFontSize('lg')" class="px-2 py-1 rounded text-xs font-bold hover:bg-white transition">A+</button>
+            </div>
+
+            <!-- लाइव टाइमर व रोकें बटन -->
+            <span id="timer-display" class="px-3 py-1.5 rounded-lg bg-slate-100 border border-slate-200 font-mono-num font-extrabold text-xs sm:text-sm text-slate-900">15:00</span>
+            <button id="pause-btn" type="button" onclick="togglePause()" class="px-2.5 py-1.5 rounded-lg bg-amber-50 hover:bg-amber-100 text-amber-800 border border-amber-200 text-xs font-bold transition">
+              ⏸ रोकें
+            </button>
+
+            <!-- सबमिट बटन -->
+            <button type="button" onclick="requestSubmitTest()" class="px-3.5 sm:px-4 py-1.5 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white font-extrabold text-xs shadow-sm transition">
+              सबमिट टेस्ट
+            </button>
+          </div>
+        </div>
+        <!-- लाइव प्रोग्रेस बार -->
+        <div class="w-full h-1.5 bg-slate-100">
+          <div id="exam-progress-fill" class="h-full bg-indigo-600 transition-all duration-300" style="width: 0%"></div>
+        </div>
+      </div>
+
+      <!-- पॉज़ ओवरले बैनर -->
+      <div id="pause-banner" class="hidden bg-amber-50 border border-amber-300 rounded-2xl p-6 text-center space-y-3">
+        <p class="text-lg font-extrabold text-amber-900">⏸ परीक्षा रोकी गई है (Exam Paused)</p>
+        <p class="text-xs text-amber-800">टाइमर रुका हुआ है। प्रश्न देखने के लिए नीचे 'जारी रखें' बटन दबाएँ।</p>
+        <button type="button" onclick="togglePause()" class="px-5 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-extrabold text-sm">
+          ▶ परीक्षा जारी रखें
+        </button>
+      </div>
+
+      <!-- मुख्य प्रश्न (8 कॉलम) + पैलेट (4 कॉलम) -->
+      <div id="exam-workspace-grid" class="grid grid-cols-1 md:grid-cols-12 gap-4 sm:gap-5 items-start">
+        <!-- बायाँ प्रश्न क्षेत्र -->
+        <div class="md:col-span-8 bg-white rounded-2xl border border-slate-200 p-4 sm:p-6 space-y-5 shadow-sm">
+          <div class="flex flex-wrap justify-between items-center gap-2 border-b border-slate-200 pb-3">
+            <div class="flex items-center gap-2">
+              <span id="q-num-badge" class="px-3 py-1 rounded-lg bg-slate-900 text-white text-xs font-extrabold">प्रश्न 1 / 15</span>
+              <span id="q-review-badge" class="hidden px-2.5 py-1 rounded-lg bg-purple-100 text-purple-800 text-xs font-extrabold">★ रिव्यू हेतु चिह्नित</span>
+            </div>
+            <span class="text-xs font-bold text-emerald-700 bg-emerald-50 border border-emerald-200 px-2.5 py-1 rounded-lg">+1.0 अंक | -0.0</span>
+          </div>
+
+          <!-- प्रश्न टेक्स्ट -->
+          <div id="q-text" class="font-bold text-slate-900 bg-slate-50 p-4 sm:p-5 rounded-xl border border-slate-200">
+            प्रश्न लोड हो रहा है...
+          </div>
+
+          <!-- 4 विकल्प -->
+          <div id="options-wrap" class="space-y-2.5"></div>
+
+          <!-- अभ्यास मोड में तत्काल हिंदी व्याख्या -->
+          <div id="prac-exp-box" class="hidden p-4 rounded-xl bg-indigo-50 border border-indigo-200 space-y-1">
+            <p id="prac-exp-status" class="font-extrabold text-sm"></p>
+            <p id="prac-exp-body" class="text-xs sm:text-sm text-slate-700 leading-relaxed"></p>
+          </div>
+
+          <!-- नेविगेशन फुटर -->
+          <div class="flex flex-wrap justify-between items-center gap-2.5 pt-4 border-t border-slate-200">
+            <div class="flex items-center gap-2">
+              <button type="button" onclick="prevQ()" class="px-3.5 sm:px-4 py-2.5 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-slate-800 text-xs sm:text-sm font-bold transition">
+                ← पिछला
+              </button>
+              <button type="button" onclick="nextQ()" class="px-4 sm:px-5 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs sm:text-sm font-extrabold shadow-sm transition">
+                सेव व अगला →
+              </button>
+            </div>
+            <div class="flex items-center gap-2">
+              <button type="button" onclick="toggleReview()" class="px-3 py-2.5 rounded-xl bg-purple-50 hover:bg-purple-100 text-purple-700 border border-purple-200 text-xs font-bold transition">
+                ★ रिव्यू
+              </button>
+              <button id="clear-ans-btn" type="button" onclick="clearAns()" class="px-3 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 border border-slate-200 text-xs font-bold transition">
+                साफ़ करें
+              </button>
+            </div>
+          </div>
+
+          <p class="text-[11px] text-slate-400 hidden sm:block">
+            कीबोर्ड शॉर्टकट: <kbd class="px-1.5 py-0.5 bg-slate-100 rounded border text-slate-600">1-4</kbd> विकल्प चुनें •
+            <kbd class="px-1.5 py-0.5 bg-slate-100 rounded border text-slate-600">← / →</kbd> पिछला / अगला •
+            <kbd class="px-1.5 py-0.5 bg-slate-100 rounded border text-slate-600">R</kbd> रिव्यू
+          </p>
+        </div>
+
+        <!-- दायाँ प्रश्न पैलेट -->
+        <aside class="md:col-span-4 bg-white rounded-2xl border border-slate-200 p-4 space-y-4 shadow-sm">
+          <div class="flex justify-between items-center font-extrabold text-sm border-b border-slate-200 pb-2.5">
+            <span class="text-slate-900">प्रश्न पैलेट (Palette)</span>
+            <span id="palette-stat" class="font-mono-num text-indigo-700 bg-indigo-50 px-2.5 py-0.5 rounded-lg text-xs">0/15</span>
+          </div>
+
+          <div id="desktop-palette" class="grid grid-cols-5 sm:grid-cols-6 md:grid-cols-5 gap-2 max-h-80 overflow-y-auto pr-1"></div>
+
+          <!-- रंग संकेत (Legend) -->
+          <div class="grid grid-cols-2 gap-2 pt-3 border-t border-slate-200 text-[11px] font-bold text-slate-600">
+            <div class="flex items-center gap-1.5"><span class="w-3.5 h-3.5 rounded bg-emerald-500 inline-block"></span> उत्तर दिया</div>
+            <div class="flex items-center gap-1.5"><span class="w-3.5 h-3.5 rounded bg-purple-600 inline-block"></span> रिव्यू चिह्नित</div>
+            <div class="flex items-center gap-1.5"><span class="w-3.5 h-3.5 rounded bg-slate-100 border border-slate-300 inline-block"></span> अनुत्तरित</div>
+            <div class="flex items-center gap-1.5"><span class="w-3.5 h-3.5 rounded bg-white border-2 border-indigo-600 inline-block"></span> वर्तमान प्रश्न</div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ==================== स्क्रीन 3: रिजल्ट स्कोरकार्ड और उत्तर कुंजी ==================== -->
+    <section id="screen-result" class="hidden max-w-5xl mx-auto space-y-6 screen-enter">
+      <!-- एग्ज़ीक्यूटिव स्कोरकार्ड -->
+      <div class="bg-white rounded-2xl border border-slate-200 shadow-lg overflow-hidden">
+        <div class="bg-gradient-to-br from-slate-900 via-indigo-950 to-slate-900 bg-grid-subtle text-white p-6 sm:p-8 flex flex-col md:flex-row items-center justify-between gap-6">
+          <div class="text-center md:text-left space-y-2">
+            <div class="flex flex-wrap items-center justify-center md:justify-start gap-2">
+              <span id="res-perf-badge" class="px-3 py-1 rounded-full bg-amber-400 text-slate-950 font-extrabold text-xs">उत्कृष्ट प्रदर्शन 🏆</span>
+              <span id="res-topic-name" class="text-xs font-bold text-slate-300"></span>
+            </div>
+            <h2 class="text-4xl sm:text-5xl font-black font-mono-num">
+              <span id="res-score">0</span> <span class="text-2xl text-slate-400">/ <span id="res-total">0</span></span>
+            </h2>
+            <p class="text-xs sm:text-sm text-slate-300 flex flex-wrap justify-center md:justify-start gap-x-4 gap-y-1">
+              <span>सटीकता: <strong id="res-acc" class="text-emerald-300">0%</strong></span>
+              <span>सही: <strong id="res-corr" class="text-emerald-300">0</strong></span>
+              <span>गलत: <strong id="res-wrong" class="text-rose-300">0</strong></span>
+              <span>छोड़े: <strong id="res-skip" class="text-amber-300">0</strong></span>
+              <span>समय: <strong id="res-time" class="text-sky-300 font-mono-num">00:00</strong></span>
+            </p>
+          </div>
+
+          <!-- सर्कुलर SVG प्रतिशत गेज -->
+          <div class="relative w-32 h-32 flex items-center justify-center shrink-0">
+            <svg class="w-32 h-32 -rotate-90" viewBox="0 0 120 120">
+              <circle cx="60" cy="60" r="50" stroke="rgba(255,255,255,0.15)" stroke-width="10" fill="none" />
+              <circle id="res-gauge-ring" cx="60" cy="60" r="50" stroke="#34d399" stroke-width="10" stroke-linecap="round" fill="none" stroke-dasharray="314.16" stroke-dashoffset="314.16" style="transition: stroke-dashoffset 0.9s ease-out;" />
+            </svg>
+            <div class="absolute text-center">
+              <span id="res-pct-big" class="block text-2xl font-black font-mono-num">0%</span>
+              <span class="text-[10px] text-slate-300 font-bold">स्कोर</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- एक्शन बार -->
+        <div class="no-print p-4 bg-slate-50 border-t border-slate-200 flex flex-wrap items-center justify-between gap-2.5">
+          <button type="button" onclick="goHomeNow()" class="px-4 py-2.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-xs sm:text-sm font-bold transition">
+            ← डैशबोर्ड पर जाएँ
+          </button>
+          <div class="flex flex-wrap items-center gap-2">
+            <button type="button" onclick="window.print()" class="px-4 py-2.5 rounded-xl bg-white hover:bg-slate-100 text-slate-800 border border-slate-300 text-xs sm:text-sm font-bold transition">
+              🖨 प्रिंट / PDF
+            </button>
+            <button id="retry-wrong-btn" type="button" onclick="retryWrongOnly()" class="px-4 py-2.5 rounded-xl bg-rose-600 hover:bg-rose-700 text-white text-xs sm:text-sm font-extrabold shadow-sm transition">
+              🔁 गलत का पुनः अभ्यास
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- विस्तृत उत्तर कुंजी -->
+      <div class="bg-white rounded-2xl border border-slate-200 p-4 sm:p-6 space-y-4 shadow-sm">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-slate-200 pb-3">
+          <h3 class="text-base sm:text-lg font-extrabold text-slate-900">उत्तर कुंजी एवं विस्तृत व्याख्या</h3>
+          <div class="no-print flex flex-wrap gap-1.5">
+            <button type="button" onclick="filterSolutions('all')" data-sfilter="all" class="sol-filter-btn px-3 py-1.5 rounded-lg text-xs font-extrabold bg-indigo-600 text-white">सभी</button>
+            <button type="button" onclick="filterSolutions('correct')" data-sfilter="correct" class="sol-filter-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-slate-100 text-slate-700">सही</button>
+            <button type="button" onclick="filterSolutions('wrong')" data-sfilter="wrong" class="sol-filter-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-slate-100 text-slate-700">गलत</button>
+            <button type="button" onclick="filterSolutions('skip')" data-sfilter="skip" class="sol-filter-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-slate-100 text-slate-700">छोड़े गए</button>
+          </div>
+        </div>
+        <div id="solutions-list" class="space-y-3"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== फुटर ==================== -->
+  <footer class="no-print border-t border-slate-200 bg-white py-4 px-4 text-center text-xs text-slate-500">
+    <p class="font-semibold">सामान्य हिंदी CBT मॉक टेस्ट पोर्टल • विकसित: <strong class="text-slate-800">Rahul Soyda</strong> • MPESB / MPSI / पटवारी / जेल प्रहरी</p>
+  </footer>
+
+  <!-- ==================== कस्टम कन्फ़र्मेशन मोडल (alert/confirm के बिना) ==================== -->
+  <div id="custom-modal" class="hidden fixed inset-0 z-50 bg-slate-950/60 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-2xl border border-slate-200 shadow-2xl max-w-md w-full p-6 space-y-4 screen-enter">
+      <h3 id="modal-title" class="text-lg font-extrabold text-slate-900">पुष्टि करें</h3>
+      <p id="modal-body" class="text-sm text-slate-600 leading-relaxed whitespace-pre-line"></p>
+      <div class="flex justify-end gap-2.5 pt-2">
+        <button id="modal-cancel-btn" type="button" onclick="closeModal()" class="px-4 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs sm:text-sm font-bold transition">
+          रद्द करें
+        </button>
+        <button id="modal-confirm-btn" type="button" class="px-4 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs sm:text-sm font-extrabold transition">
+          हाँ, आगे बढ़ें
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== JavaScript CBT इंजन + 240 प्रामाणिक प्रश्न ==================== -->
+  <script>
+    /* ================= 1. कॉन्फ़िगरेशन व विषय सूची ================= */
+    const AUTH_CONFIG = { id: '9399866818', pass: 'Rahul@123', name: 'Rahul' };
+    const STORAGE_KEY = 'hindi_cbt_scores_v1';
+    const THEME_KEY = 'hindi_cbt_theme_v1';
+
+    const TOPICS = [
+      { id: 1, title: 'वर्णमाला एवं ध्वनि विचार', cat: 'व्याकरण', icon: '🔤' },
+      { id: 2, title: 'सन्धि', cat: 'व्याकरण', icon: '🔗' },
+      { id: 3, title: 'समास', cat: 'व्याकरण', icon: '🧩' },
+      { id: 4, title: 'उपसर्ग एवं प्रत्यय', cat: 'व्याकरण', icon: '⚙️' },
+      { id: 5, title: 'तत्सम एवं तद्भव शब्द', cat: 'शब्द भंडार', icon: '📜' },
+      { id: 6, title: 'पर्यायवाची शब्द', cat: 'शब्द भंडार', icon: '📚' },
+      { id: 7, title: 'विलोम शब्द', cat: 'शब्द भंडार', icon: '⚖️' },
+      { id: 8, title: 'शब्द-युग्म एवं अनेकार्थी शब्द', cat: 'शब्द भंडार', icon: '🔀' },
+      { id: 9, title: 'वाक्यांश के लिए एक शब्द', cat: 'शब्द भंडार', icon: '🎯' },
+      { id: 10, title: 'मुहावरे एवं लोकोक्तियाँ', cat: 'शब्द भंडार', icon: '💬' },
+      { id: 11, title: 'वर्तनी शुद्धीकरण', cat: 'व्याकरण', icon: '✍️' },
+      { id: 12, title: 'लिंग, वचन, कारक एवं वाच्य', cat: 'व्याकरण', icon: '🏷️' },
+      { id: 13, title: 'संज्ञा, सर्वनाम, क्रिया, विशेषण, वाक्य व विराम चिह्न', cat: 'व्याकरण', icon: '📝' },
+      { id: 14, title: 'रस, अलंकार एवं छन्द', cat: 'काव्यशास्त्र', icon: '🎭' },
+      { id: 15, title: 'पारिभाषिक शब्दावली', cat: 'साहित्य व विविध', icon: '🌐' },
+      { id: 16, title: 'भाषा, पत्र-पत्रिकाएँ एवं हिंदी साहित्य', cat: 'साहित्य व विविध', icon: '📖' }
+    ];
+
+    /* ================= 2. 240 प्रामाणिक प्रश्न बैंक (16 टॉपिक × 15 प्रश्न) ================= */
+    const PYQ_BANK = {
+      1: [
+        { q: "भाषा की सबसे छोटी इकाई क्या है?", opts: ["ध्वनि", "शब्द", "वाक्य", "पद"], ans: 0, exp: "भाषा की सबसे छोटी मौखिक इकाई 'ध्वनि' और लिखित इकाई 'वर्ण' कहलाती है।" },
+        { q: "हिन्दी वर्णमाला में व्यंजनों की संख्या कितनी है?", opts: ["33", "35", "39", "41"], ans: 0, exp: "हिन्दी वर्णमाला में मूल व्यंजनों की संख्या 33 मानी गई है (25 स्पर्श + 4 अन्तःस्थ + 4 ऊष्म)।" },
+        { q: "हिन्दी वर्णमाला में स्वरों की कुल संख्या कितनी है?", opts: ["13", "11", "10", "14"], ans: 0, exp: "कुल स्वरों की संख्या 13 (अं, अः सहित) तथा लेखन/उच्चारण के आधार पर मूल स्वर 11 होते हैं।" },
+        { q: "हिन्दी में मूलतः कुल वर्णों की संख्या कितनी है?", opts: ["52", "44", "48", "50"], ans: 0, exp: "हिन्दी वर्णमाला में मानक रूप से कुल 52 वर्ण हैं।" },
+        { q: "'व' का उच्चारण स्थान क्या है?", opts: ["दंतोष्ठ", "ओष्ठ्य", "कंठ्य", "तालव्य"], ans: 0, exp: "'व' के उच्चारण में निचला होंठ और ऊपरी दाँत स्पर्श करते हैं, अतः यह दंतोष्ठ वर्ण है।" },
+        { q: "'स' का उच्चारण स्थान क्या है?", opts: ["दंत", "तालु", "मूर्धा", "कंठ"], ans: 0, exp: "'स' दन्त्य ऊष्म व्यंजन है, जबकि 'श' तालव्य और 'ष' मूर्धन्य है।" },
+        { q: "'य, र, ल, व' किस वर्ग के व्यंजन हैं?", opts: ["अन्तःस्थ व्यंजन", "ऊष्म व्यंजन", "स्पर्श व्यंजन", "संयुक्त व्यंजन"], ans: 0, exp: "य, र, ल, व को अन्तःस्थ व्यंजन कहा जाता है।" },
+        { q: "हिन्दी वर्णमाला में महाप्राण व्यंजनों की कुल संख्या कितनी है?", opts: ["14", "10", "15", "19"], ans: 0, exp: "प्रत्येक वर्ग का दूसरा व चौथा व्यंजन तथा श, ष, स, ह मिलाकर कुल 14 महाप्राण व्यंजन होते हैं।" },
+        { q: "'त, थ, द, ध, न' किस प्रकार के व्यंजन हैं?", opts: ["स्पर्श व्यंजन", "अन्तःस्थ व्यंजन", "ऊष्म व्यंजन", "उत्क्षिप्त व्यंजन"], ans: 0, exp: "क से म तक के 25 व्यंजन स्पर्श व्यंजन कहलाते हैं, जिनमें त-वर्ग (त, थ, द, ध, न) भी शामिल है।" },
+        { q: "'अ, आ' का उच्चारण स्थान क्या है?", opts: ["कंठ्य", "तालव्य", "मूर्धन्य", "ओष्ठ्य"], ans: 0, exp: "अ, आ तथा क-वर्ग का उच्चारण स्थान कंठ (कंठ्य) है।" },
+        { q: "जब दो समान व्यंजन आपस में मिलते हैं, तो उन्हें क्या कहते हैं?", opts: ["द्वित्व व्यंजन", "संयुक्त व्यंजन", "ऊष्म व्यंजन", "आगत व्यंजन"], ans: 0, exp: "दो समान व्यंजनों के मेल को द्वित्व व्यंजन कहते हैं, जैसे— दिल्ली, पक्का, कच्चा।" },
+        { q: "'श, स, ष, ह' कौन-से व्यंजन हैं?", opts: ["ऊष्म / संघर्षी व्यंजन", "अन्तःस्थ व्यंजन", "स्पर्श व्यंजन", "नासिक्य व्यंजन"], ans: 0, exp: "इनके उच्चारण में मुख से गर्म वायु घर्षण के साथ निकलती है, इसलिए इन्हें ऊष्म या संघर्षी व्यंजन कहते हैं।" },
+        { q: "'क्ष' वर्ण किन वर्णों के संयोग से बना है?", opts: ["क् + ष", "क् + श", "क् + छ", "ख् + ष"], ans: 0, exp: "'क्ष' एक संयुक्त व्यंजन है जो 'क् + ष' के मेल से बना है।" },
+        { q: "बलाघात कितने प्रकार का होता है?", opts: ["तीन", "दो", "चार", "पाँच"], ans: 0, exp: "उच्चारण में किसी अक्षर या शब्द पर विशेष बल देना बलाघात कहलाता है, यह तीन प्रकार का होता है।" },
+        { q: "'ड़' और 'ढ़' को कौन-से वर्ण कहा जाता है?", opts: ["उत्क्षिप्त / द्विगुण / ताड़नजात व्यंजन", "संयुक्त व्यंजन", "अन्तःस्थ व्यंजन", "अनुनासिक व्यंजन"], ans: 0, exp: "'ड़' और 'ढ़' को उत्क्षिप्त, द्विगुण, ताड़नजात या नवीन विकसित वर्ण कहा जाता है।" }
+      ],
+      2: [
+        { q: "'अन्वीक्षा' का सही संधि-विच्छेद क्या है?", opts: ["अनु + ईक्षा", "अन + वीक्षा", "अन् + ईक्षा", "अनु + इक्षा"], ans: 0, exp: "अनु + ईक्षा = अन्वीक्षा (उ + ई = वी), यहाँ यण स्वर संधि है।" },
+        { q: "'रीत्यनुसार' में कौन-सी संधि है?", opts: ["यण संधि", "गुण संधि", "वृद्धि संधि", "दीर्घ संधि"], ans: 0, exp: "रीति + अनुसार = रीत्यनुसार (इ + अ = य), अतः इसमें यण स्वर संधि है।" },
+        { q: "'महोत्सव' का सही संधि-विच्छेद क्या है?", opts: ["महा + उत्सव", "महो + उत्सव", "मह + उत्सव", "महा + त्सव"], ans: 0, exp: "महा + उत्सव = महोत्सव (आ + उ = ओ), यह गुण स्वर संधि का उदाहरण है।" },
+        { q: "'नयन' शब्द का सही संधि-विच्छेद क्या है?", opts: ["ने + अन", "न + यन", "नै + अन", "नय + अन"], ans: 0, exp: "ने + अन = नयन (ए + अ = अय्), यह अयादि स्वर संधि है।" },
+        { q: "'निष्कपट' शब्द में कौन-सी संधि है?", opts: ["विसर्ग संधि", "व्यंजन संधि", "गुण संधि", "यण संधि"], ans: 0, exp: "निः + कपट = निष्कपट, विसर्ग के बाद क आने पर विसर्ग 'ष्' में बदल जाता है।" },
+        { q: "'मनोहर' का सही संधि-विच्छेद क्या है?", opts: ["मनः + हर", "मनो + हर", "मन + हर", "मनस् + हर"], ans: 0, exp: "मनः + हर = मनोहर, यह विसर्ग संधि का उदाहरण है।" },
+        { q: "'उत् + श्रृंखल' की सही संधि क्या होगी?", opts: ["उच्छृंखल", "उत्श्रृंखल", "उछृंखल", "उच्चृंखल"], ans: 0, exp: "त् के बाद श आने पर त् का च् और श का छ् हो जाता है, अतः उत् + श्रृंखल = उच्छृंखल।" },
+        { q: "'इत्यादि' में कौन-सी संधि होगी?", opts: ["यण संधि", "दीर्घ संधि", "गुण संधि", "अयादि संधि"], ans: 0, exp: "इति + आदि = इत्यादि (इ + आ = या), यहाँ यण स्वर संधि है।" },
+        { q: "'स्वागतम्' में कौन-सी संधि होगी?", opts: ["यण संधि", "वृद्धि संधि", "दीर्घ संधि", "गुण संधि"], ans: 0, exp: "सु + आगतम् = स्वागतम् (उ + आ = वा), अतः यहाँ यण स्वर संधि है।" },
+        { q: "'सज्जन' के लिए सही संधि-विच्छेद क्या है?", opts: ["सत् + जन", "सज् + जन", "सद् + जन", "स + जन"], ans: 0, exp: "सत् + जन = सज्जन, यह व्यंजन संधि का उदाहरण है।" },
+        { q: "'तन्मय' में कौन-सी संधि होगी?", opts: ["व्यंजन संधि", "स्वर संधि", "विसर्ग संधि", "यण संधि"], ans: 0, exp: "तत् + मय = तन्मय, त् के बाद म आने पर त् अपने वर्ग के पंचमाक्षर 'न्' में बदल जाता है।" },
+        { q: "'हरिश्चंद्र' शब्द में कौन-सी संधि है?", opts: ["विसर्ग संधि", "व्यंजन संधि", "दीर्घ संधि", "गुण संधि"], ans: 0, exp: "हरिः + चंद्र = हरिश्चंद्र, विसर्ग के बाद च आने पर विसर्ग 'श्' में परिवर्तित होता है।" },
+        { q: "'राजर्षि' के लिए सही संधि-विच्छेद क्या है?", opts: ["राजा + ऋषि", "राज + ऋषि", "राजन् + ऋषि", "राजा + र्षि"], ans: 0, exp: "राजा + ऋषि = राजर्षि (आ + ऋ = अर्), यह गुण स्वर संधि है।" },
+        { q: "'सदैव' में प्रयुक्त संधि का नाम क्या है?", opts: ["वृद्धि संधि", "गुण संधि", "यण संधि", "दीर्घ संधि"], ans: 0, exp: "सदा + एव = सदैव (आ + ए = ऐ), यहाँ वृद्धि स्वर संधि है।" },
+        { q: "'उज्ज्वल' का सही संधि-विच्छेद क्या है?", opts: ["उत् + ज्वल", "उज् + ज्वल", "उत् + जवल", "उद् + ज्वल"], ans: 0, exp: "उत् + ज्वल = उज्ज्वल, यह व्यंजन संधि का प्रमुख उदाहरण है।" }
+      ],
+      3: [
+        { q: "'अकालपीड़ित' में कौन-सा समास है?", opts: ["तत्पुरुष समास", "द्वंद्व समास", "कर्मधारय समास", "बहुव्रीहि समास"], ans: 0, exp: "विग्रह: 'अकाल से पीड़ित' (करण तत्पुरुष समास)।" },
+        { q: "'पंचवटी' में कौन-सा समास है?", opts: ["द्विगु समास", "द्वंद्व समास", "अव्ययीभाव समास", "तत्पुरुष समास"], ans: 0, exp: "पहला पद संख्यावाचक (पाँच वटों का समाहार) होने के कारण द्विगु समास है।" },
+        { q: "'निशाचर' में कौन-सा समास है?", opts: ["बहुव्रीहि समास", "द्विगु समास", "द्वंद्व समास", "अव्ययीभाव समास"], ans: 0, exp: "विग्रह: 'निशा (रात्रि) में विचरण करने वाला अर्थात् राक्षस' (बहुव्रीहि समास)।" },
+        { q: "'जलवायु' में कौन-सा समास है?", opts: ["द्वन्द्व समास", "तत्पुरुष समास", "कर्मधारय समास", "द्विगु समास"], ans: 0, exp: "विग्रह: 'जल और वायु'—दोनों पद प्रधान होने के कारण द्वन्द्व समास है।" },
+        { q: "'महात्मा' में कौन-सा समास है?", opts: ["कर्मधारय समास", "तत्पुरुष समास", "द्विगु समास", "अव्ययीभाव समास"], ans: 0, exp: "विग्रह: 'महान है जो आत्मा'—विशेषण-विशेष्य संबंध होने से कर्मधारय समास है।" },
+        { q: "'पापमुक्त' में कौन-सा समास है?", opts: ["अपादान तत्पुरुष", "कर्म तत्पुरुष", "अधिकरण तत्पुरुष", "संबंध तत्पुरुष"], ans: 0, exp: "विग्रह: 'पाप से मुक्त'—अलग होने का भाव होने से अपादान तत्पुरुष समास है।" },
+        { q: "'पीताम्बर' शब्द का बहुव्रीहि समास विग्रह क्या होगा?", opts: ["पीला है अम्बर जिसका अर्थात् श्रीकृष्ण", "पीला और अम्बर", "पीले अम्बर का समूह", "अम्बर में पीला"], ans: 0, exp: "जब तीसरा विशेष अर्थ (श्रीकृष्ण/विष्णु) प्रधान हो तो बहुव्रीहि समास होता है।" },
+        { q: "'बेलाग' में कौन-सा समास है?", opts: ["अव्ययीभाव समास", "तत्पुरुष समास", "द्वंद्व समास", "कर्मधारय समास"], ans: 0, exp: "'बे' उपसर्ग (अव्यय) के योग से बना होने के कारण इसमें अव्ययीभाव समास है।" },
+        { q: "'चौराहा' में कौन-सा समास है?", opts: ["द्विगु समास", "द्वंद्व समास", "तत्पुरुष समास", "बहुव्रीहि समास"], ans: 0, exp: "विग्रह: 'चार राहों का समाहार'—प्रथम पद संख्यावाचक होने से द्विगु समास है।" },
+        { q: "'जेबकतरा' में कौन-सा समास है?", opts: ["कर्म तत्पुरुष", "करण तत्पुरुष", "अपादान तत्पुरुष", "द्वंद्व समास"], ans: 0, exp: "विग्रह: 'जेब को कतरने वाला'—'को' विभक्ति के लोप से कर्म तत्पुरुष है।" },
+        { q: "'प्रतिदिन' में कौन-सा समास है?", opts: ["अव्ययीभाव समास", "द्विगु समास", "कर्मधारय समास", "तत्पुरुष समास"], ans: 0, exp: "'प्रति' अव्यय उपसर्ग होने से 'प्रतिदिन' (प्रत्येक दिन) में अव्ययीभाव समास है।" },
+        { q: "'देशनिकाला' में कौन-सा समास है?", opts: ["अपादान तत्पुरुष", "करण तत्पुरुष", "सम्प्रदान तत्पुरुष", "अधिकरण तत्पुरुष"], ans: 0, exp: "विग्रह: 'देश से निकाला' (अलग होने का भाव)—अतः अपादान तत्पुरुष समास है।" },
+        { q: "'नीलगाय' में कौन-सा समास है?", opts: ["कर्मधारय समास", "द्विगु समास", "द्वंद्व समास", "बहुव्रीहि समास"], ans: 0, exp: "विग्रह: 'नीली है जो गाय'—विशेषण-विशेष्य संबंध के कारण कर्मधारय समास है।" },
+        { q: "'त्रिलोचन' में कौन-सा समास है?", opts: ["बहुव्रीहि समास", "अव्ययीभाव समास", "तत्पुरुष समास", "द्वंद्व समास"], ans: 0, exp: "विग्रह: 'तीन नेत्रों वाला अर्थात् शिव जी'—विशेष अर्थ के कारण बहुव्रीहि समास है।" },
+        { q: "'त्रिवेणी' (तीन नदियों का समाहार) में कौन-सा समास है?", opts: ["द्विगु समास", "द्वंद्व समास", "अव्ययीभाव समास", "तत्पुरुष समास"], ans: 0, exp: "'तीन नदियों का समाहार' होने के कारण इसमें द्विगु समास है।" }
+      ],
+      4: [
+        { q: "'संतोष' शब्द में कौन-सा उपसर्ग है?", opts: ["सम्", "सन्", "सत्", "स"], ans: 0, exp: "सम् + तोष = संतोष, अतः इसमें 'सम्' उपसर्ग है।" },
+        { q: "'सच्चरित्र' शब्द में कौन-सा उपसर्ग है?", opts: ["सत्", "सच्च", "सम्", "स"], ans: 0, exp: "सत् + चरित्र = सच्चरित्र, इसमें 'सत्' उपसर्ग प्रयुक्त हुआ है।" },
+        { q: "'प्रत्याशा' शब्द में कौन-सा उपसर्ग है?", opts: ["प्रति", "प्र", "प्रत्य", "आ"], ans: 0, exp: "प्रति + आशा = प्रत्याशा, यहाँ 'प्रति' उपसर्ग है।" },
+        { q: "'पुरोहित' शब्द में कौन-सा उपसर्ग है?", opts: ["पुरः", "पुरो", "पर", "पुरा"], ans: 0, exp: "पुरः + हित = पुरोहित, अतः इसमें 'पुरः' उपसर्ग है।" },
+        { q: "'अध्यक्ष' शब्द में प्रयुक्त उपसर्ग क्या है?", opts: ["अधि", "अध", "अ", "अध्य"], ans: 0, exp: "अधि + अक्ष = अध्यक्ष, इसमें 'अधि' उपसर्ग लगा है।" },
+        { q: "'अन्वेषण' शब्द में कौन-सा उपसर्ग है?", opts: ["अनु", "अन्", "अ", "अन्व"], ans: 0, exp: "अनु + एषण = अन्वेषण, यहाँ 'अनु' उपसर्ग है।" },
+        { q: "'उज्ज्वल' में कौन-सा उपसर्ग लगा है?", opts: ["उत्", "उज्", "उद्", "उ"], ans: 0, exp: "उत् + ज्वल = उज्ज्वल, अतः इसमें 'उत्' उपसर्ग है।" },
+        { q: "'तिरस्कार' शब्द में कौन-सा उपसर्ग है?", opts: ["तिरस्", "तिर", "ति", "त"], ans: 0, exp: "तिरस् + कार = तिरस्कार, इसमें 'तिरस्' उपसर्ग है।" },
+        { q: "'लठैत' शब्द में कौन-सा प्रत्यय है?", opts: ["ऐत", "त", "इत", "आत"], ans: 0, exp: "लाठी + ऐत = लठैत, इसमें 'ऐत' तद्धित प्रत्यय लगा है।" },
+        { q: "'लिखावट' में कौन-सा प्रत्यय है?", opts: ["आवट", "वट", "ट", "अट"], ans: 0, exp: "लिख + आवट = लिखावट, यहाँ 'आवट' कृत प्रत्यय है।" },
+        { q: "'सैनिक' शब्द में कौन-सा प्रत्यय है?", opts: ["इक", "निक", "क", "ईक"], ans: 0, exp: "सेना + इक = सैनिक, इसमें 'इक' प्रत्यय है।" },
+        { q: "'घबराहट' शब्द में कौन-सा प्रत्यय है?", opts: ["आहट", "हट", "ट", "अहट"], ans: 0, exp: "घबरा + आहट = घबराहट, यहाँ 'आहट' प्रत्यय है।" },
+        { q: "'गवैया' शब्द में कौन-सा प्रत्यय है?", opts: ["ऐया", "इया", "या", "आ"], ans: 0, exp: "गा + ऐया = गवैया, इसमें 'ऐया' प्रत्यय है।" },
+        { q: "'बौद्धिक' शब्द में मूल शब्द क्या है?", opts: ["बुद्धि", "बौद्ध", "बोध", "बुद्ध"], ans: 0, exp: "बुद्धि + इक = बौद्धिक, अतः इसका मूल शब्द 'बुद्धि' है।" },
+        { q: "'हरीतिमा' शब्द में कौन-सा प्रत्यय है?", opts: ["इमा", "मा", "तिमा", "आ"], ans: 0, exp: "हरित + इमा = हरीतिमा, यहाँ 'इमा' प्रत्यय प्रयुक्त है।" }
+      ],
+      5: [
+        { q: "'अट्टालिका' शब्द का तद्भव रूप क्या है?", opts: ["अटारी", "अटल", "अटाला", "अटरिया"], ans: 0, exp: "अट्टालिका (तत्सम) का तद्भव रूप 'अटारी' होता है।" },
+        { q: "'इक्षु' शब्द का तद्भव रूप क्या है?", opts: ["ईख", "इच्छा", "ईंट", "उख"], ans: 0, exp: "इक्षु (तत्सम) का तद्भव रूप 'ईख' (गन्ना) है।" },
+        { q: "'इष्टिका' शब्द का तद्भव रूप क्या है?", opts: ["ईंट", "ईख", "इष्ट", "ईटिका"], ans: 0, exp: "इष्टिका (तत्सम) का तद्भव रूप 'ईंट' होता है।" },
+        { q: "'कपाट' शब्द का तद्भव रूप क्या है?", opts: ["किवाड़", "कपड़ा", "कपट", "काठ"], ans: 0, exp: "कपाट (तत्सम) का तद्भव रूप 'किवाड़' (दरवाजा) है।" },
+        { q: "'उष्ट्र' शब्द का तद्भव रूप क्या है?", opts: ["ऊँट", "उल्लू", "ऊँचा", "उजला"], ans: 0, exp: "उष्ट्र (तत्सम) का तद्भव रूप 'ऊँट' होता है।" },
+        { q: "'घोटक' शब्द का तद्भव रूप क्या है?", opts: ["घोड़ा", "घड़ा", "घी", "घाट"], ans: 0, exp: "घोटक (तत्सम) का तद्भव रूप 'घोड़ा' है।" },
+        { q: "'घृत' शब्द का तद्भव रूप क्या है?", opts: ["घी", "घड़ा", "घर", "घृणा"], ans: 0, exp: "घृत (तत्सम) का तद्भव रूप 'घी' होता है।" },
+        { q: "'मक्षिका' शब्द का तद्भव रूप क्या है?", opts: ["मक्खी", "माथा", "मोर", "मगर"], ans: 0, exp: "मक्षिका (तत्सम) का तद्भव रूप 'मक्खी' है।" },
+        { q: "'पोखर' शब्द का तत्सम रूप क्या है?", opts: ["पुष्कर", "प्रखर", "पोषक", "पृष्ठ"], ans: 0, exp: "पोखर (तद्भव) का तत्सम रूप 'पुष्कर' होता है।" },
+        { q: "'सुई' शब्द का तत्सम रूप क्या है?", opts: ["सूची", "सूत", "सूई", "शुक"], ans: 0, exp: "सुई (तद्भव) का तत्सम रूप 'सूची' या 'सूचिका' है।" },
+        { q: "'खाट' शब्द का तत्सम रूप क्या है?", opts: ["खट्वा", "खटिया", "काष्ठ", "खट्ट"], ans: 0, exp: "खाट (तद्भव) का तत्सम रूप 'खट्वा' होता है।" },
+        { q: "'पनही' शब्द का तत्सम रूप क्या है?", opts: ["उपानह", "पर्ण", "ताम्बूल", "पानीय"], ans: 0, exp: "पनही (जूता) का तत्सम रूप 'उपानह' होता है।" },
+        { q: "'चौकी' शब्द का तत्सम रूप क्या है?", opts: ["चतुष्पादिका", "चतुष्पद", "चतुष्कोण", "चौक"], ans: 0, exp: "चौकी (तद्भव) का तत्सम रूप 'चतुष्पादिका' होता है।" },
+        { q: "'त्वरित' शब्द का तद्भव रूप क्या है?", opts: ["तुरन्त", "तीखा", "तिनका", "तापन"], ans: 0, exp: "त्वरित (तत्सम) का तद्भव रूप 'तुरन्त' है।" },
+        { q: "'श्मश्रु' शब्द का तद्भव रूप क्या है?", opts: ["मूँछ", "आँसू", "ससुर", "अश्रु"], ans: 0, exp: "श्मश्रु (तत्सम) का तद्भव रूप 'मूँछ' होता है।" }
+      ],
+      6: [
+        { q: "निम्नलिखित में से 'अश्व' का पर्यायवाची शब्द कौन-सा है?", opts: ["तुरंग", "मतंग", "विहंग", "भुजंग"], ans: 0, exp: "तुरंग, घोटक, हय, सैंधव, रविपुत्र आदि 'अश्व' (घोड़ा) के पर्यायवाची हैं।" },
+        { q: "'कनक' (सोना) का पर्यायवाची शब्द क्या है?", opts: ["हाटक", "विटप", "कटक", "घटक"], ans: 0, exp: "हाटक, कंचन, सुवर्ण, हिरण्य, हेम आदि सोना (कनक) के पर्यायवाची हैं।" },
+        { q: "'इंद्र' का पर्यायवाची शब्द क्या है?", opts: ["पुरंदर", "महेश्वर", "विनायक", "दिवाकर"], ans: 0, exp: "पुरंदर, शक्र, शचिपति, सुरपति, देवराज, वासव आदि इंद्र के पर्यायवाची हैं।" },
+        { q: "'कमल' का पर्यायवाची शब्द क्या है?", opts: ["पुण्डरीक", "जलद", "वारिधि", "नीरद"], ans: 0, exp: "पुण्डरीक, अब्ज, राजीव, पद्म, सरोज, नीरज, उत्पल आदि कमल के पर्यायवाची हैं।" },
+        { q: "'कामदेव' का पर्यायवाची शब्द क्या है?", opts: ["कंदर्प", "कीनाश", "कपोतारि", "कान्तार"], ans: 0, exp: "कंदर्प, मदन, मनोज, स्मर, अनंग, रतिपति आदि कामदेव के पर्यायवाची हैं।" },
+        { q: "'गंगा' का पर्यायवाची शब्द क्या है?", opts: ["जाह्नवी", "कालिंदी", "अर्कजा", "तटिनी"], ans: 0, exp: "जाह्नवी, त्रिपथगा, भागीरथी, सुरसरि, मंदाकिनी, देवनदी गंगा के पर्यायवाची हैं।" },
+        { q: "'धनुष' का पर्यायवाची शब्द क्या है?", opts: ["कोदंड", "कुलिश", "पवि", "अशनि"], ans: 0, exp: "कोदंड, शरासन, चाप, कार्मुक, कमान आदि धनुष के पर्यायवाची हैं।" },
+        { q: "'भ्रमर' का पर्यायवाची शब्द क्या है?", opts: ["अलि", "आली", "खग", "द्विज"], ans: 0, exp: "अलि, मधुप, मधुकर, भौंरा आदि भ्रमर के पर्यायवाची हैं (जबकि 'आली' का अर्थ सखी है)।" },
+        { q: "'यमुना' का पर्यायवाची शब्द क्या है?", opts: ["अर्कजा", "सुरधुनी", "भागीरथी", "विष्णुपदी"], ans: 0, exp: "अर्कजा, कालिंदी, सूर्यपुत्री, रवितनया, कृष्णा आदि यमुना के पर्यायवाची हैं।" },
+        { q: "'बिजली' का पर्यायवाची शब्द क्या है?", opts: ["दामिनी", "यामिनी", "कामिनी", "वाहिनी"], ans: 0, exp: "दामिनी, सौदामिनी, चपला, चंचला, तड़ित, विद्युत आदि बिजली के पर्यायवाची हैं।" },
+        { q: "'अर्जुन' का पर्यायवाची शब्द क्या है?", opts: ["गुड़ाकेश", "राधेय", "सूतपुत्र", "अंगराज"], ans: 0, exp: "गुड़ाकेश, धनंजय, पार्थ, कौन्तेय आदि अर्जुन के पर्यायवाची हैं।" },
+        { q: "'शाखामृग' किसका पर्यायवाची शब्द है?", opts: ["वानर", "हिरन", "शेर", "हाथी"], ans: 0, exp: "शाखामृग, कपि, मर्कट आदि 'वानर' (बंदर) के पर्यायवाची हैं।" },
+        { q: "'कोप' का पर्यायवाची शब्द क्या है?", opts: ["अमर्ष", "हर्ष", "उत्कर्ष", "स्पर्श"], ans: 0, exp: "कोप, क्रोध, रोष, अमर्ष आदि समानार्थी शब्द हैं।" },
+        { q: "'हेरम्ब' किसका पर्यायवाची शब्द है?", opts: ["एकदन्त (गणेश)", "शंकर", "विष्णु", "ब्रह्मा"], ans: 0, exp: "हेरम्ब, एकदन्त, गजानन, लम्बोदर, विनायक आदि गणेश के पर्यायवाची हैं।" },
+        { q: "'अरण्य' का पर्यायवाची शब्द क्या है?", opts: ["जंगल", "पर्वत", "समुद्र", "आकाश"], ans: 0, exp: "अरण्य, कानन, कान्तार, विपिन, वन आदि जंगल के पर्यायवाची हैं।" }
+      ],
+      7: [
+        { q: "'नूतन' शब्द का विलोम क्या है?", opts: ["पुरातन", "नवीन", "अर्वाचीन", "आधुनिक"], ans: 0, exp: "नूतन (नया) का विलोम 'पुरातन' (पुराना) होता है।" },
+        { q: "'निषेध' शब्द का विलोम क्या है?", opts: ["विधि", "विहित", "अनिषेध", "सिद्ध"], ans: 0, exp: "निषेध (मनाही) का सही विलोम 'विधि' है।" },
+        { q: "'अथ' शब्द का विलोम क्या है?", opts: ["इति", "अन्त", "अर्थ", "अध"], ans: 0, exp: "अथ (प्रारंभ) का विलोम 'इति' (समाप्ति) होता है।" },
+        { q: "'जंगम' शब्द का विलोम क्या है?", opts: ["स्थावर", "अगम", "दुर्गम", "चंचल"], ans: 0, exp: "जंगम (चलने वाला) का विलोम 'स्थावर' (स्थिर रहने वाला) होता है।" },
+        { q: "'सुषुप्त' शब्द का विलोम क्या है?", opts: ["जाग्रत", "निद्रित", "सुप्त", "प्रसुप्त"], ans: 0, exp: "सुषुप्त (सोया हुआ) का विलोम 'जाग्रत' (जागा हुआ) होता है।" },
+        { q: "'व्यास' शब्द का विलोम क्या है?", opts: ["समास", "संश्लेषण", "संक्षेप", "विस्तार"], ans: 0, exp: "व्यास (विस्तार) का विलोम 'समास' (संक्षेपण) होता है।" },
+        { q: "'ऋजु' शब्द का विलोम क्या है?", opts: ["वक्र", "सरल", "सीधा", "त्रिकोण"], ans: 0, exp: "ऋजु (सीधा/सरल) का विलोम 'वक्र' (टेढ़ा) होता है।" },
+        { q: "'उन्मूलन' शब्द का विलोम क्या है?", opts: ["रोपण", "विश्लेषण", "अवमूल्यन", "उत्थान"], ans: 0, exp: "उन्मूलन (जड़ से उखाड़ना) का विलोम 'रोपण' (लगाना) होता है।" },
+        { q: "'मूक' शब्द का विलोम क्या है?", opts: ["वाचाल", "अल्पभाषी", "मृदुभाषी", "कटुभाषी"], ans: 0, exp: "मूक (चुप रहने वाला) का विलोम 'वाचाल' (अधिक बोलने वाला) होता है।" },
+        { q: "'उन्मीलन' शब्द का विलोम क्या है?", opts: ["निमीलन", "अवमीलन", "सुमीलन", "अनुमीलन"], ans: 0, exp: "उन्मीलन (आँख खुलना/खिलना) का विलोम 'निमीलन' (बंद होना) होता है।" },
+        { q: "'आविर्भाव' शब्द का विलोम क्या है?", opts: ["तिरोभाव", "अनाविर्भाव", "विभाव", "आविर्भूत"], ans: 0, exp: "आविर्भाव (प्रकट होना) का विलोम 'तिरोभाव' (अदृश्य होना) होता है।" },
+        { q: "'अतिवृष्टि' शब्द का विलोम क्या है?", opts: ["अनावृष्टि", "अल्पवृष्टि", "सुवृष्टि", "लघुवृष्टि"], ans: 0, exp: "अतिवृष्टि (अधिक वर्षा) का विलोम 'अनावृष्टि' (वर्षा का अभाव) होता है।" },
+        { q: "'कृतज्ञ' शब्द का विलोम क्या है?", opts: ["कृतघ्न", "अकृतज्ञ", "करुण", "कृपण"], ans: 0, exp: "कृतज्ञ (उपकार मानने वाला) का विलोम 'कृतघ्न' (उपकार न मानने वाला) होता है।" },
+        { q: "'श्रीगणेश' शब्द का विलोम क्या है?", opts: ["इतिश्री", "विनाश", "समापन", "अथ"], ans: 0, exp: "श्रीगणेश (आरंभ करना) का विलोम 'इतिश्री' (समाप्त करना) होता है।" },
+        { q: "'गौरव' शब्द का विलोम क्या है?", opts: ["लाघव", "लघुत्व", "लघुता", "अगौरव"], ans: 0, exp: "गौरव (गुरुता/बड़प्पन) का विलोम 'लाघव' (लघुता) होता है।" }
+      ],
+      8: [
+        { q: "'अनल - अनिल' शब्द-युग्म का सही अर्थ क्या है?", opts: ["आग - हवा", "हवा - आग", "पानी - आग", "आग - पानी"], ans: 0, exp: "अनल का अर्थ 'आग' और अनिल का अर्थ 'हवा/वायु' होता है।" },
+        { q: "'कपट - कपाट' शब्द-युग्म का सही अर्थ क्या है?", opts: ["धोखा - दरवाज़ा", "दरवाज़ा - धोखा", "कपड़ा - दरवाज़ा", "धोखा - कपड़ा"], ans: 0, exp: "कपट का अर्थ 'धोखा' तथा कपाट का अर्थ 'दरवाज़ा/किवाड़' होता है।" },
+        { q: "'कंगाल - कंकाल' शब्द-युग्म का सही अर्थ क्या है?", opts: ["गरीब - ठठरी", "ठठरी - गरीब", "कंगन - गरीब", "अमीर - ठठरी"], ans: 0, exp: "कंगाल का अर्थ 'गरीब/निर्धन' और कंकाल का अर्थ 'हड्डियों का ढाँचा (ठठरी)' है।" },
+        { q: "'चिर - चीर' शब्द-युग्म का सही अर्थ क्या है?", opts: ["प्राचीन - वस्त्र", "वस्त्र - प्राचीन", "पेड़ - वस्त्र", "नया - कपड़ा"], ans: 0, exp: "चिर का अर्थ 'प्राचीन/दीर्घकाल' तथा चीर का अर्थ 'वस्त्र/चीरना' होता है।" },
+        { q: "'प्रसाद - प्रासाद' शब्द-युग्म का सही अर्थ क्या है?", opts: ["कृपा/भोग - महल", "महल - कृपा/भोग", "मंदिर - महल", "भोजन - घर"], ans: 0, exp: "प्रसाद का अर्थ 'कृपा या भोग' और प्रासाद का अर्थ 'महल' होता है।" },
+        { q: "'तरणि - तरणी' शब्द-युग्म का सही अर्थ क्या है?", opts: ["सूर्य - नाव", "नाव - सूर्य", "युवती - नाव", "नदी - सूर्य"], ans: 0, exp: "तरणि (छोटी इ) का अर्थ 'सूर्य' और तरणी (बड़ी ई) का अर्थ 'नाव' होता है।" },
+        { q: "'अवधि - अवधी' शब्द-युग्म का सही अर्थ क्या है?", opts: ["समय - अवध की भाषा", "अवध की भाषा - समय", "सीमा - समय", "समय - सीमा"], ans: 0, exp: "अवधि का अर्थ 'समय' तथा अवधी का अर्थ 'अवध देश की भाषा' होता है।" },
+        { q: "'अंब - अंबु' शब्द-युग्म का सही अर्थ क्या है?", opts: ["माता - जल", "जल - माता", "आम - जल", "आकाश - जल"], ans: 0, exp: "अंब का अर्थ 'माता' और अंबु का अर्थ 'जल' होता है।" },
+        { q: "'अलि - अली' शब्द-युग्म का सही अर्थ क्या है?", opts: ["भौंरा - सखी", "सखी - भौंरा", "कलि - सखी", "भौंरा - फूल"], ans: 0, exp: "अलि (छोटी इ) का अर्थ 'भौंरा' और अली (बड़ी ई) का अर्थ 'सखी' होता है।" },
+        { q: "'ग्रह - गृह' शब्द-युग्म का सही अर्थ क्या है?", opts: ["नक्षत्र - घर", "घर - नक्षत्र", "ग्रहण - घर", "आकाश - निवास"], ans: 0, exp: "ग्रह का अर्थ 'नक्षत्र/तारा' और गृह का अर्थ 'घर/निवास' होता है।" },
+        { q: "'अब्ज' शब्द के अनेकार्थी अर्थ क्या हैं?", opts: ["कमल, चन्द्रमा, शंख", "बादल, वर्षा, साल", "सोना, धतूरा, गेहूँ", "सूर्य, पक्षी, टिड्डी"], ans: 0, exp: "अब्ज (जल से जन्मा) के अनेकार्थी—कमल, चन्द्रमा, शंख, कपूर आदि हैं।" },
+        { q: "'अब्द' शब्द के अनेकार्थी अर्थ क्या हैं?", opts: ["बादल, साल", "कमल, शंख", "समुद्र, सागर", "आकाश, ईश्वर"], ans: 0, exp: "अब्द के अनेकार्थी—बादल, वर्षा, मेघ, आकाश और साल (वर्ष) हैं।" },
+        { q: "'हरि' शब्द के अनेकार्थी अर्थ क्या हैं?", opts: ["विष्णु, सिंह, बन्दर", "पर्वत, नगीना, वृक्ष", "कपड़ा, दरवाज़ा, तख्ता", "राक्षस, उल्लू, चोर"], ans: 0, exp: "हरि के प्रमुख अनेकार्थी—विष्णु, इन्द्र, बन्दर, हवा, सर्प, सिंह, मेंढक, चाँद आदि हैं।" },
+        { q: "'नग' शब्द के अनेकार्थी अर्थ क्या हैं?", opts: ["पर्वत, नगीना", "सर्प, हाथी", "सोना, पीला रंग", "पैर, शब्द"], ans: 0, exp: "नग के अनेकार्थी 'पर्वत' और 'नगीना' होते हैं (जबकि नाग का अर्थ सर्प, हाथी)।" },
+        { q: "'सारंग' शब्द के अनेकार्थी अर्थ क्या हैं?", opts: ["मोर, बादल, हिरन", "गन्ना, बाँस, खानदान", "अँधेरा, क्रोध, पाप", "पूँजी, द्रव्य, धन"], ans: 0, exp: "सारंग के प्रमुख अनेकार्थी—हिरन, बादल, पानी, मोर, शंख, हाथी, सिंह, कोयल आदि हैं।" }
+      ],
+      9: [
+        { q: "जिस पुस्तक में आठ अध्याय हों, उसे क्या कहते हैं?", opts: ["अष्टाध्यायी", "अष्टछाप", "अष्टभुजा", "अष्टपदी"], ans: 0, exp: "आठ अध्यायों वाली पुस्तक को 'अष्टाध्यायी' कहते हैं।" },
+        { q: "जो इंद्रियों द्वारा न जाना जा सके, उसके लिए एक शब्द क्या है?", opts: ["अगोचर", "अज्ञेय", "अदृष्ट", "अगम्य"], ans: 0, exp: "जो इंद्रियों द्वारा न जाना जा सके उसे 'अगोचर' या 'अतीन्द्रिय' कहते हैं।" },
+        { q: "गुरु के पास रहकर पढ़ने वाले विद्यार्थी को क्या कहते हैं?", opts: ["अन्तेवासी", "अन्तेष्टि", "शिष्य", "ब्रह्मचारी"], ans: 0, exp: "गुरु के समीप रहकर अध्ययन करने वाला 'अन्तेवासी' कहलाता है।" },
+        { q: "जिसके पास कुछ न हो, उसे क्या कहते हैं?", opts: ["अकिंचन", "अनाथ", "दरिद्र", "अदम्य"], ans: 0, exp: "जिसके पास कुछ भी न हो, उसके लिए एक शब्द 'अकिंचन' है।" },
+        { q: "दूसरों के दोषों को खोजने वाला क्या कहलाता है?", opts: ["छिद्रान्वेषी", "आलोचक", "निंदक", "ईर्ष्यालु"], ans: 0, exp: "दूसरों में केवल दोष या कमियाँ ढूँढ़ने वाले को 'छिद्रान्वेषी' कहते हैं।" },
+        { q: "जिंदा रहने की इच्छा के लिए एक शब्द क्या है?", opts: ["जिजीविषा", "मुमूर्षा", "पिपासा", "जिज्ञासा"], ans: 0, exp: "जीवित रहने की प्रबल इच्छा 'जिजीविषा' कहलाती है।" },
+        { q: "जिस पुरुष की पत्नी मर चुकी हो, उसे क्या कहते हैं?", opts: ["विधुर", "विधवा", "विपत्नीक", "सपत्नीक"], ans: 0, exp: "जिस पुरुष की पत्नी का देहांत हो गया हो, उसे 'विधुर' कहते हैं।" },
+        { q: "जिसने इन्द्रियों को वश में कर लिया हो, उसे क्या कहते हैं?", opts: ["जितेन्द्रिय", "इन्द्रजीत", "अगोचर", "संन्यासी"], ans: 0, exp: "इन्द्रियों को जीतने वाला 'जितेन्द्रिय' कहलाता है।" },
+        { q: "जिसकी आशा न की जा सके, उसके लिए एक शब्द क्या है?", opts: ["अप्रत्याशित", "आशातीत", "निराशाजनक", "अनुपम"], ans: 0, exp: "जिसकी पहले से आशा न की गई हो, उसे 'अप्रत्याशित' कहते हैं।" },
+        { q: "मरने की इच्छा के लिए एक शब्द क्या है?", opts: ["मुमूर्षा", "मुमुक्षा", "जिजीविषा", "लिप्सा"], ans: 0, exp: "मरने की इच्छा 'मुमूर्षा' तथा मोक्ष की इच्छा 'मुमुक्षा' कहलाती है।" },
+        { q: "युद्ध का इच्छुक व्यक्ति क्या कहलाता है?", opts: ["युयुत्सु", "योद्धा", "लड़ाकू", "शत्रुघ्न"], ans: 0, exp: "युद्ध करने की इच्छा रखने वाले को 'युयुत्सु' कहते हैं।" },
+        { q: "जिसे देखकर रोम (लोम) खड़े हो जाएँ, उसे क्या कहते हैं?", opts: ["लोमहर्षक", "रोमांचकारी", "भयानक", "विस्मयकारी"], ans: 0, exp: "जिसे देखकर रोंगटे खड़े हो जाएँ, उसके लिए एक शब्द 'लोमहर्षक' है।" },
+        { q: "किसी वस्तु को पाने की तीव्र इच्छा क्या कहलाती है?", opts: ["लिप्सा", "विवक्षा", "जिज्ञासा", "प्रतीक्षा"], ans: 0, exp: "पाने की इच्छा को 'लिप्सा' कहा जाता है।" },
+        { q: "जो बाएँ हाथ से बाण चलाने में कुशल हो, उसे क्या कहते हैं?", opts: ["सव्यसाची", "धनुर्धर", "वामपंथी", "कुशल"], ans: 0, exp: "बाएँ हाथ से भी तीर चलाने में निपुण व्यक्ति को 'सव्यसाची' (अर्जुन) कहते हैं।" },
+        { q: "एक ही माँ की संतान के लिए एक शब्द क्या है?", opts: ["सहोदर", "अन्योन्य", "अनुज", "अग्रज"], ans: 0, exp: "एक ही उदर (माँ) से जन्म लेने वाले भाई-बहन 'सहोदर' कहलाते हैं।" }
+      ],
+      10: [
+        { q: "'ईद का चाँद होना' मुहावरे का सही अर्थ क्या है?", opts: ["बहुत दिनों बाद दिखाई देना", "अत्यंत सुंदर होना", "प्रसन्न होना", "भाग जाना"], ans: 0, exp: "'ईद का चाँद होना' का अर्थ बहुत दिनों के बाद दिखाई पड़ना है।" },
+        { q: "'आड़े हाथों लेना' मुहावरे का सही अर्थ क्या है?", opts: ["कठोर व्यवहार करना", "सहायता करना", "धोखा देना", "तैयार होना"], ans: 0, exp: "'आड़े हाथों लेना' का अर्थ किसी की गलती पर कठोर व्यवहार करना या खरी-खोटी सुनाना है।" },
+        { q: "'लोहे के चने चबाना' मुहावरे का सही अर्थ क्या है?", opts: ["बहुत कठिनाई उठाना", "बहुत सरल कार्य करना", "हार मान लेना", "धमकी देना"], ans: 0, exp: "'लोहे के चने चबाना' का अर्थ बहुत कठिन कार्य करना या कठिनाई उठाना है।" },
+        { q: "'ईंट से ईंट बजाना' मुहावरे का सही अर्थ क्या है?", opts: ["पूरी तरह समाप्त कर देना", "मकान बनाना", "दुष्ट के साथ दुष्टता करना", "झगड़ा शांत करना"], ans: 0, exp: "'ईंट से ईंट बजाना' का अर्थ नष्ट-भ्रष्ट या पूरी तरह समाप्त कर देना है।" },
+        { q: "'उल्लू सीधा करना' मुहावरे का सही अर्थ क्या है?", opts: ["अपना स्वार्थ साधना", "मूर्ख बनाना", "रात में जागना", "नुकसान उठाना"], ans: 0, exp: "'उल्लू सीधा करना' का अर्थ अपना काम या स्वार्थ सिद्ध करना होता है।" },
+        { q: "'आटे-दाल का भाव मालूम होना' मुहावरे का सही अर्थ क्या है?", opts: ["कठिनाई का अनुभव होना", "महँगाई बढ़ना", "व्यापार करना", "भूख लगना"], ans: 0, exp: "इसका अर्थ सांसारिक कठिनाइयों और वास्तविकता का ज्ञान होना है।" },
+        { q: "'दाँत काटी रोटी' मुहावरे का सही अर्थ क्या है?", opts: ["गहरी दोस्ती", "गहरी दुश्मनी", "कंजूसी करना", "दंग रह जाना"], ans: 0, exp: "'दाँत काटी रोटी' का अर्थ अत्यंत घनिष्ठ मित्रता (गहरी दोस्ती) है।" },
+        { q: "'ऊँट के मुँह में जीरा' लोकोक्ति का सही अर्थ क्या है?", opts: ["आवश्यकता से बहुत कम प्राप्त होना", "बहुत अधिक भोजन मिलना", "वस्तु की पूर्ति अधिक होना", "असंभव कार्य"], ans: 0, exp: "बड़ी आवश्यकता के सामने बहुत थोड़ी वस्तु मिलने पर यह लोकोक्ति प्रयुक्त होती है।" },
+        { q: "'कलई खुलना' मुहावरे का सही अर्थ क्या है?", opts: ["भेद खुल जाना", "रंग उतर जाना", "प्रसिद्ध हो जाना", "क्रोध आना"], ans: 0, exp: "'कलई खुलना' का अर्थ छिपा हुआ रहस्य या भेद प्रकट हो जाना है।" },
+        { q: "'घोड़े बेचकर सोना' मुहावरे का सही अर्थ क्या है?", opts: ["निश्चिंत होना", "व्यापार में लाभ होना", "आलसी होना", "बहुत थक जाना"], ans: 0, exp: "'घोड़े बेचकर सोना' का अर्थ पूरी तरह बेफिक्र या निश्चिंत होकर सोना है।" },
+        { q: "'नौ दो ग्यारह होना' मुहावरे का सही अर्थ क्या है?", opts: ["भाग जाना", "जोड़-घटाना करना", "बिखर जाना", "एकजुट होना"], ans: 0, exp: "'नौ दो ग्यारह होना' का अर्थ रफूचक्कर हो जाना या भाग जाना है।" },
+        { q: "'पापड़ बेलना' मुहावरे का सही अर्थ क्या है?", opts: ["विषम परिस्थितियों से गुजरना", "भोजन बनाना", "आसान काम करना", "प्रसन्न होना"], ans: 0, exp: "'पापड़ बेलना' का अर्थ कष्ट सहना या विषम परिस्थितियों से गुजरना है।" },
+        { q: "'हथियार डालना' मुहावरे का सही अर्थ क्या है?", opts: ["पराजय स्वीकार कर लेना", "युद्ध शुरू करना", "धाक जमा देना", "धोखा देना"], ans: 0, exp: "'हथियार डालना' का अर्थ हार मान लेना या पराजय स्वीकार कर लेना है।" },
+        { q: "'मुट्ठी गरम करना' मुहावरे का सही अर्थ क्या है?", opts: ["रिश्वत देना", "हाथ सेंकना", "क्रोधित होना", "मारपीट करना"], ans: 0, exp: "'मुट्ठी गरम करना' का अर्थ घूस या रिश्वत देना होता है।" },
+        { q: "'लकीर का फ़कीर होना' मुहावरे का सही अर्थ क्या है?", opts: ["पुरानी प्रथा पर चलना", "बहुत गरीब होना", "नया रास्ता बनाना", "कठोर परिश्रम करना"], ans: 0, exp: "बिना सोचे-समझे पुरानी रूढ़ियों व प्रथाओं का अनुसरण करना 'लकीर का फ़कीर होना' कहलाता है।" }
+      ],
+      11: [
+        { q: "निम्नलिखित में से शुद्ध वर्तनी वाला शब्द चुनिए:", opts: ["संन्यासी", "सन्यासी", "संयासी", "सन्याशी"], ans: 0, exp: "सम् + न्यासी = संन्यासी (अनुस्वार और आधा 'न' दोनों का प्रयोग शुद्ध है)।" },
+        { q: "निम्नलिखित में से शुद्ध वर्तनी वाला शब्द चुनिए:", opts: ["कवयित्री", "कवियित्री", "कवियत्री", "कवीयित्री"], ans: 0, exp: "'कवि' का शुद्ध स्त्रीलिंग एवं वर्तनी रूप 'कवयित्री' होता है।" },
+        { q: "निम्नलिखित में से शुद्ध वर्तनी वाला शब्द चुनिए:", opts: ["शृंगार", "श्रृंगार", "श्रंगार", "सृंगार"], ans: 0, exp: "'शृंगार' में 'श्' के साथ 'ऋ' की मात्रा लगती है, अतः 'शृंगार' शुद्ध है।" },
+        { q: "निम्नलिखित में से शुद्ध वर्तनी वाला शब्द चुनिए:", opts: ["उज्ज्वल", "उज्वल", "उज्जवल", "उज्व्वल"], ans: 0, exp: "उत् + ज्वल = उज्ज्वल, इसमें दोनों 'ज्' आधे होते हैं।" },
+        { q: "निम्नलिखित में से शुद्ध वर्तनी वाला शब्द चुनिए:", opts: ["आशीर्वाद", "आशिर्वाद", "आर्शीवाद", "आशीरवाद"], ans: 0, exp: "रेफ ('र्') का उच्चारण 'व' से पहले होता है, अतः 'आशीर्वाद' शुद्ध वर्तनी है।" },
+        { q: "निम्नलिखित में से शुद्ध वर्तनी वाला शब्द चुनिए:", opts: ["गरिष्ठ", "गरिष्ट", "गरीष्ठ", "गरीष्ट"], ans: 0, exp: "शुद्ध वर्तनी 'गरिष्ठ' है (इसी प्रकार ज्येष्ठ, कनिष्ठ, घनिष्ठ भी 'ष्ठ' से बनते हैं)।" },
+        { q: "निम्नलिखित में से शुद्ध वर्तनी वाला शब्द चुनिए:", opts: ["वाल्मीकि", "वाल्मिकी", "बाल्मीकि", "वाल्मीकी"], ans: 0, exp: "वल्मीक + इ = वाल्मीकि, इसमें 'म' पर बड़ी ई और 'क' पर छोटी इ की मात्रा होती है।" },
+        { q: "निम्नलिखित में से शुद्ध वर्तनी वाला शब्द चुनिए:", opts: ["बहुव्रीहि", "बहुब्रीहि", "बहुव्रीही", "बहुव्रिहि"], ans: 0, exp: "शुद्ध वर्तनी 'बहुव्रीहि' होती है।" },
+        { q: "निम्नलिखित में से शुद्ध वर्तनी वाला शब्द चुनिए:", opts: ["अक्षौहिणी", "अक्षोहिणी", "अक्षौहिनी", "अक्षोहिनी"], ans: 0, exp: "अक्ष + ऊहिनी = अक्षौहिणी (गुण का अपवाद, वृद्धि होकर 'औ' और 'ण' होता है)।" },
+        { q: "निम्नलिखित में से शुद्ध वर्तनी वाला शब्द चुनिए:", opts: ["अहल्या", "अहिल्या", "अहलया", "आहिल्या"], ans: 0, exp: "शुद्ध वर्तनी 'अहल्या' है, 'अहिल्या' अशुद्ध रूप है।" },
+        { q: "निम्नलिखित में से शुद्ध वर्तनी वाला शब्द चुनिए:", opts: ["अतिशयोक्ति", "अतिश्योक्ति", "अतीश्योक्ति", "अतिशयोक्ती"], ans: 0, exp: "अतिशय + उक्ति = अतिशयोक्ति, इसमें 'श' पूरा होता है।" },
+        { q: "निम्नलिखित में से शुद्ध वर्तनी वाला शब्द चुनिए:", opts: ["ज्योत्स्ना", "ज्योत्सना", "ज्यौत्स्ना", "ज्योतस्ना"], ans: 0, exp: "शुद्ध वर्तनी 'ज्योत्स्ना' (आधा 'त्' और आधा 'स्') है।" },
+        { q: "निम्नलिखित में से शुद्ध वर्तनी वाला शब्द चुनिए:", opts: ["पूजनीय", "पूज्यनीय", "पुजनीय", "पूजनीया"], ans: 0, exp: "पूज् + अनीय = पूजनीय शुद्ध है (या तो 'पूज्य' लिखें या 'पूजनीय')।" },
+        { q: "निम्नलिखित में से शुद्ध वर्तनी वाला शब्द चुनिए:", opts: ["निरपराध", "निरपराधी", "निर्पराध", "नीरपराध"], ans: 0, exp: "निः + अपराध = निरपराध शुद्ध शब्द है, 'निरपराधी' अशुद्ध है।" },
+        { q: "निम्नलिखित में से शुद्ध वर्तनी वाला शब्द चुनिए:", opts: ["हिरण्यकशिपु", "हिरण्यकश्यप", "हिरण्यकश्यपु", "हिरण्यकशीपु"], ans: 0, exp: "शुद्ध वर्तनी 'हिरण्यकशिपु' है।" }
+      ],
+      12: [
+        { q: "हिन्दी में कारक के कुल कितने भेद होते हैं?", opts: ["8", "6", "7", "9"], ans: 0, exp: "हिन्दी में 8 कारक हैं—कर्ता, कर्म, करण, सम्प्रदान, अपादान, संबंध, अधिकरण और संबोधन।" },
+        { q: "'पेड़ से फल गिरा' वाक्य में कौन-सा कारक है?", opts: ["अपादान कारक", "करण कारक", "कर्म कारक", "अधिकरण कारक"], ans: 0, exp: "पेड़ से फल के अलग होने का भाव है, अतः यहाँ अपादान कारक है।" },
+        { q: "'हिमालय से गंगा निकलती है'—इसमें कौन-सा कारक है?", opts: ["अपादान कारक", "संबंध कारक", "करण कारक", "सम्प्रदान कारक"], ans: 0, exp: "उद्गम या पृथक होने के भाव में अपादान कारक ('से') होता है।" },
+        { q: "'राजा भिक्षुक को दान देता है'—वाक्य में कौन-सा कारक है?", opts: ["सम्प्रदान कारक", "कर्म कारक", "अपादान कारक", "करण कारक"], ans: 0, exp: "जहाँ किसी को कुछ स्थायी रूप से दान या भेंट दिया जाए, वहाँ सम्प्रदान कारक होता है।" },
+        { q: "'देवेन्द्र मैदान में खेल रहा है'—इस वाक्य में कौन-सा कारक है?", opts: ["अधिकरण कारक", "कर्म कारक", "करण कारक", "संबंध कारक"], ans: 0, exp: "क्रिया के आधार (स्थान/समय) का बोध 'में/पर' से होता है, अतः अधिकरण कारक है।" },
+        { q: "'तोता डाली पर बैठा है'—इसमें कौन-सा कारक है?", opts: ["अधिकरण कारक", "अपादान कारक", "कर्ता कारक", "सम्प्रदान कारक"], ans: 0, exp: "'पर' विभक्ति स्थान का बोध कराती है, अतः यहाँ अधिकरण कारक है।" },
+        { q: "'ठठेरा' शब्द का स्त्रीलिंग रूप क्या होगा?", opts: ["ठठेरिन", "ठठेरी", "ठठेरिनी", "ठठेरानी"], ans: 0, exp: "'ठठेरा' का शुद्ध स्त्रीलिंग रूप 'ठठेरिन' होता है।" },
+        { q: "'विद्वान' शब्द का स्त्रीलिंग क्या है?", opts: ["विदुषी", "विद्वानी", "विदुषि", "विद्वता"], ans: 0, exp: "'विद्वान' का स्त्रीलिंग रूप 'विदुषी' होता है।" },
+        { q: "'कवि' शब्द का स्त्रीलिंग क्या है?", opts: ["कवयित्री", "कविनी", "कवियत्री", "कवीनी"], ans: 0, exp: "'कवि' का स्त्रीलिंग 'कवयित्री' होता है।" },
+        { q: "'हाथी' शब्द का स्त्रीलिंग क्या होगा?", opts: ["हथिनी", "हाथिनी", "हथनी", "हाथीनी"], ans: 0, exp: "'हाथी' का शुद्ध स्त्रीलिंग रूप 'हथिनी' होता है।" },
+        { q: "'चाकू' शब्द का बहुवचन रूप क्या होगा?", opts: ["चाकू", "चाकुएँ", "चाकूओं", "चाकुएँ"], ans: 0, exp: "'चाकू' उकारांत पुल्लिंग शब्द है, इसका बहुवचन रूप भी 'चाकू' ही रहता है।" },
+        { q: "'वधू' शब्द का बहुवचन रूप क्या होगा?", opts: ["वधुएँ", "वधूएँ", "वधुओं", "वधू"], ans: 0, exp: "दीर्घ ऊकारांत स्त्रीलिंग शब्दों के अंत में ऊ को छोटा 'उ' कर 'एँ' जोड़ा जाता है: वधू → वधुएँ।" },
+        { q: "हिन्दी व्याकरण में वाच्य के कितने भेद होते हैं?", opts: ["3", "2", "4", "5"], ans: 0, exp: "वाच्य तीन प्रकार के होते हैं—कर्तृवाच्य, कर्मवाच्य और भाववाच्य।" },
+        { q: "'यह कौन-सा अखबार पढ़ा जा रहा है?'—यह किस वाच्य का वाक्य है?", opts: ["कर्मवाच्य", "कर्तृवाच्य", "भाववाच्य", "कोई नहीं"], ans: 0, exp: "यहाँ कर्म (अखबार) की प्रधानता है, अतः यह कर्मवाच्य है।" },
+        { q: "'गाया नहीं जाता'—यह किस वाच्य का उदाहरण है?", opts: ["भाववाच्य", "कर्तृवाच्य", "कर्मवाच्य", "मिश्र वाच्य"], ans: 0, exp: "अकर्मक क्रिया के साथ भाव की प्रधानता होने से यह भाववाच्य है।" }
+      ],
+      13: [
+        { q: "'राज्यपाल' शब्द में कौन-सी संज्ञा है?", opts: ["जातिवाचक संज्ञा", "व्यक्तिवाचक संज्ञा", "भाववाचक संज्ञा", "समूहवाचक संज्ञा"], ans: 0, exp: "पदों, व्यवसायों और संबंधों के नाम जातिवाचक संज्ञा के अंतर्गत आते हैं।" },
+        { q: "'मित्रता' शब्द में कौन-सी संज्ञा है?", opts: ["भाववाचक संज्ञा", "जातिवाचक संज्ञा", "व्यक्तिवाचक संज्ञा", "द्रव्यवाचक संज्ञा"], ans: 0, exp: "'मित्र' जातिवाचक संज्ञा से 'ता' प्रत्यय जुड़कर 'मित्रता' भाववाचक संज्ञा बनी है।" },
+        { q: "हिन्दी में सर्वनाम कितने प्रकार के होते हैं?", opts: ["6", "5", "7", "8"], ans: 0, exp: "सर्वनाम के 6 भेद हैं—पुरुषवाचक, निजवाचक, निश्चयवाचक, अनिश्चयवाचक, संबंधवाचक और प्रश्नवाचक।" },
+        { q: "'हथियाना' में कौन-सी क्रिया है?", opts: ["नामधातु क्रिया", "प्रेरणार्थक क्रिया", "संयुक्त क्रिया", "पूर्वकालिक क्रिया"], ans: 0, exp: "संज्ञा (हाथ) से बनने वाली क्रिया को नामधातु क्रिया कहते हैं, जैसे—हाथ से हथियाना।" },
+        { q: "'मीरा ने आधा लीटर दूध पी लिया'—इसमें कौन-सा विशेषण है?", opts: ["परिमाणवाचक विशेषण", "संख्यावाचक विशेषण", "गुणवाचक विशेषण", "सार्वनामिक विशेषण"], ans: 0, exp: "माप-तौल (आधा लीटर) का बोध होने से यहाँ निश्चित परिमाणवाचक विशेषण है।" },
+        { q: "'निशा' शब्द का विशेषण रूप क्या है?", opts: ["नैश", "निशाचर", "निशीथ", "निशाकर"], ans: 0, exp: "'निशा' (संज्ञा) का शुद्ध विशेषण रूप 'नैश' होता है।" },
+        { q: "'महान' शब्द की उत्तरावस्था क्या होगी?", opts: ["महत्तर", "महत्तम", "महानता", "महानतर"], ans: 0, exp: "महान की उत्तरावस्था 'महत्तर' और उत्तमावस्था 'महत्तम' होती है।" },
+        { q: "'राम धीरे-धीरे पढ़ता है'—इस वाक्य में 'धीरे-धीरे' शब्द क्या है?", opts: ["क्रिया-विशेषण", "विशेषण", "सर्वनाम", "संबंधबोधक"], ans: 0, exp: "'धीरे-धीरे' क्रिया (पढ़ना) की रीति/विशेषता बता रहा है, अतः यह रीतिवाचक क्रिया-विशेषण है।" },
+        { q: "'झूठ मत बोलो'—यह किस प्रकार का वाक्य है?", opts: ["निषेधवाचक वाक्य", "विधानवाचक वाक्य", "प्रश्नवाचक वाक्य", "संदेहवाचक वाक्य"], ans: 0, exp: "'मत/नहीं' के प्रयोग से कार्य के निषेध का बोध हो रहा है, अतः निषेधवाचक वाक्य है।" },
+        { q: "'उसने कहा कि मैं घर जाऊँगा'—रचना के आधार पर यह कैसा वाक्य है?", opts: ["मिश्र वाक्य", "संयुक्त वाक्य", "सरल वाक्य", "आज्ञावाचक वाक्य"], ans: 0, exp: "प्रधान उपवाक्य और आश्रित उपवाक्य 'कि' से जुड़े हैं, अतः यह मिश्र वाक्य है।" },
+        { q: "'मजदूर मेहनत करता है, किन्तु उसके लाभ से वंचित रहता है'—यह कैसा वाक्य है?", opts: ["संयुक्त वाक्य", "मिश्र वाक्य", "सरल वाक्य", "विधानवाचक वाक्य"], ans: 0, exp: "दो स्वतंत्र उपवाक्य 'किन्तु' समुच्चयबोधक से जुड़े हैं, अतः यह संयुक्त वाक्य है।" },
+        { q: "अर्द्ध विराम-चिह्न की पहचान कीजिए:", opts: [";", ",", ":", ":-"], ans: 0, exp: "अर्द्ध विराम (;) का प्रयोग पूर्ण विराम से कम और अल्प विराम से अधिक ठहराव के लिए होता है।" },
+        { q: "विवरण चिह्न कौन-सा है?", opts: [":-", ";", "—", "!"], ans: 0, exp: "किसी विषय का सविस्तार विवरण आरंभ करने से पहले विवरण चिह्न (:-) का प्रयोग होता है।" },
+        { q: "योजक चिह्न की पहचान कीजिए:", opts: ["-", ":", ";", "?"], ans: 0, exp: "छोटी पड़ी रेखा (-) को योजक चिह्न कहते हैं।" },
+        { q: "दो विलोम शब्दों अथवा द्वंद्व समास के बीच किस चिह्न का प्रयोग होता है?", opts: ["योजक चिह्न (-)", "अर्द्ध विराम (;)", "विवरण चिह्न (:-)", "अपूर्ण विराम (:)"], ans: 0, exp: "रात-दिन, माता-पिता जैसे विलोम व द्वंद्व समास शब्दों के बीच योजक चिह्न (-) लगता है।" }
+      ],
+      14: [
+        { q: "शांत रस का स्थायी भाव क्या है?", opts: ["निर्वेद", "रति", "शोक", "विस्मय"], ans: 0, exp: "शांत रस का स्थायी भाव 'निर्वेद' (वैराग्य/शम) होता है।" },
+        { q: "हिन्दी काव्यशास्त्र में संचारी (व्यभिचारी) भावों की संख्या कितनी मानी गई है?", opts: ["33", "9", "8", "11"], ans: 0, exp: "आचार्य भरतमुनि के अनुसार संचारी भावों की संख्या 33 मानी गई है।" },
+        { q: "'बुंदेले हरबोलों के मुख हमने सुनी कहानी थी। खूब लड़ी मर्दानी वह तो झाँसी वाली रानी थी।।'—में कौन-सा रस है?", opts: ["वीर रस", "रौद्र रस", "भयानक रस", "करुण रस"], ans: 0, exp: "इन पंक्तियों में उत्साह स्थायी भाव जागृत होता है, अतः यहाँ वीर रस है।" },
+        { q: "'मेरे तो गिरधर गोपाल, दूसरो न कोई। जाके सिर मोर मुकुट, मेरो पति सोई।।'—में कौन-सा रस है?", opts: ["श्रृंगार रस", "शांत रस", "करुण रस", "हास्य रस"], ans: 0, exp: "मीराबाई की इस पंक्ति में कृष्ण के प्रति प्रेम (रति) का वर्णन है, अतः श्रृंगार रस है।" },
+        { q: "'हाथी जैसा देह, गैंडे जैसी चाल। तरबूजे-सी खोपड़ी, खरबूजे-सी गाल।।'—में कौन-सा रस है?", opts: ["हास्य रस", "अद्भुत रस", "वीभत्स रस", "वीर रस"], ans: 0, exp: "विचित्र आकार-प्रकार के वर्णन से हास स्थायी भाव उत्पन्न होता है, अतः हास्य रस है।" },
+        { q: "'मुदित महीपति मंदिर आए। सेवक सचिव सुमंत बुलाए।।'—में कौन-सा अलंकार है?", opts: ["अनुप्रास अलंकार", "यमक अलंकार", "श्लेष अलंकार", "रूपक अलंकार"], ans: 0, exp: "यहाँ 'म' तथा 'स' वर्ण की बार-बार आवृत्ति होने से अनुप्रास अलंकार है।" },
+        { q: "'तीन बेर खाती थी वे तीन बेर खाती हैं'—में कौन-सा अलंकार है?", opts: ["यमक अलंकार", "श्लेष अलंकार", "उपमा अलंकार", "उत्प्रेक्षा अलंकार"], ans: 0, exp: "'तीन बेर' शब्द दो बार आया है और दोनों बार अर्थ भिन्न (तीन बार / तीन बेर फल) हैं, अतः यमक अलंकार है।" },
+        { q: "'चरण कमल बंदौ हरि राई'—पंक्ति में कौन-सा अलंकार है?", opts: ["रूपक अलंकार", "उपमा अलंकार", "उत्प्रेक्षा अलंकार", "अनुप्रास अलंकार"], ans: 0, exp: "यहाँ चरण (उपमेय) पर कमल (उपमान) का अभेद आरोप है, अतः रूपक अलंकार है।" },
+        { q: "'कनक-कनक ते सौ गुनी, मादकता अधिकाय'—में कौन-सा अलंकार है?", opts: ["यमक अलंकार", "श्लेष अलंकार", "रूपक अलंकार", "विभावना अलंकार"], ans: 0, exp: "'कनक' शब्द दो बार प्रयुक्त हुआ है—एक का अर्थ 'सोना' और दूसरे का 'धतूरा', अतः यमक अलंकार है।" },
+        { q: "'बिनु पद चलइ, सुनै बिनु काना। कर बिनु कर्म करै विधि नाना।।'—में कौन-सा अलंकार है?", opts: ["विभावना अलंकार", "विरोधाभास अलंकार", "अतिशयोक्ति अलंकार", "अन्योक्ति अलंकार"], ans: 0, exp: "जहाँ बिना कारण के ही कार्य का होना पाया जाए, वहाँ विभावना अलंकार होता है।" },
+        { q: "'पानी परात को हाथ छुयौ नहिं, नैनन के जल सों पग धोए'—में कौन-सा अलंकार है?", opts: ["अतिशयोक्ति अलंकार", "रूपक अलंकार", "उपमा अलंकार", "वक्रोक्ति अलंकार"], ans: 0, exp: "बात को लोक-सीमा से अत्यधिक बढ़ा-चढ़ाकर कहने के कारण यहाँ अतिशयोक्ति अलंकार है।" },
+        { q: "सोरठा छंद के पहले और तीसरे (विषम) चरण में कितनी मात्राएँ होती हैं?", opts: ["11-11", "13-13", "16-16", "12-12"], ans: 0, exp: "सोरठा दोहे का उल्टा होता है; इसके 1st व 3rd चरण में 11-11 तथा 2nd व 4th में 13-13 मात्राएँ होती हैं।" },
+        { q: "किस छंद के प्रत्येक चरण में 26 मात्राएँ तथा 14 एवं 12 मात्राओं के बाद यति होती है?", opts: ["गीतिका", "हरिगीतिका", "रोला", "चौपाई"], ans: 0, exp: "गीतिका सम मात्रिक छंद है जिसके प्रत्येक चरण में 26 मात्राएँ (14, 12 पर यति) होती हैं।" },
+        { q: "'जय हनुमान ज्ञान गुन सागर। जय कपीस तिहुँ लोक उजागर।।'—में कौन-सा छंद है?", opts: ["चौपाई", "दोहा", "सोरठा", "रोला"], ans: 0, exp: "इसके प्रत्येक चरण में 16-16 मात्राएँ हैं, अतः यह चौपाई छंद है।" },
+        { q: "'छप्पय' किन दो छंदों के योग से बनता है?", opts: ["रोला + उल्लाला", "दोहा + रोला", "दोहा + सोरठा", "चौपाई + दोहा"], ans: 0, exp: "छप्पय विषम मात्रिक छंद है जो रोला (4 चरण) और उल्लाला (2 चरण) के योग से बनता है।" }
+      ],
+      15: [
+        { q: "'Notification' शब्द का सही हिन्दी पारिभाषिक पर्याय क्या है?", opts: ["अधिसूचना", "परिपत्र", "उद्घोषणा", "निविदा"], ans: 0, exp: "प्रशासनिक शब्दावली में Notification को 'अधिसूचना' कहते हैं।" },
+        { q: "'Superannuation' शब्द का सही हिन्दी पर्याय क्या है?", opts: ["सेवा-निवृत्त / अधिवार्षिकी", "प्रतिनियुक्ति", "निलंबन", "पदोन्नति"], ans: 0, exp: "Superannuation का आशय आयु पूर्ण होने पर 'सेवा-निवृत्त' होना है।" },
+        { q: "'Amendment' के लिए सही हिन्दी पारिभाषिक शब्द क्या है?", opts: ["संशोधन", "अधिनियम", "अनुबंध", "अनुमोदन"], ans: 0, exp: "Amendment को हिन्दी में 'संशोधन' कहा जाता है।" },
+        { q: "'On deputation' शब्द का सही हिन्दी अर्थ क्या है?", opts: ["प्रतिनियुक्ति पर", "परिवीक्षा पर", "अवकाश पर", "कार्यवाहक"], ans: 0, exp: "On deputation का मानक हिन्दी अनुवाद 'प्रतिनियुक्ति पर' है।" },
+        { q: "'Agenda' शब्द का सही हिन्दी पर्याय क्या है?", opts: ["कार्य सूची", "कार्यवृत्त", "प्रकरण", "आवेदन"], ans: 0, exp: "बैठक के विषयों की सूची (Agenda) को 'कार्य सूची' कहते हैं।" },
+        { q: "'Honorarium' शब्द का सही हिन्दी अर्थ क्या है?", opts: ["मानदेय", "वेतन", "भत्ता", "अनुदान"], ans: 0, exp: "सम्मान स्वरूप दिए जाने वाले पारिश्रमिक (Honorarium) को 'मानदेय' कहते हैं।" },
+        { q: "'Suo motu' शब्द का सही हिन्दी अनुवाद क्या है?", opts: ["स्वप्रेरणा से", "स्वायत्तता", "स्वचालन", "स्वीकृति"], ans: 0, exp: "न्यायिक/प्रशासनिक भाषा में Suo motu का अर्थ 'स्वप्रेरणा' होता है।" },
+        { q: "कार्यालयी पत्र 'परिपत्र' के लिए सही अंग्रेजी शब्द क्या है?", opts: ["Circular", "Memo", "Notice", "Gazette"], ans: 0, exp: "अनेक विभागों को एक साथ भेजे जाने वाले परिपत्र को अंग्रेजी में 'Circular' कहते हैं।" },
+        { q: "'Horticulturist' का सही हिन्दी पारिभाषिक शब्द क्या है?", opts: ["उद्यान विशेषज्ञ", "मौसम विज्ञानी", "सांख्यिकीविद्", "अभिरक्षक"], ans: 0, exp: "Horticulturist को हिन्दी में 'उद्यान विशेषज्ञ' कहा जाता है।" },
+        { q: "'Census' का सही हिन्दी पारिभाषिक शब्द क्या है?", opts: ["जनगणना", "समेकित", "आपदा", "लेखापरीक्षा"], ans: 0, exp: "Census का हिन्दी पारिभाषिक शब्द 'जनगणना' है।" },
+        { q: "'Autonomy' का सही हिन्दी पारिभाषिक शब्द क्या है?", opts: ["स्वायत्तता", "निष्ठा", "प्राधिकारी", "हस्तक्षेप"], ans: 0, exp: "Autonomy का सही हिन्दी पर्याय 'स्वायत्तता' है।" },
+        { q: "'Probation' का सही हिन्दी पारिभाषिक शब्द क्या है?", opts: ["परिवीक्षा", "परीक्षण", "प्रास्थगन", "प्रतिलिपिक"], ans: 0, exp: "नियुक्ति के बाद की परीक्षण अवधि (Probation) को 'परिवीक्षा' कहते हैं।" },
+        { q: "'Proclamation' पारिभाषिक शब्द का सही हिन्दी रूपांतरण क्या है?", opts: ["उद्घोषणा", "अधिसूचना", "विशेषाधिकार", "अनुमति"], ans: 0, exp: "Proclamation को हिन्दी में 'उद्घोषणा' कहते हैं।" },
+        { q: "'Hypothesis' शब्द का सही हिन्दी आशय क्या है?", opts: ["परिकल्पना", "संकल्पना", "अवधारणा", "समीक्षा"], ans: 0, exp: "Hypothesis का मानक हिन्दी शब्द 'परिकल्पना' है।" },
+        { q: "'Interpreter' शब्द का सही हिन्दी आशय क्या है?", opts: ["दुभाषिया", "आशुटंकक", "पर्यवेक्षक", "मध्यस्थ"], ans: 0, exp: "दो भाषाओं के बीच मौखिक अनुवाद करने वाले (Interpreter) को 'दुभाषिया' कहते हैं।" }
+      ],
+      16: [
+        { q: "हिन्दी भाषा का जन्म किससे हुआ है?", opts: ["अपभ्रंश से", "पालि से", "प्राकृत से", "लौकिक संस्कृत से"], ans: 0, exp: "हिन्दी भाषा का विकास संस्कृत → पालि → प्राकृत → अपभ्रंश (शौरसेनी आदि) से हुआ है।" },
+        { q: "देवनागरी लिपि का विकास किस प्राचीन लिपि से हुआ है?", opts: ["ब्राह्मी लिपि", "खरोष्ठी लिपि", "शारदा लिपि", "गुरुमुखी लिपि"], ans: 0, exp: "देवनागरी लिपि का विकास प्राचीन 'ब्राह्मी लिपि' से हुआ है।" },
+        { q: "खड़ी बोली का प्रयोग सर्वप्रथम किस पुस्तक में किया गया?", opts: ["प्रेमसागर", "पद्मावत", "रामचरितमानस", "कामायनी"], ans: 0, exp: "लल्लूलाल कृत 'प्रेमसागर' में खड़ी बोली गद्य का प्रारंभिक प्रयोग माना जाता है।" },
+        { q: "हिन्दी के पहले समाचार पत्र 'उदंतमार्तंड' के संपादक कौन थे?", opts: ["पंडित जुगलकिशोर शुक्ल", "माधवराव सप्रे", "भारतेंदु हरिश्चंद्र", "महावीर प्रसाद द्विवेदी"], ans: 0, exp: "30 मई 1826 को कलकत्ता से प्रकाशित 'उदंतमार्तंड' के संपादक पं. जुगलकिशोर शुक्ल थे।" },
+        { q: "मध्य प्रदेश का प्रथम समाचार पत्र कौन-सा था?", opts: ["ग्वालियर अखबार (1840)", "नवजीवन", "नई दुनिया", "जयाजी प्रताप"], ans: 0, exp: "मध्य प्रदेश का पहला समाचार पत्र 'ग्वालियर अखबार' (1840 ई.) था।" },
+        { q: "मध्य प्रदेश से निकलने वाली एकमात्र खेल पत्रिका कौन-सी है?", opts: ["खेल हलचल (इंदौर)", "वीणा", "देवपुत्र", "चकमक"], ans: 0, exp: "'खेल हलचल' मध्य प्रदेश की एकमात्र खेल पत्रिका है, जो इंदौर से प्रकाशित होती है।" },
+        { q: "'वीणा' साहित्यिक पत्रिका का प्रकाशन किस शहर से होता है?", opts: ["इंदौर", "भोपाल", "जबलपुर", "ग्वालियर"], ans: 0, exp: "मध्य भारत हिन्दी साहित्य समिति द्वारा 'वीणा' पत्रिका का प्रकाशन इंदौर से होता है।" },
+        { q: "मलिक मोहम्मद जायसी के महाकाव्य 'पद्मावत' की भाषा क्या है?", opts: ["अवधी", "ब्रज", "खड़ी बोली", "बघेली"], ans: 0, exp: "जायसी कृत 'पद्मावत' ठेठ अवधी भाषा में रचित महाकाव्य है।" },
+        { q: "गोस्वामी तुलसीदास कृत 'विनयपत्रिका' की भाषा क्या है?", opts: ["ब्रज", "अवधी", "संस्कृत", "बुंदेली"], ans: 0, exp: "तुलसीदास ने 'रामचरितमानस' अवधी में और 'विनयपत्रिका' ब्रजभाषा में लिखी थी।" },
+        { q: "हिन्दी का प्रथम कवि किसे माना जाता है?", opts: ["सरहपाद", "चन्दरबरदाई", "अमीर खुसरो", "कबीरदास"], ans: 0, exp: "राहुल सांकृत्यायन के अनुसार 9वीं शताब्दी के सिद्ध कवि 'सरहपाद' हिन्दी के प्रथम कवि हैं।" },
+        { q: "हिन्दी साहित्य का प्रथम महाकाव्य कौन-सा है?", opts: ["पृथ्वीराज रासो", "पद्मावत", "साकेत", "प्रियप्रवास"], ans: 0, exp: "चन्दरबरदाई रचित 'पृथ्वीराज रासो' को हिन्दी साहित्य का प्रथम महाकाव्य माना जाता है।" },
+        { q: "हिन्दी का प्रथम मौलिक उपन्यास कौन-सा है?", opts: ["परीक्षा गुरु", "गोदान", "मैला आंचल", "नहुष"], ans: 0, exp: "लाला श्रीनिवास दास कृत 'परीक्षा गुरु' को हिन्दी का प्रथम उपन्यास माना जाता है।" },
+        { q: "'कामायनी' महाकाव्य के रचनाकार कौन हैं?", opts: ["जयशंकर प्रसाद", "सुमित्रानंदन पंत", "सूर्यकांत त्रिपाठी निराला", "महादेवी वर्मा"], ans: 0, exp: "छायावाद के प्रमुख स्तंभ जयशंकर प्रसाद की प्रसिद्ध कृति 'कामायनी' है।" },
+        { q: "'मैला आंचल' आंचलिक उपन्यास के लेखक कौन हैं?", opts: ["फणीश्वरनाथ रेणु", "प्रेमचंद", "अमृतलाल नागर", "मोहन राकेश"], ans: 0, exp: "फणीश्वरनाथ रेणु हिन्दी के सर्वश्रेष्ठ आंचलिक उपन्यास 'मैला आंचल' के लेखक हैं।" },
+        { q: "'साकेत' महाकाव्य के रचयिता कौन हैं?", opts: ["मैथिलीशरण गुप्त", "अयोध्यासिंह उपाध्याय हरिऔध", "रामधारी सिंह दिनकर", "माखनलाल चतुर्वेदी"], ans: 0, exp: "राष्ट्रकवि मैथिलीशरण गुप्त ने उर्मिला को केंद्र में रखकर 'साकेत' महाकाव्य की रचना की।" }
+      ]
+    };
+
+    /* ================= 3. एप्लिकेशन स्टेट ================= */
+    let isLoggedIn = false;
+    let activeCategory = 'सभी';
+    let currentSession = null;
+    let timerInterval = null;
+    let modalConfirmCallback = null;
+    let lastResultData = null;
+
+    /* ================= 4. थीम प्रबंधन ================= */
+    function applyTheme(theme) {
+      const valid = ['light', 'dark', 'emerald', 'sepia'].includes(theme) ? theme : 'light';
+      document.documentElement.setAttribute('data-theme', valid);
+      document.getElementById('theme-selector').value = valid;
+      try { localStorage.setItem(THEME_KEY, valid); } catch (e) {}
+    }
+
+    function initTheme() {
+      try {
+        const saved = localStorage.getItem(THEME_KEY) || 'light';
+        applyTheme(saved);
+      } catch (e) {
+        applyTheme('light');
+      }
+    }
+
+    /* ================= 5. कस्टम मोडल (alert/confirm के बिना) ================= */
+    function openModal(title, body, confirmText, onConfirm, isDanger = false) {
+      document.getElementById('modal-title').textContent = title;
+      document.getElementById('modal-body').textContent = body;
+      const btn = document.getElementById('modal-confirm-btn');
+      btn.textContent = confirmText || 'पुष्टि करें';
+      btn.className = isDanger
+        ? 'px-4 py-2 rounded-xl bg-rose-600 hover:bg-rose-700 text-white text-xs sm:text-sm font-extrabold transition'
+        : 'px-4 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs sm:text-sm font-extrabold transition';
+      modalConfirmCallback = onConfirm;
+      document.getElementById('custom-modal').classList.remove('hidden');
+    }
+
+    function closeModal() {
+      document.getElementById('custom-modal').classList.add('hidden');
+      modalConfirmCallback = null;
+    }
+
+    document.getElementById('modal-confirm-btn').addEventListener('click', () => {
+      const cb = modalConfirmCallback;
+      closeModal();
+      if (typeof cb === 'function') cb();
+    });
+
+    /* ================= 6. स्क्रीन नेविगेशन व लॉगिन ================= */
+    function showScreen(id) {
+      ['screen-login', 'screen-home', 'screen-exam', 'screen-result'].forEach(s => {
+        const el = document.getElementById(s);
+        el.classList.toggle('hidden', s !== id);
+      });
+      const authBox = document.getElementById('header-auth-controls');
+      authBox.classList.toggle('hidden', !isLoggedIn || id === 'screen-login');
+      authBox.classList.toggle('flex', isLoggedIn && id !== 'screen-login');
+      document.getElementById('header-home-btn').classList.toggle('hidden', !isLoggedIn || id === 'screen-home');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function toggleLoginPassword() {
+      const inp = document.getElementById('login-password');
+      inp.type = inp.type === 'password' ? 'text' : 'password';
+    }
+
+    function fillDemoCredentials() {
+      document.getElementById('login-id').value = AUTH_CONFIG.id;
+      document.getElementById('login-password').value = AUTH_CONFIG.pass;
+      document.getElementById('login-error').classList.add('hidden');
+    }
+
+    function handleLoginSubmit(e) {
+      e.preventDefault();
+      const uid = document.getElementById('login-id').value.trim();
+      const pass = document.getElementById('login-password').value.trim();
+      const err = document.getElementById('login-error');
+
+      if (uid === AUTH_CONFIG.id && pass === AUTH_CONFIG.pass) {
+        isLoggedIn = true;
+        err.classList.add('hidden');
+        updateDashboardKPIs();
+        renderTopicsGrid();
+        showScreen('screen-home');
+      } else {
+        err.textContent = 'गलत अभ्यर्थी ID या पासवर्ड! कृपया सही विवरण दर्ज करें।';
+        err.classList.remove('hidden');
+      }
+    }
+
+    function requestGoHome() {
+      if (!isLoggedIn) return;
+      const inExam = !document.getElementById('screen-exam').classList.contains('hidden');
+      if (inExam && currentSession) {
+        openModal(
+          'डैशबोर्ड पर वापस जाएँ?',
+          'आपका वर्तमान टेस्ट चल रहा है। यदि आप अभी बाहर जाते हैं तो वर्तमान सत्र की प्रगति समाप्त हो जाएगी।',
+          'हाँ, डैशबोर्ड पर जाएँ',
+          () => { stopTimer(); currentSession = null; goHomeNow(); },
+          true
+        );
+      } else {
+        goHomeNow();
+      }
+    }
+
+    function goHomeNow() {
+      stopTimer();
+      updateDashboardKPIs();
+      renderTopicsGrid();
+      showScreen('screen-home');
+    }
+
+    function requestLogout() {
+      const inExam = !document.getElementById('screen-exam').classList.contains('hidden');
+      openModal(
+        'लॉगआउट की पुष्टि करें',
+        inExam ? 'आपका टेस्ट अभी सक्रिय है। क्या आप वाकई लॉगआउट करना चाहते हैं?' : 'क्या आप अपने वर्तमान सत्र से लॉगआउट करना चाहते हैं?',
+        'हाँ, लॉगआउट करें',
+        () => {
+          stopTimer();
+          currentSession = null;
+          isLoggedIn = false;
+          document.getElementById('login-password').value = '';
+          showScreen('screen-login');
+        },
+        true
+      );
+    }
+
+    /* ================= 7. स्कोर स्टोरेज एवं डैशबोर्ड ================= */
+    function getSavedScores() {
+      try { return JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}'); }
+      catch (e) { return {}; }
+    }
+
+    function saveTopicScore(topicId, score, total) {
+      if (!topicId || typeof topicId !== 'number') return;
+      try {
+        const all = getSavedScores();
+        const pct = Math.round((score / total) * 100);
+        if (!all[topicId] || pct >= all[topicId].pct) {
+          all[topicId] = { score, total, pct };
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(all));
+        }
+      } catch (e) {}
+    }
+
+    function confirmResetScores() {
+      openModal(
+        'सभी स्कोर रीसेट करें?',
+        'इससे आपके सभी 16 मॉड्यूल के सहेजे गए सर्वश्रेष्ठ स्कोर और प्रगति शून्य हो जाएगी।',
+        'हाँ, रीसेट करें',
+        () => {
+          try { localStorage.removeItem(STORAGE_KEY); } catch (e) {}
+          updateDashboardKPIs();
+          renderTopicsGrid();
+        },
+        true
+      );
+    }
+
+    function updateDashboardKPIs() {
+      let totalQs = 0;
+      TOPICS.forEach(t => { totalQs += (PYQ_BANK[t.id] || []).length; });
+      const scores = getSavedScores();
+      const completedKeys = Object.keys(scores).filter(k => TOPICS.some(t => String(t.id) === String(k)));
+      const completedCount = completedKeys.length;
+      let avgPct = 0;
+      if (completedCount > 0) {
+        const sum = completedKeys.reduce((acc, k) => acc + (scores[k].pct || 0), 0);
+        avgPct = Math.round(sum / completedCount);
+      }
+
+      document.getElementById('kpi-total-qs').textContent = totalQs;
+      document.getElementById('kpi-completed').textContent = `${completedCount} / ${TOPICS.length}`;
+      document.getElementById('kpi-avg-pct').textContent = `${avgPct}%`;
+    }
+
+    function setCategoryFilter(cat) {
+      activeCategory = cat;
+      document.querySelectorAll('.cat-tab').forEach(btn => {
+        const active = btn.getAttribute('data-cat') === cat;
+        btn.className = active
+          ? 'cat-tab px-3.5 py-1.5 rounded-lg text-xs font-extrabold transition bg-indigo-600 text-white shadow-sm'
+          : 'cat-tab px-3.5 py-1.5 rounded-lg text-xs font-bold transition bg-slate-100 text-slate-700 hover:bg-slate-200';
+      });
+      renderTopicsGrid();
+    }
+
+    function renderTopicsGrid() {
+      const grid = document.getElementById('topics-grid');
+      const query = (document.getElementById('topic-search').value || '').trim().toLowerCase();
+      const scores = getSavedScores();
+
+      const filtered = TOPICS.filter(t => {
+        const matchCat = activeCategory === 'सभी' || t.cat === activeCategory;
+        const matchQuery = !query || t.title.toLowerCase().includes(query) || t.cat.toLowerCase().includes(query);
+        return matchCat && matchQuery;
+      });
+
+      if (filtered.length === 0) {
+        grid.innerHTML = `<div class="col-span-full bg-white rounded-2xl border border-slate-200 p-8 text-center text-slate-500 font-bold text-sm">कोई टॉपिक नहीं मिला। कृपया खोज शब्द बदलें।</div>`;
+        return;
+      }
+
+      grid.innerHTML = filtered.map(t => {
+        const qCount = (PYQ_BANK[t.id] || []).length;
+        const sc = scores[t.id];
+        const pct = sc ? sc.pct : 0;
+        const scoreLabel = sc ? `सर्वश्रेष्ठ: ${sc.score}/${sc.total} (${pct}%)` : 'अभी प्रयास नहीं';
+        const barColor = pct >= 80 ? 'bg-emerald-500' : (pct >= 50 ? 'bg-amber-500' : 'bg-indigo-500');
+
+        return `
+          <div class="bg-white rounded-2xl border border-slate-200 p-5 flex flex-col justify-between gap-4 shadow-sm hover:shadow-md transition">
+            <div class="space-y-2.5">
+              <div class="flex items-start justify-between gap-2">
+                <span class="w-10 h-10 rounded-xl bg-indigo-50 border border-indigo-100 flex items-center justify-center text-xl shrink-0">${t.icon}</span>
+                <div class="flex items-center gap-1.5 flex-wrap justify-end">
+                  <span class="px-2 py-0.5 rounded-md bg-slate-100 text-slate-600 text-[11px] font-bold">${t.cat}</span>
+                  <span class="px-2 py-0.5 rounded-md bg-emerald-50 text-emerald-700 border border-emerald-200 text-[11px] font-extrabold">${qCount} प्रश्न</span>
+                </div>
+              </div>
+              <h3 class="text-sm sm:text-base font-extrabold text-slate-900 leading-snug">${t.id}. ${t.title}</h3>
+              <div class="space-y-1">
+                <div class="flex justify-between text-[11px] font-bold text-slate-500">
+                  <span>${scoreLabel}</span>
+                  <span class="font-mono-num">${pct}%</span>
+                </div>
+                <div class="w-full h-1.5 bg-slate-100 rounded-full overflow-hidden">
+                  <div class="h-full ${barColor} rounded-full transition-all" style="width: ${pct}%"></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-2 gap-2 pt-2 border-t border-slate-200">
+              <button type="button" onclick="startTopicTest(${t.id}, 'exam')" class="py-2 px-3 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-extrabold transition">
+                परीक्षा मोड
+              </button>
+              <button type="button" onclick="startTopicTest(${t.id}, 'practice')" class="py-2 px-3 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-800 border border-slate-200 text-xs font-extrabold transition">
+                अभ्यास मोड
+              </button>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    /* ================= 8. विकल्प शफलिंग एवं टेस्ट प्रारंभ ================= */
+    function shuffleArray(arr) {
+      const copy = [...arr];
+      for (let i = copy.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [copy[i], copy[j]] = [copy[j], copy[i]];
+      }
+      return copy;
+    }
+
+    function shuffleOptions(rawList) {
+      return rawList.map(item => {
+        const paired = item.opts.map((txt, idx) => ({ txt, ok: idx === item.ans }));
+        const shuffled = shuffleArray(paired);
+        return {
+          q: item.q,
+          opts: shuffled.map(p => p.txt),
+          ans: shuffled.findIndex(p => p.ok),
+          exp: item.exp,
+          rawRef: item
+        };
+      });
+    }
+
+    function startTopicTest(topicId, mode) {
+      const topic = TOPICS.find(t => t.id === topicId);
+      const rawQs = PYQ_BANK[topicId] || [];
+      if (!topic || rawQs.length === 0) return;
+
+      launchSession({
+        topicId: topic.id,
+        title: `${topic.icon} ${topic.title}`,
+        mode,
+        questions: shuffleOptions(rawQs),
+        durationSec: mode === 'exam' ? 15 * 60 : 30 * 60
+      });
+    }
+
+    function startMegaTest(mode) {
+      let pool = [];
+      TOPICS.forEach(t => {
+        (PYQ_BANK[t.id] || []).forEach(q => pool.push(q));
+      });
+      const selected = shuffleArray(pool).slice(0, 100);
+      launchSession({
+        topicId: null,
+        title: mode === 'exam' ? '🚀 महा-मॉक टेस्ट (100 मिक्स प्रश्न)' : '📖 महा-अभ्यास (100 मिक्स प्रश्न)',
+        mode,
+        questions: shuffleOptions(selected),
+        durationSec: 60 * 60
+      });
+    }
+
+    function launchSession({ topicId, title, mode, questions, durationSec }) {
+      stopTimer();
+      currentSession = {
+        topicId,
+        title,
+        mode,
+        questions,
+        answers: new Array(questions.length).fill(null),
+        reviews: new Array(questions.length).fill(false),
+        currentIndex: 0,
+        totalSeconds: durationSec,
+        remainingSeconds: durationSec,
+        isPaused: false
+      };
+
+      document.getElementById('exam-title').textContent = title;
+      const modePill = document.getElementById('exam-mode-pill');
+      if (mode === 'exam') {
+        modePill.textContent = '📝 परीक्षा मोड (Exam Mode)';
+        modePill.className = 'inline-block px-2 py-0.5 rounded-md bg-indigo-50 text-indigo-700 border border-indigo-200 text-[11px] font-extrabold';
+        document.getElementById('clear-ans-btn').classList.remove('hidden');
+      } else {
+        modePill.textContent = '📖 अभ्यास मोड (Practice Mode)';
+        modePill.className = 'inline-block px-2 py-0.5 rounded-md bg-emerald-50 text-emerald-700 border border-emerald-200 text-[11px] font-extrabold';
+        document.getElementById('clear-ans-btn').classList.add('hidden');
+      }
+
+      document.getElementById('pause-banner').classList.add('hidden');
+      document.getElementById('exam-workspace-grid').classList.remove('hidden');
+      document.getElementById('pause-btn').textContent = '⏸ रोकें';
+
+      showScreen('screen-exam');
+      renderQuestion();
+      renderPalette();
+      startTimer();
+    }
+
+    /* ================= 9. टाइमर एवं पॉज़ नियंत्रण ================= */
+    function formatTime(sec) {
+      const m = Math.floor(sec / 60);
+      const s = sec % 60;
+      return `${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}`;
+    }
+
+    function updateTimerUI() {
+      const el = document.getElementById('timer-display');
+      if (!currentSession) return;
+      el.textContent = formatTime(currentSession.remainingSeconds);
+      if (currentSession.remainingSeconds <= 120) {
+        el.className = 'px-3 py-1.5 rounded-lg bg-rose-100 border border-rose-300 font-mono-num font-extrabold text-xs sm:text-sm text-rose-700 animate-pulse';
+      } else {
+        el.className = 'px-3 py-1.5 rounded-lg bg-slate-100 border border-slate-200 font-mono-num font-extrabold text-xs sm:text-sm text-slate-900';
+      }
+    }
+
+    function startTimer() {
+      updateTimerUI();
+      timerInterval = setInterval(() => {
+        if (!currentSession || currentSession.isPaused) return;
+        currentSession.remainingSeconds--;
+        updateTimerUI();
+        if (currentSession.remainingSeconds <= 0) {
+          stopTimer();
+          finalizeTest();
+        }
+      }, 1000);
+    }
+
+    function stopTimer() {
+      if (timerInterval) {
+        clearInterval(timerInterval);
+        timerInterval = null;
+      }
+    }
+
+    function togglePause() {
+      if (!currentSession) return;
+      currentSession.isPaused = !currentSession.isPaused;
+      document.getElementById('pause-btn').textContent = currentSession.isPaused ? '▶ जारी रखें' : '⏸ रोकें';
+      document.getElementById('pause-banner').classList.toggle('hidden', !currentSession.isPaused);
+      document.getElementById('exam-workspace-grid').classList.toggle('hidden', currentSession.isPaused);
+    }
+
+    function setExamFontSize(size) {
+      const sec = document.getElementById('screen-exam');
+      sec.classList.remove('exam-fs-sm', 'exam-fs-md', 'exam-fs-lg');
+      sec.classList.add(`exam-fs-${size}`);
+    }
+
+    /* ================= 10. प्रश्न रेंडरिंग व पैलेट ================= */
+    function renderQuestion() {
+      if (!currentSession) return;
+      const idx = currentSession.currentIndex;
+      const total = currentSession.questions.length;
+      const qObj = currentSession.questions[idx];
+      const userAns = currentSession.answers[idx];
+      const isReview = currentSession.reviews[idx];
+      const isPractice = currentSession.mode === 'practice';
+
+      document.getElementById('q-num-badge').textContent = `प्रश्न ${idx + 1} / ${total}`;
+      document.getElementById('q-review-badge').classList.toggle('hidden', !isReview);
+      document.getElementById('q-text').textContent = qObj.q;
+
+      const letters = ['A', 'B', 'C', 'D'];
+      const wrap = document.getElementById('options-wrap');
+      wrap.innerHTML = qObj.opts.map((optText, i) => {
+        let cls = 'opt-btn w-full text-left p-3.5 sm:p-4 rounded-xl border transition flex items-start gap-3 ';
+        let badgeCls = 'w-7 h-7 rounded-lg flex items-center justify-center text-xs font-extrabold shrink-0 ';
+
+        if (isPractice && userAns !== null) {
+          if (i === qObj.ans) {
+            cls += 'bg-emerald-50 border-emerald-500 text-emerald-900 font-bold';
+            badgeCls += 'bg-emerald-600 text-white';
+          } else if (i === userAns && userAns !== qObj.ans) {
+            cls += 'bg-rose-50 border-rose-500 text-rose-900 font-bold';
+            badgeCls += 'bg-rose-600 text-white';
+          } else {
+            cls += 'bg-white border-slate-200 text-slate-500 opacity-75';
+            badgeCls += 'bg-slate-100 text-slate-600';
+          }
+        } else if (userAns === i) {
+          cls += 'bg-indigo-50 border-indigo-600 text-indigo-900 font-bold ring-1 ring-indigo-600';
+          badgeCls += 'bg-indigo-600 text-white';
+        } else {
+          cls += 'bg-white border-slate-200 hover:border-indigo-400 hover:bg-slate-50 text-slate-800 font-medium';
+          badgeCls += 'bg-slate-100 text-slate-700';
+        }
+
+        const disabledAttr = (isPractice && userAns !== null) ? 'disabled' : '';
+        return `
+          <button type="button" ${disabledAttr} onclick="selectOpt(${i})" class="${cls}">
+            <span class="${badgeCls}">${letters[i]}</span>
+            <span class="opt-text pt-0.5 leading-relaxed">${optText}</span>
+          </button>
+        `;
+      }).join('');
+
+      // अभ्यास मोड में व्याख्या बॉक्स
+      const expBox = document.getElementById('prac-exp-box');
+      if (isPractice && userAns !== null) {
+        const isCorrect = userAns === qObj.ans;
+        document.getElementById('prac-exp-status').textContent = isCorrect ? '✅ बिल्कुल सही उत्तर!' : `❌ गलत उत्तर! सही विकल्प: (${letters[qObj.ans]}) ${qObj.opts[qObj.ans]}`;
+        document.getElementById('prac-exp-status').className = isCorrect ? 'font-extrabold text-sm text-emerald-700' : 'font-extrabold text-sm text-rose-700';
+        document.getElementById('prac-exp-body').textContent = `व्याख्या: ${qObj.exp}`;
+        expBox.classList.remove('hidden');
+      } else {
+        expBox.classList.add('hidden');
+      }
+
+      // प्रोग्रेस बार अपडेट
+      const answeredCount = currentSession.answers.filter(a => a !== null).length;
+      const pct = Math.round((answeredCount / total) * 100);
+      document.getElementById('exam-progress-fill').style.width = `${pct}%`;
+      document.getElementById('exam-progress-text').textContent = `हल किए: ${answeredCount}/${total}`;
+      document.getElementById('palette-stat').textContent = `${answeredCount}/${total}`;
+    }
+
+    function renderPalette() {
+      if (!currentSession) return;
+      const pal = document.getElementById('desktop-palette');
+      pal.innerHTML = currentSession.questions.map((_, i) => {
+        const isCurrent = i === currentSession.currentIndex;
+        const isAns = currentSession.answers[i] !== null;
+        const isRev = currentSession.reviews[i];
+
+        let cls = 'h-9 rounded-lg text-xs font-extrabold font-mono-num transition flex items-center justify-center ';
+        if (isRev) {
+          cls += 'bg-purple-600 text-white ';
+        } else if (isAns) {
+          cls += 'bg-emerald-500 text-white ';
+        } else {
+          cls += 'bg-slate-100 text-slate-700 hover:bg-slate-200 border border-slate-200 ';
+        }
+        if (isCurrent) {
+          cls += 'ring-2 ring-offset-1 ring-indigo-600 scale-105 ';
+        }
+        return `<button type="button" onclick="jumpToQ(${i})" class="${cls}">${i + 1}</button>`;
+      }).join('');
+    }
+
+    function selectOpt(optIdx) {
+      if (!currentSession || currentSession.isPaused) return;
+      const idx = currentSession.currentIndex;
+      if (currentSession.mode === 'practice' && currentSession.answers[idx] !== null) return;
+      currentSession.answers[idx] = optIdx;
+      renderQuestion();
+      renderPalette();
+    }
+
+    function nextQ() {
+      if (!currentSession || currentSession.isPaused) return;
+      if (currentSession.currentIndex < currentSession.questions.length - 1) {
+        currentSession.currentIndex++;
+        renderQuestion();
+        renderPalette();
+      } else {
+        requestSubmitTest();
+      }
+    }
+
+    function prevQ() {
+      if (!currentSession || currentSession.isPaused) return;
+      if (currentSession.currentIndex > 0) {
+        currentSession.currentIndex--;
+        renderQuestion();
+        renderPalette();
+      }
+    }
+
+    function jumpToQ(i) {
+      if (!currentSession || currentSession.isPaused) return;
+      currentSession.currentIndex = i;
+      renderQuestion();
+      renderPalette();
+    }
+
+    function toggleReview() {
+      if (!currentSession || currentSession.isPaused) return;
+      const idx = currentSession.currentIndex;
+      currentSession.reviews[idx] = !currentSession.reviews[idx];
+      renderQuestion();
+      renderPalette();
+    }
+
+    function clearAns() {
+      if (!currentSession || currentSession.isPaused || currentSession.mode === 'practice') return;
+      currentSession.answers[currentSession.currentIndex] = null;
+      renderQuestion();
+      renderPalette();
+    }
+
+    /* ================= 11. सबमिट, स्कोरकार्ड एवं उत्तर कुंजी ================= */
+    function requestSubmitTest() {
+      if (!currentSession) return;
+      const total = currentSession.questions.length;
+      const answered = currentSession.answers.filter(a => a !== null).length;
+      const unanswered = total - answered;
+      openModal(
+        'टेस्ट सबमिट करें?',
+        `कुल प्रश्न: ${total}\nउत्तर दिए गए: ${answered}\nअनुत्तरित: ${unanswered}\n\nक्या आप अपना टेस्ट अंतिम रूप से सबमिट करना चाहते हैं?`,
+        'हाँ, सबमिट करें',
+        () => finalizeTest()
+      );
+    }
+
+    function finalizeTest() {
+      if (!currentSession) return;
+      stopTimer();
+
+      const total = currentSession.questions.length;
+      let correct = 0, wrong = 0, skipped = 0;
+      const wrongItems = [];
+
+      const reviewList = currentSession.questions.map((qObj, i) => {
+        const userAns = currentSession.answers[i];
+        let status = 'skip';
+        if (userAns === null) {
+          skipped++;
+          wrongItems.push(qObj.rawRef);
+        } else if (userAns === qObj.ans) {
+          correct++;
+          status = 'correct';
+        } else {
+          wrong++;
+          status = 'wrong';
+          wrongItems.push(qObj.rawRef);
+        }
+        return { index: i + 1, qObj, userAns, status };
+      });
+
+      const pct = Math.round((correct / total) * 100);
+      const attempted = correct + wrong;
+      const accuracy = attempted > 0 ? Math.round((correct / attempted) * 100) : 0;
+      const timeTaken = currentSession.totalSeconds - currentSession.remainingSeconds;
+
+      // लोकलस्टोरेज में स्कोर सेव
+      saveTopicScore(currentSession.topicId, correct, total);
+
+      lastResultData = {
+        title: currentSession.title,
+        reviewList,
+        wrongItems
+      };
+
+      // UI अपडेट
+      document.getElementById('res-topic-name').textContent = currentSession.title;
+      document.getElementById('res-score').textContent = correct;
+      document.getElementById('res-total').textContent = total;
+      document.getElementById('res-acc').textContent = `${accuracy}%`;
+      document.getElementById('res-corr').textContent = correct;
+      document.getElementById('res-wrong').textContent = wrong;
+      document.getElementById('res-skip').textContent = skipped;
+      document.getElementById('res-time').textContent = formatTime(Math.max(0, timeTaken));
+      document.getElementById('res-pct-big').textContent = `${pct}%`;
+
+      const badge = document.getElementById('res-perf-badge');
+      if (pct >= 80) {
+        badge.textContent = 'उत्कृष्ट प्रदर्शन 🏆';
+        badge.className = 'px-3 py-1 rounded-full bg-amber-400 text-slate-950 font-extrabold text-xs';
+      } else if (pct >= 50) {
+        badge.textContent = 'बहुत अच्छा 👏';
+        badge.className = 'px-3 py-1 rounded-full bg-emerald-400 text-slate-950 font-extrabold text-xs';
+      } else {
+        badge.textContent = 'अभ्यास जारी रखें 💪';
+        badge.className = 'px-3 py-1 rounded-full bg-rose-400 text-slate-950 font-extrabold text-xs';
+      }
+
+      // गलत का पुनः अभ्यास बटन
+      document.getElementById('retry-wrong-btn').classList.toggle('hidden', wrongItems.length === 0);
+
+      // SVG गेज एनिमेशन
+      const ring = document.getElementById('res-gauge-ring');
+      const circumference = 314.16;
+      ring.style.strokeDashoffset = circumference;
+      ring.setAttribute('stroke', pct >= 80 ? '#34d399' : (pct >= 50 ? '#fbbf24' : '#fb7185'));
+      setTimeout(() => {
+        ring.style.strokeDashoffset = circumference - (circumference * pct) / 100;
+      }, 80);
+
+      currentSession = null;
+      showScreen('screen-result');
+      filterSolutions('all');
+    }
+
+    function filterSolutions(type) {
+      document.querySelectorAll('.sol-filter-btn').forEach(btn => {
+        const active = btn.getAttribute('data-sfilter') === type;
+        btn.className = active
+          ? 'sol-filter-btn px-3 py-1.5 rounded-lg text-xs font-extrabold bg-indigo-600 text-white'
+          : 'sol-filter-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-slate-100 text-slate-700 hover:bg-slate-200';
+      });
+
+      if (!lastResultData) return;
+      const list = lastResultData.reviewList.filter(item => type === 'all' || item.status === type);
+      const container = document.getElementById('solutions-list');
+      const letters = ['A', 'B', 'C', 'D'];
+
+      if (list.length === 0) {
+        container.innerHTML = `<p class="text-sm text-slate-500 text-center py-6 font-bold">इस श्रेणी में कोई प्रश्न नहीं है।</p>`;
+        return;
+      }
+
+      container.innerHTML = list.map(item => {
+        const { index, qObj, userAns, status } = item;
+        const statusBadge = status === 'correct'
+          ? `<span class="px-2.5 py-0.5 rounded-md bg-emerald-100 text-emerald-800 text-[11px] font-extrabold">✅ सही</span>`
+          : (status === 'wrong'
+            ? `<span class="px-2.5 py-0.5 rounded-md bg-rose-100 text-rose-800 text-[11px] font-extrabold">❌ गलत</span>`
+            : `<span class="px-2.5 py-0.5 rounded-md bg-amber-100 text-amber-800 text-[11px] font-extrabold">⚪ छोड़ा गया</span>`);
+
+        const userAnsText = userAns !== null ? `(${letters[userAns]}) ${qObj.opts[userAns]}` : 'उत्तर नहीं दिया';
+        const correctText = `(${letters[qObj.ans]}) ${qObj.opts[qObj.ans]}`;
+
+        return `
+          <div class="p-4 rounded-xl border border-slate-200 bg-slate-50 space-y-2">
+            <div class="flex items-start justify-between gap-2">
+              <p class="font-bold text-sm text-slate-900"><span class="text-indigo-600 font-mono-num">Q${index}.</span> ${qObj.q}</p>
+              <div class="shrink-0">${statusBadge}</div>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs">
+              <div class="p-2.5 rounded-lg bg-white border border-slate-200">
+                <span class="text-slate-500 font-bold">आपका उत्तर:</span>
+                <span class="font-extrabold ${status === 'correct' ? 'text-emerald-700' : (status === 'wrong' ? 'text-rose-700' : 'text-slate-500')}"> ${userAnsText}</span>
+              </div>
+              <div class="p-2.5 rounded-lg bg-emerald-50 border border-emerald-200">
+                <span class="text-emerald-800 font-bold">सही उत्तर:</span>
+                <span class="font-extrabold text-emerald-900"> ${correctText}</span>
+              </div>
+            </div>
+            <p class="text-xs text-slate-700 bg-indigo-50/70 border border-indigo-100 p-2.5 rounded-lg leading-relaxed">
+              <strong class="text-indigo-700">व्याख्या:</strong> ${qObj.exp}
+            </p>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function retryWrongOnly() {
+      if (!lastResultData || !lastResultData.wrongItems.length) return;
+      launchSession({
+        topicId: null,
+        title: `🔁 पुनः अभ्यास (${lastResultData.wrongItems.length} प्रश्न)`,
+        mode: 'practice',
+        questions: shuffleOptions(lastResultData.wrongItems),
+        durationSec: Math.max(5, lastResultData.wrongItems.length) * 60
+      });
+    }
+
+    /* ================= 12. कीबोर्ड शॉर्टकट एवं इनिशियलाइज़ेशन ================= */
+    document.addEventListener('keydown', (e) => {
+      if (document.getElementById('screen-exam').classList.contains('hidden')) return;
+      if (!document.getElementById('custom-modal').classList.contains('hidden')) return;
+      if (e.key === 'ArrowRight') nextQ();
+      else if (e.key === 'ArrowLeft') prevQ();
+      else if (['1', '2', '3', '4'].includes(e.key)) selectOpt(Number(e.key) - 1);
+      else if (e.key.toLowerCase() === 'r') toggleReview();
+    });
+
+    // प्रारंभिक सेटअप
+    initTheme();
+    showScreen('screen-login');
+  </script>
+</body>
+</html>
