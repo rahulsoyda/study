@@ -1,0 +1,1556 @@
+<!DOCTYPE html>
+<html lang="hi" class="h-full bg-slate-50">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>मध्य प्रदेश के बांध — MP GK Mock Test | By Rahul Soyda</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Noto Sans Devanagari & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Noto Sans Devanagari', 'Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            50: '#f0f3ff',
+                            100: '#e0e7ff',
+                            500: '#4f46e5',
+                            600: '#4338ca',
+                            700: '#3730a3',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { font-family: 'Noto Sans Devanagari', sans-serif; }
+        /* Custom scrollbars */
+        ::-webkit-scrollbar { width: 6px; height: 6px; }
+        ::-webkit-scrollbar-track { background: #f1f5f9; }
+        ::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: #94a3b8; }
+        
+        /* Drawer transition */
+        .drawer-overlay { transition: opacity 0.3s ease-in-out; }
+        .drawer-content { transition: transform 0.3s ease-in-out; }
+    </style>
+</head>
+<body class="h-full flex flex-col text-slate-800 antialiased selection:bg-indigo-500 selection:text-white">
+
+    <!-- TOP HEADER BANNER -->
+    <header class="bg-indigo-900 text-white shadow-md sticky top-0 z-30">
+        <div class="max-w-7xl mx-auto px-4 py-3 flex items-center justify-between">
+            <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-xl bg-indigo-600 flex items-center justify-center font-bold text-xl shadow-inner border border-indigo-400">
+                    MP
+                </div>
+                <div>
+                    <h1 class="text-base sm:text-lg font-bold tracking-tight leading-tight">मध्य प्रदेश के बांध — मॉक टेस्ट</h1>
+                    <p class="text-xs text-indigo-200">MP Police | MPSI | ASI | ESB Special</p>
+                </div>
+            </div>
+            <div class="text-right">
+                <span class="inline-block px-3 py-1 rounded-full bg-indigo-800 text-indigo-200 text-xs font-semibold border border-indigo-700">
+                    By Rahul Soyda
+                </span>
+            </div>
+        </div>
+    </header>
+
+    <!-- MAIN CONTAINER -->
+    <main class="flex-1 max-w-7xl w-full mx-auto p-4 sm:p-6">
+
+        <!-- ================= SCREEN 1: START SCREEN ================= -->
+        <section id="screen-start" class="space-y-6">
+            <!-- Hero Header Card -->
+            <div class="bg-gradient-to-r from-indigo-700 via-indigo-600 to-indigo-800 rounded-2xl p-6 sm:p-8 text-white shadow-xl relative overflow-hidden">
+                <div class="absolute -right-10 -bottom-10 w-48 h-48 bg-white/5 rounded-full blur-2xl"></div>
+                <div class="relative z-10 max-w-3xl">
+                    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 text-white text-xs font-semibold backdrop-blur-md mb-4 border border-white/20">
+                        <span>🎯 30 दिन 30 मैराथन विशेष</span>
+                        <span>•</span>
+                        <span>By Rahul Soyda</span>
+                    </div>
+                    <h2 class="text-2xl sm:text-4xl font-extrabold mb-3">मध्य प्रदेश के बांध (Dams of MP)</h2>
+                    <p class="text-indigo-100 text-sm sm:text-base leading-relaxed mb-4">
+                        MP Police Constable, MPSI, ASI एवं Vyapam (ESB) परीक्षाओं के लिए 50 अति-महत्वपूर्ण बहुविकल्पीय प्रश्नों (MCQ) की ऑनलाइन मॉक परीक्षा सीरीज।
+                    </p>
+                </div>
+            </div>
+
+            <!-- Attempt History & Status Banner -->
+            <div id="attempt-tracker-banner" class="bg-white border border-slate-200 rounded-xl p-4 shadow-sm flex flex-col sm:flex-row items-center justify-between gap-4">
+                <div class="flex items-center gap-3">
+                    <div class="p-2.5 bg-amber-50 text-amber-600 rounded-lg border border-amber-200">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-slate-800 text-sm">प्रयास स्थिति (Attempt Status)</h4>
+                        <p id="current-attempt-label" class="text-xs text-slate-500">वर्तमान प्रयास: <span class="font-bold text-indigo-600">Test: Attempt 1</span></p>
+                    </div>
+                </div>
+                <div id="previous-attempt-summary" class="text-xs text-slate-600 bg-slate-50 px-3 py-2 rounded-lg border border-slate-200">
+                    पिछला कोई प्रयास दर्ज नहीं है।
+                </div>
+            </div>
+
+            <!-- Summary Stat Cards -->
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <div class="bg-white p-4 rounded-xl border border-slate-200 shadow-sm flex items-center gap-4">
+                    <div class="w-12 h-12 rounded-lg bg-indigo-50 text-indigo-600 flex items-center justify-center font-bold text-xl">
+                        50
+                    </div>
+                    <div>
+                        <div class="text-xs text-slate-500 font-medium">कुल प्रश्न</div>
+                        <div class="text-base font-bold text-slate-800">50 ऑब्जेक्टिव प्रश्न</div>
+                    </div>
+                </div>
+                <div class="bg-white p-4 rounded-xl border border-slate-200 shadow-sm flex items-center gap-4">
+                    <div class="w-12 h-12 rounded-lg bg-emerald-50 text-emerald-600 flex items-center justify-center font-bold text-xl">
+                        50
+                    </div>
+                    <div>
+                        <div class="text-xs text-slate-500 font-medium">कुल अंक एवं मार्किंग</div>
+                        <div class="text-base font-bold text-slate-800">50 अंक (+1 अंक, नो नेगेटिव)</div>
+                    </div>
+                </div>
+                <div class="bg-white p-4 rounded-xl border border-slate-200 shadow-sm flex items-center gap-4">
+                    <div class="w-12 h-12 rounded-lg bg-amber-50 text-amber-600 flex items-center justify-center font-bold text-xl">
+                        40m
+                    </div>
+                    <div>
+                        <div class="text-xs text-slate-500 font-medium">समय सीमा</div>
+                        <div class="text-base font-bold text-slate-800">40 मिनट (लाइव टाइमर)</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Mode Selection & Instructions Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <!-- Mode Selection -->
+                <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm space-y-4">
+                    <h3 class="text-lg font-bold text-slate-800 flex items-center gap-2">
+                        <span>⚙️</span> परीक्षा मोड चुनें (Select Mode)
+                    </h3>
+                    <div class="space-y-3">
+                        <label class="relative flex p-4 rounded-xl border-2 cursor-pointer transition-all border-indigo-600 bg-indigo-50/50 hover:bg-indigo-50" id="label-mode-exam">
+                            <input type="radio" name="test-mode" value="exam" checked class="mt-1 text-indigo-600 focus:ring-indigo-500" onchange="updateModeSelectionStyle()">
+                            <div class="ml-3">
+                                <span class="block font-bold text-slate-800 text-sm">1. Exam Mode (परीक्षा मोड)</span>
+                                <span class="block text-xs text-slate-600 mt-0.5">वास्तविक परीक्षा का माहौल। परिणाम और विस्तृत व्याख्या टेस्ट सबमिट करने के बाद ही दिखेंगे।</span>
+                            </div>
+                        </label>
+                        <label class="relative flex p-4 rounded-xl border-2 cursor-pointer transition-all border-slate-200 hover:border-slate-300" id="label-mode-practice">
+                            <input type="radio" name="test-mode" value="practice" class="mt-1 text-indigo-600 focus:ring-indigo-500" onchange="updateModeSelectionStyle()">
+                            <div class="ml-3">
+                                <span class="block font-bold text-slate-800 text-sm">2. Practice Mode (अभ्यास मोड)</span>
+                                <span class="block text-xs text-slate-600 mt-0.5">सीखने के लिए उपयुक्त। विकल्प चुनते ही तुरंत सही/गलत उत्तर तथा व्याख्या (Explanation) दिखेगी।</span>
+                            </div>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Instructions -->
+                <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm space-y-4">
+                    <h3 class="text-lg font-bold text-slate-800 flex items-center gap-2">
+                        <span>📋</span> मुख्य दिशा-निर्देश (Instructions)
+                    </h3>
+                    <ul class="text-xs sm:text-sm text-slate-600 space-y-2.5 list-disc list-inside leading-relaxed">
+                        <li>परीक्षा में कुल <strong>50 प्रश्न</strong> हैं और कुल समय <strong>40 मिनट</strong> दिया गया है।</li>
+                        <li>प्रत्येक सही उत्तर के लिए <strong>1 अंक</strong> प्राप्त होगा। <strong>कोई नकारात्मक अंकन नहीं है।</strong></li>
+                        <li>दाएँ हाथ की <strong>Question Palette</strong> से आप सीधे किसी भी प्रश्न पर जा सकते हैं।</li>
+                        <li><strong>रिव्यू के लिए मार्क (Mark for Review)</strong> का उपयोग कर आप बाद में प्रश्न को पुनः देख सकते हैं।</li>
+                        <li>परीक्षा के दौरान आप टाइमर को <strong>Pause (रोक)</strong> भी सकते हैं।</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Start Button CTA -->
+            <div class="text-center pt-2">
+                <button onclick="startTest()" class="w-full sm:w-auto px-10 py-4 bg-indigo-600 hover:bg-indigo-700 active:bg-indigo-800 text-white font-bold text-lg rounded-xl shadow-lg hover:shadow-indigo-500/25 transition-all transform hover:-translate-y-0.5">
+                    🚀 टेस्ट शुरू करें (Start Test)
+                </button>
+            </div>
+        </section>
+
+
+        <!-- ================= SCREEN 2: LIVE EXAM DASHBOARD ================= -->
+        <section id="screen-exam" class="hidden space-y-4">
+            
+            <!-- Sticky Timer & Navigation Header Bar -->
+            <div class="bg-white rounded-xl border border-slate-200 p-3 sm:p-4 shadow-sm sticky top-16 z-20 space-y-3">
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                    <!-- Badges -->
+                    <div class="flex items-center gap-2">
+                        <span id="exam-attempt-badge" class="px-2.5 py-1 bg-indigo-100 text-indigo-700 rounded-md text-xs font-bold border border-indigo-200">
+                            Attempt 1
+                        </span>
+                        <span id="exam-mode-badge" class="px-2.5 py-1 bg-emerald-100 text-emerald-700 rounded-md text-xs font-bold border border-emerald-200">
+                            Exam Mode
+                        </span>
+                    </div>
+
+                    <!-- Live Timer -->
+                    <div class="flex items-center gap-3 bg-slate-900 text-white px-4 py-1.5 rounded-lg">
+                        <svg class="w-4 h-4 text-amber-400 animate-pulse" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                        <span id="timer-display" class="font-mono text-base sm:text-lg font-bold tracking-wider text-amber-300">40:00</span>
+                    </div>
+
+                    <!-- Controls -->
+                    <div class="flex items-center gap-2">
+                        <button onclick="togglePauseTimer()" class="px-3 py-1.5 bg-slate-100 hover:bg-slate-200 text-slate-700 font-semibold text-xs rounded-lg border border-slate-300 flex items-center gap-1.5 transition-colors">
+                            <span id="pause-icon">⏸️</span>
+                            <span id="pause-btn-text">रोकें</span>
+                        </button>
+                        <!-- Mobile Palette Drawer Button -->
+                        <button onclick="toggleMobilePalette()" class="lg:hidden px-3 py-1.5 bg-indigo-50 text-indigo-700 hover:bg-indigo-100 font-semibold text-xs rounded-lg border border-indigo-200 flex items-center gap-1">
+                            <span>📌</span> प्रश्न पैलेट
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Timer Progress Bar -->
+                <div class="w-full bg-slate-100 rounded-full h-1.5 overflow-hidden">
+                    <div id="timer-progress-bar" class="bg-indigo-600 h-1.5 transition-all duration-1000" style="width: 100%;"></div>
+                </div>
+            </div>
+
+            <!-- Dashboard Layout (Question Card + Palette Sidebar) -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+                
+                <!-- MAIN QUESTION CONTAINER (8 Cols) -->
+                <div class="lg:col-span-8 space-y-4">
+                    
+                    <!-- Question Card -->
+                    <div class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+                        <!-- Question Header -->
+                        <div class="bg-slate-50 border-b border-slate-200 px-5 py-3 flex flex-wrap items-center justify-between gap-2">
+                            <div class="flex items-center gap-2">
+                                <span id="question-number-badge" class="font-bold text-slate-800 text-sm sm:text-base">
+                                    प्रश्न 1 / 50
+                                </span>
+                                <span id="question-tag-badge" class="px-2.5 py-0.5 bg-slate-200 text-slate-700 text-xs font-semibold rounded-full">
+                                    MP Police Constable 2025
+                                </span>
+                            </div>
+                            <span id="question-review-badge" class="hidden px-2.5 py-0.5 bg-purple-100 text-purple-700 text-xs font-bold rounded-full border border-purple-200">
+                                🔖 रिव्यू के लिए चिह्नित
+                            </span>
+                        </div>
+
+                        <!-- Question Body -->
+                        <div class="p-5 sm:p-6 space-y-6">
+                            <!-- Question Text -->
+                            <h3 id="question-text" class="text-base sm:text-lg font-bold text-slate-900 leading-relaxed">
+                                प्रश्न लोड हो रहा है...
+                            </h3>
+
+                            <!-- Options Grid -->
+                            <div id="options-container" class="space-y-3">
+                                <!-- Options populated via JS -->
+                            </div>
+
+                            <!-- Practice Mode Explanation Box (Hidden by default) -->
+                            <div id="practice-explanation" class="hidden p-4 rounded-xl border border-amber-200 bg-amber-50/70 text-amber-950 text-xs sm:text-sm space-y-1">
+                                <div class="font-bold text-amber-900 flex items-center gap-1.5">
+                                    <span>💡</span> सही व्याख्या (Explanation):
+                                </div>
+                                <p id="practice-explanation-text" class="leading-relaxed">...</p>
+                            </div>
+                        </div>
+
+                        <!-- Action & Navigation Footer Bar -->
+                        <div class="bg-slate-50 border-t border-slate-200 p-4 flex flex-wrap items-center justify-between gap-2">
+                            <div class="flex items-center gap-2">
+                                <button onclick="prevQuestion()" id="btn-prev" class="px-4 py-2 bg-white hover:bg-slate-100 border border-slate-300 text-slate-700 text-xs sm:text-sm font-semibold rounded-lg shadow-sm transition-colors">
+                                    ← पिछला
+                                </button>
+                                <button onclick="toggleMarkForReview()" id="btn-mark" class="px-3.5 py-2 bg-purple-50 hover:bg-purple-100 border border-purple-200 text-purple-700 text-xs sm:text-sm font-semibold rounded-lg transition-colors flex items-center gap-1">
+                                    <span>🔖</span> <span id="mark-btn-label">रिव्यू के लिए मार्क करें</span>
+                                </button>
+                            </div>
+
+                            <div class="flex items-center gap-2">
+                                <button onclick="clearResponse()" class="px-3 py-2 bg-slate-100 hover:bg-slate-200 border border-slate-300 text-slate-600 text-xs sm:text-sm font-semibold rounded-lg transition-colors">
+                                    रिस्पॉन्स साफ़ करें
+                                </button>
+                                <button onclick="nextQuestion()" id="btn-next" class="px-5 py-2 bg-indigo-600 hover:bg-indigo-700 text-white text-xs sm:text-sm font-bold rounded-lg shadow-sm transition-colors">
+                                    अगला →
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Bottom Submit Test Bar -->
+                    <div class="flex items-center justify-between bg-indigo-50 border border-indigo-200 rounded-xl p-4">
+                        <span class="text-xs sm:text-sm text-indigo-900 font-medium">सभी प्रश्नों का उत्तर देने के पश्चात ही टेस्ट सबमिट करें।</span>
+                        <button onclick="openSubmitModal()" class="px-5 py-2.5 bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs sm:text-sm rounded-lg shadow-md transition-colors flex items-center gap-1.5">
+                            <span>✅</span> सबमिट टेस्ट
+                        </button>
+                    </div>
+                </div>
+
+                <!-- QUESTION PALETTE SIDEBAR (Desktop 4 Cols / Mobile Drawer) -->
+                <div id="palette-drawer-wrapper" class="hidden lg:block lg:col-span-4">
+                    
+                    <!-- Mobile Backdrop Overlay -->
+                    <div id="palette-backdrop" class="fixed inset-0 bg-slate-900/50 z-40 lg:hidden hidden" onclick="toggleMobilePalette()"></div>
+
+                    <!-- Palette Main Container -->
+                    <div id="palette-container" class="fixed inset-y-0 right-0 z-50 w-80 bg-white shadow-2xl p-4 overflow-y-auto lg:static lg:w-full lg:z-auto lg:shadow-none lg:p-0 lg:overflow-visible rounded-2xl lg:border lg:border-slate-200">
+                        <div class="bg-white rounded-2xl space-y-4 lg:p-4">
+                            
+                            <!-- Drawer Header (Mobile Close) -->
+                            <div class="flex items-center justify-between pb-3 border-b border-slate-200">
+                                <h4 class="font-bold text-slate-800 text-sm flex items-center gap-1.5">
+                                    <span>🧩</span> प्रश्न पैलेट (Question Palette)
+                                </h4>
+                                <button onclick="toggleMobilePalette()" class="lg:hidden p-1 text-slate-400 hover:text-slate-600">
+                                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+                                </button>
+                            </div>
+
+                            <!-- Legend Grid -->
+                            <div class="grid grid-cols-2 gap-2 text-xs">
+                                <div class="flex items-center gap-2 p-2 bg-emerald-50 rounded-lg border border-emerald-100">
+                                    <span class="w-4 h-4 rounded-md bg-emerald-500 flex-shrink-0"></span>
+                                    <span class="text-slate-700">उत्तर दिया: <strong id="count-answered">0</strong></span>
+                                </div>
+                                <div class="flex items-center gap-2 p-2 bg-slate-100 rounded-lg border border-slate-200">
+                                    <span class="w-4 h-4 rounded-md bg-slate-200 border border-slate-300 flex-shrink-0"></span>
+                                    <span class="text-slate-700">छूटा हुआ: <strong id="count-unanswered">50</strong></span>
+                                </div>
+                                <div class="flex items-center gap-2 p-2 bg-purple-50 rounded-lg border border-purple-100">
+                                    <span class="w-4 h-4 rounded-md bg-purple-500 flex-shrink-0"></span>
+                                    <span class="text-slate-700">रिव्यू मार्क: <strong id="count-marked">0</strong></span>
+                                </div>
+                                <div class="flex items-center gap-2 p-2 bg-amber-50 rounded-lg border border-amber-100">
+                                    <span class="w-4 h-4 rounded-md bg-amber-500 flex-shrink-0"></span>
+                                    <span class="text-slate-700">उत्तर + मार्क: <strong id="count-ans-marked">0</strong></span>
+                                </div>
+                            </div>
+
+                            <!-- 1 to 50 Grid Buttons -->
+                            <div class="pt-2">
+                                <div id="palette-grid" class="grid grid-cols-5 gap-2 max-h-[380px] overflow-y-auto p-1">
+                                    <!-- Buttons 1 to 50 populated via JS -->
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- ================= SCREEN 3: COMPREHENSIVE RESULT SCREEN ================= -->
+        <section id="screen-result" class="hidden space-y-6">
+            
+            <!-- Result Overview Banner Card -->
+            <div class="bg-gradient-to-br from-indigo-900 via-indigo-800 to-slate-900 text-white rounded-2xl p-6 sm:p-8 shadow-xl relative overflow-hidden text-center sm:text-left">
+                <div class="flex flex-col sm:flex-row items-center justify-between gap-6 relative z-10">
+                    <div class="space-y-2">
+                        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 text-xs font-semibold border border-white/20">
+                            <span>🎓 परीक्षा परिणाम</span>
+                            <span>•</span>
+                            <span id="result-attempt-tag">Attempt 1</span>
+                        </div>
+                        <h2 class="text-2xl sm:text-3xl font-extrabold">मध्य प्रदेश के बांध — स्कोरकार्ड</h2>
+                        <p class="text-xs sm:text-sm text-indigo-200">By Rahul Soyda • MP Police | MPSI | ASI Special</p>
+                    </div>
+
+                    <!-- Performance Badge Box -->
+                    <div class="bg-white/10 backdrop-blur-md p-4 rounded-xl border border-white/20 text-center min-w-[200px]">
+                        <div class="text-xs text-indigo-200 uppercase tracking-wider font-semibold">प्रदर्शन स्थिति</div>
+                        <div id="result-performance-badge" class="text-lg font-black text-amber-300 mt-1">
+                            उत्कृष्ट प्रदर्शन 🏆
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Key Metric Cards Grid -->
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <div class="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm text-center">
+                    <span class="text-xs text-slate-500 font-semibold uppercase">प्राप्त अंक (Score)</span>
+                    <div class="text-2xl sm:text-3xl font-black text-indigo-600 mt-1">
+                        <span id="res-score">0</span> <span class="text-sm font-normal text-slate-400">/ 50</span>
+                    </div>
+                </div>
+
+                <div class="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm text-center">
+                    <span class="text-xs text-slate-500 font-semibold uppercase">सटीकता (Accuracy)</span>
+                    <div class="text-2xl sm:text-3xl font-black text-emerald-600 mt-1">
+                        <span id="res-accuracy">0%</span>
+                    </div>
+                </div>
+
+                <div class="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm text-center">
+                    <span class="text-xs text-slate-500 font-semibold uppercase">लिया गया समय</span>
+                    <div class="text-2xl sm:text-3xl font-black text-amber-600 mt-1">
+                        <span id="res-time-taken">00:00</span>
+                    </div>
+                </div>
+
+                <div class="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm text-center">
+                    <span class="text-xs text-slate-500 font-semibold uppercase">सही / गलत / छूटे</span>
+                    <div class="text-base sm:text-lg font-bold text-slate-700 mt-2 flex items-center justify-center gap-2">
+                        <span id="res-correct" class="text-emerald-600">0</span> /
+                        <span id="res-wrong" class="text-rose-600">0</span> /
+                        <span id="res-unattempted" class="text-slate-400">0</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Retry & Navigation Actions Bar -->
+            <div class="flex flex-wrap items-center justify-between gap-4 bg-white p-4 rounded-xl border border-slate-200 shadow-sm">
+                <div class="text-xs text-slate-500 font-medium">
+                    पुनः प्रयास करने पर नया प्रयास (Attempt) शुरू होगा।
+                </div>
+                <div class="flex items-center gap-3">
+                    <button onclick="goHome()" class="px-4 py-2 bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs sm:text-sm font-bold rounded-lg border border-slate-300 transition-colors">
+                        🏠 होम स्क्रीन
+                    </button>
+                    <button onclick="retryTest()" class="px-6 py-2 bg-indigo-600 hover:bg-indigo-700 text-white text-xs sm:text-sm font-bold rounded-lg shadow-md transition-colors flex items-center gap-1.5">
+                        <span>🔄</span> फिर से प्रयास करें (Retry Test)
+                    </button>
+                </div>
+            </div>
+
+            <!-- Attempt History Comparison Section -->
+            <div class="bg-white rounded-2xl border border-slate-200 p-5 shadow-sm space-y-4">
+                <h3 class="text-base font-bold text-slate-800 flex items-center gap-2">
+                    <span>📊</span> प्रयास इतिहास (Attempt History)
+                </h3>
+                <div class="overflow-x-auto">
+                    <table class="w-full text-xs sm:text-sm text-left text-slate-600">
+                        <thead class="bg-slate-50 text-slate-700 uppercase font-semibold border-b border-slate-200">
+                            <tr>
+                                <th class="p-3">प्रयास (Attempt)</th>
+                                <th class="p-3">मोड (Mode)</th>
+                                <th class="p-3">अंक (Score)</th>
+                                <th class="p-3">सटीकता (Accuracy)</th>
+                                <th class="p-3">समय (Time Taken)</th>
+                            </tr>
+                        </thead>
+                        <tbody id="attempts-history-tbody" class="divide-y divide-slate-100">
+                            <!-- Populated via JS -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- DETAILED SOLUTION REVIEW SECTION -->
+            <div class="bg-white rounded-2xl border border-slate-200 p-5 sm:p-6 shadow-sm space-y-6">
+                <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 border-b border-slate-200 pb-4">
+                    <div>
+                        <h3 class="text-lg font-bold text-slate-800">प्रश्न एवं उत्तर विश्लेषण (Detailed Solutions)</h3>
+                        <p class="text-xs text-slate-500">सभी 50 प्रश्नों का विस्तृत हल एवं व्याख्या</p>
+                    </div>
+
+                    <!-- Interactive Solution Filters -->
+                    <div class="flex flex-wrap gap-1.5 bg-slate-100 p-1 rounded-xl border border-slate-200 text-xs font-bold">
+                        <button onclick="setSolutionFilter('all')" id="filter-btn-all" class="px-3 py-1.5 rounded-lg bg-indigo-600 text-white transition-colors">
+                            सभी (<span id="filter-cnt-all">50</span>)
+                        </button>
+                        <button onclick="setSolutionFilter('correct')" id="filter-btn-correct" class="px-3 py-1.5 rounded-lg text-slate-600 hover:text-slate-900 transition-colors">
+                            सही (<span id="filter-cnt-correct">0</span>)
+                        </button>
+                        <button onclick="setSolutionFilter('wrong')" id="filter-btn-wrong" class="px-3 py-1.5 rounded-lg text-slate-600 hover:text-slate-900 transition-colors">
+                            गलत (<span id="filter-cnt-wrong">0</span>)
+                        </button>
+                        <button onclick="setSolutionFilter('unanswered')" id="filter-btn-unanswered" class="px-3 py-1.5 rounded-lg text-slate-600 hover:text-slate-900 transition-colors">
+                            छूटे हुए (<span id="filter-cnt-unanswered">0</span>)
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Solution Cards List -->
+                <div id="solutions-list-container" class="space-y-4">
+                    <!-- Populated via JS -->
+                </div>
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-slate-900 text-slate-400 text-xs py-6 mt-12 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 text-center space-y-2">
+            <p class="font-medium text-slate-300">मध्य प्रदेश के बांध — MP GK Online Exam Portal</p>
+            <p>Designed for Competitive Exams (MP Police, MPSI, ASI, Group-2) • <strong>Created by Rahul Soyda</strong></p>
+        </div>
+    </footer>
+
+
+    <!-- ================= MODALS ================= -->
+    
+    <!-- PAUSE MODAL -->
+    <div id="modal-pause" class="hidden fixed inset-0 z-50 bg-slate-900/80 backdrop-blur-md flex items-center justify-center p-4">
+        <div class="bg-white rounded-2xl max-w-md w-full p-6 text-center space-y-4 shadow-2xl">
+            <div class="w-16 h-16 bg-amber-100 text-amber-600 rounded-full flex items-center justify-center mx-auto text-2xl font-bold">
+                ⏸️
+            </div>
+            <h3 class="text-xl font-bold text-slate-800">परीक्षा रोकी गई है (Paused)</h3>
+            <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                टाइमर रोक दिया गया है। प्रश्नों को देखने के लिए "जारी रखें" पर क्लिक करें।
+            </p>
+            <button onclick="togglePauseTimer()" class="w-full py-3 bg-indigo-600 hover:bg-indigo-700 text-white font-bold text-sm rounded-xl shadow-lg transition-colors">
+                ▶️ जारी रखें (Resume Test)
+            </button>
+        </div>
+    </div>
+
+    <!-- SUBMIT CONFIRMATION MODAL -->
+    <div id="modal-submit" class="hidden fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="bg-white rounded-2xl max-w-md w-full p-6 space-y-5 shadow-2xl">
+            <div class="flex items-center gap-3">
+                <div class="w-12 h-12 rounded-xl bg-emerald-100 text-emerald-600 flex items-center justify-center text-xl font-bold">
+                    📝
+                </div>
+                <div>
+                    <h3 class="text-lg font-bold text-slate-800">सबमिट टेस्ट की पुष्टि</h3>
+                    <p class="text-xs text-slate-500">क्या आप निश्चित रूप से अपना टेस्ट सबमिट करना चाहते हैं?</p>
+                </div>
+            </div>
+
+            <!-- Quick Summary -->
+            <div class="grid grid-cols-3 gap-2 bg-slate-50 p-3 rounded-xl text-center text-xs">
+                <div class="p-2 bg-emerald-50 rounded-lg border border-emerald-200">
+                    <span class="block text-slate-500">उत्तर दिए</span>
+                    <strong id="modal-submit-ans" class="text-emerald-700 text-base">0</strong>
+                </div>
+                <div class="p-2 bg-slate-100 rounded-lg border border-slate-200">
+                    <span class="block text-slate-500">छूटे हुए</span>
+                    <strong id="modal-submit-unans" class="text-slate-700 text-base">50</strong>
+                </div>
+                <div class="p-2 bg-purple-50 rounded-lg border border-purple-200">
+                    <span class="block text-slate-500">रिव्यू मार्क</span>
+                    <strong id="modal-submit-marked" class="text-purple-700 text-base">0</strong>
+                </div>
+            </div>
+
+            <div class="flex items-center gap-3 pt-2">
+                <button onclick="closeSubmitModal()" class="w-1/2 py-2.5 bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs sm:text-sm font-semibold rounded-xl transition-colors">
+                    रद्द करें
+                </button>
+                <button onclick="submitTest()" class="w-1/2 py-2.5 bg-emerald-600 hover:bg-emerald-700 text-white text-xs sm:text-sm font-bold rounded-xl shadow-md transition-colors">
+                    हाँ, सबमिट करें
+                </button>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- ================= JAVASCRIPT LOGIC ================= -->
+    <script>
+        // 50 QUESTIONS DATASET (Exact Hindi wording & explanations provided)
+        const QUESTIONS = [
+            {
+                q: "मध्य प्रदेश में स्थित माताटीला बांध की ऊँचाई कितनी है?",
+                options: ["57.9 मीटर", "35 मीटर", "24 मीटर", "43.8 मीटर"],
+                correct: 1,
+                tag: "MP Police Constable 2025",
+                exp: "माताटीला बांध की ऊँचाई 35 मीटर है।"
+            },
+            {
+                q: "मध्य प्रदेश में मढ़ीखेड़ा बांध किस नदी पर बनाया गया है?",
+                options: ["सिंध", "सोन", "नर्मदा", "बेतवा"],
+                correct: 0,
+                tag: "MP SI Pre 2026",
+                exp: "मढ़ीखेड़ा बांध (अटल सागर परियोजना) शिवपुरी में सिंध नदी पर बना है।"
+            },
+            {
+                q: "मध्य प्रदेश में इंदिरासागर बांध की अनुमानित लंबाई कितनी है?",
+                options: ["900 मीटर", "653 मीटर", "453 मीटर", "800 मीटर"],
+                correct: 1,
+                tag: "MP SI Pre 2026",
+                exp: "इंदिरासागर बांध (खंडवा) की लंबाई 653 मीटर और ऊँचाई 92 मीटर है।"
+            },
+            {
+                q: "मध्य प्रदेश में स्थित गांधीसागर बांध की अनुमानित लंबाई कितनी है?",
+                options: ["450 मीटर", "700 मीटर", "653 मीटर", "514 मीटर"],
+                correct: 3,
+                tag: "MP Police Constable 2025",
+                exp: "चंबल नदी पर स्थित गांधीसागर बांध की लंबाई 514 मीटर है।"
+            },
+            {
+                q: "मध्य प्रदेश में स्थित माताटीला बांध की विद्युत उत्पादन क्षमता कितनी है?",
+                options: ["कोई जलविद्युत संयंत्र नहीं है", "13.5 मेगावाट", "30.6 मेगावाट", "45 मेगावाट"],
+                correct: 2,
+                tag: "MP Police Constable 2025",
+                exp: "माताटीला बांध की विद्युत उत्पादन क्षमता 30.6 मेगावाट है।"
+            },
+            {
+                q: "मध्य प्रदेश में तवा जलाशय बांध आधिकारिक रूप से किस वर्ष में खोला गया था?",
+                options: ["1974", "2006", "1992", "1960"],
+                correct: 0,
+                tag: "MP Police Constable 2025",
+                exp: "नर्मदापुरम में तवा नदी पर स्थित तवा बांध आधिकारिक रूप से 1974 में खोला गया था।"
+            },
+            {
+                q: "मध्य प्रदेश में बाणसागर बांध की अनुमानित लंबाई कितनी है?",
+                options: ["653 मीटर", "949 मीटर", "514 मीटर", "1020 मीटर"],
+                correct: 3,
+                tag: "MP Police Constable 2025",
+                exp: "सोन नदी पर स्थित बाणसागर बांध की अनुमानित लंबाई 1020 मीटर है।"
+            },
+            {
+                q: "मध्य प्रदेश में स्थित मढ़ीखेड़ा बांध किस जिले में है?",
+                options: ["मंदसौर", "खंडवा", "शिवपुरी", "शहडोल"],
+                correct: 2,
+                tag: "MP Police Constable 2025",
+                exp: "मढ़ीखेड़ा बांध मध्य प्रदेश के शिवपुरी जिले में सिंध नदी पर स्थित है।"
+            },
+            {
+                q: "निम्नलिखित में से कौन-सा बांध मध्य प्रदेश में सोन नदी से संबंधित है?",
+                options: ["हलाली बांध", "बरना बांध", "राजघाट बांध", "बाणसागर बांध"],
+                correct: 3,
+                tag: "MP Police Constable 2025",
+                exp: "बाणसागर बांध मध्य प्रदेश में सोन नदी पर बनाया गया है।"
+            },
+            {
+                q: "सरदार सरोवर बांध परियोजना से निम्नलिखित में से किस राज्य को पनबिजली (विद्युत) प्राप्त नहीं होती है?",
+                options: ["मध्य प्रदेश", "महाराष्ट्र", "गुजरात", "राजस्थान"],
+                correct: 3,
+                tag: "MP Police Constable 2025",
+                exp: "सरदार सरोवर परियोजना से विद्युत केवल मध्य प्रदेश, महाराष्ट्र और गुजरात को मिलती है; राजस्थान को केवल जल प्राप्त होता है।"
+            },
+            {
+                q: "मध्य प्रदेश में राजघाट बांध आधिकारिक रूप से किस वर्ष में खोला गया था?",
+                options: ["1992", "2006", "1960", "2007"],
+                correct: 1,
+                tag: "MP Police Constable 2025",
+                exp: "राजघाट बांध की आधारशिला 1971 में रखी गई थी और यह आधिकारिक रूप से 2006 में शुरू हुआ।"
+            },
+            {
+                q: "मध्य प्रदेश में तिगरा (तिघरा) बांध की लंबाई कितनी है?",
+                options: ["1341 मीटर", "514 मीटर", "1020 मीटर", "653 मीटर"],
+                correct: 0,
+                tag: "MP Police Constable 2025",
+                exp: "ग्वालियर में सांक नदी पर स्थित तिगरा बांध की लंबाई 1341 मीटर है।"
+            },
+            {
+                q: "मध्य प्रदेश में राजघाट बांध की ऊँचाई कितनी है?",
+                options: ["67 मीटर", "33 मीटर", "43.8 मीटर", "62.17 मीटर"],
+                correct: 2,
+                tag: "MP Police Constable 2025",
+                exp: "बेतवा नदी पर स्थित राजघाट बांध की ऊँचाई 43.8 मीटर है।"
+            },
+            {
+                q: "मध्य प्रदेश में राजघाट बांध की कुल लंबाई (मिट्टी के बांध सहित) कितनी है?",
+                options: ["1020 मीटर", "653 मीटर", "11200 मीटर", "514 मीटर"],
+                correct: 2,
+                tag: "MP Police Constable 2025",
+                exp: "राजघाट बांध के मुख्य भाग की लंबाई 562.5 मीटर तथा मिट्टी के बांध सहित कुल लंबाई लगभग 11200 मीटर है।"
+            },
+            {
+                q: "मध्य प्रदेश में कृषि गतिविधियों के लिए कौन-सी घाटी अधिक महत्वपूर्ण है?",
+                options: ["चंबल घाटी", "बेतवा घाटी", "नर्मदा घाटी", "सोन घाटी"],
+                correct: 2,
+                tag: "MP Police Constable 2025",
+                exp: "नर्मदा घाटी अपनी उपजाऊ काली मिट्टी और सिंचाई सुविधाओं के कारण कृषि के लिए सबसे महत्वपूर्ण है।"
+            },
+            {
+                q: "मध्य प्रदेश में तवा जलाशय बांध की ऊँचाई कितनी है?",
+                options: ["33 मीटर", "43.8 मीटर", "62 मीटर", "57.9 मीटर"],
+                correct: 3,
+                tag: "MP Police Constable 2025",
+                exp: "तवा जलाशय बांध की ऊँचाई लगभग 57.9 मीटर (58 मीटर) है।"
+            },
+            {
+                q: "मध्य प्रदेश में तवा जलाशय बांध की विद्युत उत्पादन क्षमता कितनी है?",
+                options: ["115 मेगावाट", "13.5 मेगावाट", "520 मेगावाट", "45 मेगावाट"],
+                correct: 1,
+                tag: "MP Police Constable 2025",
+                exp: "तवा जलाशय बांध में 6.75 मेगावाट की 2 यूनिट हैं, जिससे कुल 13.5 मेगावाट बिजली बनती है।"
+            },
+            {
+                q: "नर्मदा और तापी नदियों के बीच जल विभाजक के रूप में कौन-सी पर्वतमाला कार्य करती है?",
+                options: ["अरावली", "पश्चिमी घाट", "विंध्याचल", "सतपुड़ा"],
+                correct: 3,
+                tag: "MP Police Constable 2025",
+                exp: "सतपुड़ा पर्वतमाला नर्मदा और तापी नदियों के बीच जल विभाजक का कार्य करती है।"
+            },
+            {
+                q: "मध्य प्रदेश में भीमगढ़ बांध किस जिले में स्थित है?",
+                options: ["मंदसौर", "शहडोल", "खंडवा", "सिवनी"],
+                correct: 3,
+                tag: "MP Police Constable 2025",
+                exp: "भीमगढ़ बांध (संजय सरोवर परियोजना) मध्य प्रदेश के सिवनी जिले में स्थित है।"
+            },
+            {
+                q: "मध्य प्रदेश में भीमगढ़ बांध की विशेष पहचान क्या है?",
+                options: ["भारत का सबसे ऊँचा बांध", "भारत का सबसे बड़ा कंक्रीट बांध", "एशिया का सबसे बड़ा मिट्टी/मृदा बांध", "मध्य प्रदेश का सबसे पुराना बांध"],
+                correct: 2,
+                tag: "MP Police Constable 2025",
+                exp: "वैनगंगा नदी पर बना भीमगढ़ बांध एशिया का सबसे बड़ा मिट्टी का बांध है।"
+            },
+            {
+                q: "मध्य प्रदेश में तवा जलाशय बांध की लंबाई कितनी है?",
+                options: ["514 मीटर", "1815 मीटर", "653 मीटर", "1020 मीटर"],
+                correct: 1,
+                tag: "MP Police Constable 2025",
+                exp: "तवा जलाशय बांध की लंबाई 1815 मीटर है।"
+            },
+            {
+                q: "मध्य प्रदेश में गांधीसागर बांध की ऊँचाई कितनी है?",
+                options: ["62.17 मीटर", "92 मीटर", "55 मीटर", "70 मीटर"],
+                correct: 0,
+                tag: "MP Police Constable 2025",
+                exp: "गांधीसागर बांध की ऊँचाई 62.17 मीटर (लगभग 62 मीटर) है।"
+            },
+            {
+                q: "मध्य प्रदेश में इंदिरासागर बांध की स्थापित विद्युत उत्पादन क्षमता क्या है?",
+                options: ["1000 मेगावाट", "750 मेगावाट", "1200 मेगावाट", "500 मेगावाट"],
+                correct: 0,
+                tag: "MP Police Constable 2025",
+                exp: "इंदिरासागर बांध में 125 मेगावाट की 8 यूनिट हैं, जिनकी कुल क्षमता 1000 मेगावाट है।"
+            },
+            {
+                q: "हमारे देश में लगभग कितने प्रतिशत बिजली ताप विद्युत केन्द्र (कोयले) से बनती है?",
+                options: ["30%", "50%", "70%", "90%"],
+                correct: 2,
+                tag: "MP GK स्पेशल",
+                exp: "भारत में लगभग 70% बिजली ताप विद्युत केन्द्रों में कोयले से उत्पन्न होती है।"
+            },
+            {
+                q: "गांधी सागर बांध मध्य प्रदेश की किस नदी पर स्थित है?",
+                options: ["नर्मदा नदी", "चंबल नदी", "बेतवा नदी", "सोन नदी"],
+                correct: 1,
+                tag: "MP GK स्पेशल",
+                exp: "गांधी सागर बांध चंबल नदी पर बनाया गया है।"
+            },
+            {
+                q: "मध्य प्रदेश की पहली जल विद्युत परियोजना कौन-सी है?",
+                options: ["इंदिरा सागर बांध", "तवा बांध", "गांधी सागर बांध", "राजघाट बांध"],
+                correct: 2,
+                tag: "MP GK स्पेशल",
+                exp: "गांधी सागर बांध मध्य प्रदेश की पहली जल विद्युत परियोजना है।"
+            },
+            {
+                q: "गांधी सागर बांध की आधारशिला कब रखी गई थी?",
+                options: ["7 मार्च 1954", "23 अक्टूबर 1984", "17 सितंबर 2017", "15 अगस्त 1960"],
+                correct: 0,
+                tag: "MP GK स्पेशल",
+                exp: "गांधी सागर बांध की आधारशिला 7 मार्च 1954 को रखी गई थी।"
+            },
+            {
+                q: "गांधी सागर बांध का निर्माण किस वर्ष पूर्ण हुआ था?",
+                options: ["1954", "1960", "1974", "1984"],
+                correct: 1,
+                tag: "MP GK स्पेशल",
+                exp: "गांधी सागर बांध का निर्माण कार्य वर्ष 1960 में पूर्ण हुआ था।"
+            },
+            {
+                q: "गांधी सागर बांध मध्य प्रदेश के किस जिले में स्थित है?",
+                options: ["नीमच", "मंदसौर", "रतलाम", "उज्जैन"],
+                correct: 1,
+                tag: "MP GK स्पेशल",
+                exp: "गांधी सागर बांध मंदसौर जिले के मानपुरा क्षेत्र में स्थित है।"
+            },
+            {
+                q: "गांधी सागर बांध की विद्युत उत्पादन क्षमता कितनी है?",
+                options: ["99 मेगावाट", "115 मेगावाट", "172 मेगावाट", "60 मेगावाट"],
+                correct: 1,
+                tag: "MP GK स्पेशल",
+                exp: "गांधी सागर बांध से 115 मेगावाट जल विद्युत का उत्पादन होता है।"
+            },
+            {
+                q: "चंबल नदी पर स्थित राणा प्रताप सागर परियोजना (चित्तौड़गढ़, राजस्थान) की विद्युत क्षमता कितनी है?",
+                options: ["99 मेगावाट", "115 मेगावाट", "172 मेगावाट", "250 मेगावाट"],
+                correct: 2,
+                tag: "MP GK स्पेशल",
+                exp: "राणा प्रताप सागर परियोजना (चित्तौड़गढ़) की विद्युत उत्पादन क्षमता 172 मेगावाट है।"
+            },
+            {
+                q: "चंबल नदी पर स्थित जवाहर सागर परियोजना (कोटा) की विद्युत उत्पादन क्षमता कितनी है?",
+                options: ["99 मेगावाट", "115 मेगावाट", "172 मेगावाट", "45 मेगावाट"],
+                correct: 0,
+                tag: "MP GK स्पेशल",
+                exp: "जवाहर सागर परियोजना (कोटा, राजस्थान) की विद्युत क्षमता 99 मेगावाट है।"
+            },
+            {
+                q: "मध्य प्रदेश की सबसे बड़ी जल विद्युत परियोजना कौन-सी है?",
+                options: ["गांधी सागर बांध", "इंदिरा सागर बांध", "मढ़ीखेड़ा बांध", "राजघाट बांध"],
+                correct: 1,
+                tag: "MP GK स्पेशल",
+                exp: "इंदिरा सागर बांध (1000 मेगावाट) मध्य प्रदेश की सबसे बड़ी जल विद्युत परियोजना है।"
+            },
+            {
+                q: "इंदिरा सागर बांध मध्य प्रदेश के किस जिले में स्थित है?",
+                options: ["जबलपुर", "नर्मदापुरम", "खंडवा", "खरगोन"],
+                correct: 2,
+                tag: "MP GK स्पेशल",
+                exp: "इंदिरा सागर बांध मध्य प्रदेश के खंडवा जिले में नर्मदा नदी पर स्थित है।"
+            },
+            {
+                q: "इंदिरा सागर बांध की आधारशिला कब रखी गई थी?",
+                options: ["23 अक्टूबर 1984", "7 मार्च 1954", "17 सितंबर 2017", "2 अक्टूबर 1992"],
+                correct: 0,
+                tag: "MP GK स्पेशल",
+                exp: "इंदिरा सागर बांध की आधारशिला 23 अक्टूबर 1984 को रखी गई थी।"
+            },
+            {
+                q: "इंदिरा सागर बांध की ऊँचाई कितनी है?",
+                options: ["62 मीटर", "92 मीटर", "163 मीटर", "58 मीटर"],
+                correct: 1,
+                tag: "MP GK स्पेशल",
+                exp: "इंदिरा सागर बांध की ऊँचाई 92 मीटर और लंबाई 653 मीटर है।"
+            },
+            {
+                q: "इंदिरा सागर बांध से विद्युत उत्पादन किस वर्ष प्रारंभ हुआ था?",
+                options: ["1992", "2000", "2003", "2005"],
+                correct: 3,
+                tag: "MP GK स्पेशल",
+                exp: "इंदिरा सागर बांध का निर्माण 2003 में पूर्ण हुआ और विद्युत उत्पादन 2005 में शुरू हुआ।"
+            },
+            {
+                q: "नर्मदा नदी की सबसे बड़ी जल विद्युत परियोजना कौन-सी है?",
+                options: ["इंदिरा सागर बांध", "सरदार सरोवर बांध", "तवा बांध", "ओंकारेश्वर बांध"],
+                correct: 1,
+                tag: "MP GK स्पेशल",
+                exp: "सरदार सरोवर बांध (1450 मेगावाट) नर्मदा नदी की सबसे बड़ी जल विद्युत परियोजना है।"
+            },
+            {
+                q: "सरदार सरोवर बांध किस राज्य के केवड़िया नामक स्थान पर स्थित है?",
+                options: ["मध्य प्रदेश", "महाराष्ट्र", "गुजरात", "राजस्थान"],
+                correct: 2,
+                tag: "MP GK स्पेशल",
+                exp: "सरदार सरोवर बांध गुजरात के केवड़िया में नर्मदा नदी पर बना है।"
+            },
+            {
+                q: "सरदार सरोवर बांध का शिलान्यास पं. जवाहरलाल नेहरू द्वारा किस वर्ष किया गया था?",
+                options: ["1945", "1954", "1961", "1971"],
+                correct: 2,
+                tag: "MP GK स्पेशल",
+                exp: "सरदार सरोवर बांध का सपना 1945 में सरदार पटेल ने देखा था और 1961 में पं. नेहरू ने इसका शिलान्यास किया।"
+            },
+            {
+                q: "सरदार सरोवर बांध का उद्घाटन प्रधानमंत्री नरेंद्र मोदी द्वारा कब किया गया था?",
+                options: ["17 सितंबर 2017", "23 अक्टूबर 2015", "15 अगस्त 2018", "26 जनवरी 2016"],
+                correct: 0,
+                tag: "MP GK स्पेशल",
+                exp: "प्रधानमंत्री नरेंद्र मोदी ने 17 सितंबर 2017 को सरदार सरोवर बांध का उद्घाटन किया था।"
+            },
+            {
+                q: "सरदार सरोवर बांध की ऊँचाई और लंबाई क्रमशः कितनी है?",
+                options: ["92 मीटर और 653 मीटर", "163 मीटर और 1210 मीटर", "62 मीटर और 514 मीटर", "58 मीटर और 1815 मीटर"],
+                correct: 1,
+                tag: "MP GK स्पेशल",
+                exp: "सरदार सरोवर बांध की ऊँचाई 163 मीटर तथा लंबाई 1210 मीटर है।"
+            },
+            {
+                q: "सरदार सरोवर बांध की कुल विद्युत उत्पादन क्षमता कितनी है?",
+                options: ["1000 मेगावाट", "1200 मेगावाट", "1450 मेगावाट", "1500 मेगावाट"],
+                correct: 2,
+                tag: "MP GK स्पेशल",
+                exp: "सरदार सरोवर बांध में 200 MW × 6 (1200 MW) तथा 50 MW × 5 (250 MW) से कुल 1450 मेगावाट बिजली बनती है।"
+            },
+            {
+                q: "मध्य प्रदेश की सबसे बड़ी आर्द्र भूमि 'तवा जलाशय' किन दो नदियों के संगम पर स्थित है?",
+                options: ["नर्मदा और तवा", "तवा और देनवा", "बेतवा और सिंध", "चंबल और आसन"],
+                correct: 1,
+                tag: "MP GK स्पेशल",
+                exp: "तवा और देनवा नदी के संगम पर तवा जलाशय स्थित है, जो म.प्र. की सबसे बड़ी आर्द्र भूमि है।"
+            },
+            {
+                q: "तवा जलाशय बांध मध्य प्रदेश के किस जिले में स्थित है?",
+                options: ["खंडवा", "बैतूल", "नर्मदापुरम", "हरदा"],
+                correct: 2,
+                tag: "MP GK स्पेशल",
+                exp: "तवा जलाशय बांध मध्य प्रदेश के नर्मदापुरम जिले में स्थित है।"
+            },
+            {
+                q: "राजघाट सागर बांध किस नदी पर तथा किन राज्यों की सीमा पर स्थित है?",
+                options: ["चंबल नदी (म.प्र. - राजस्थान)", "बेतवा नदी (म.प्र. - उ.प्र.)", "नर्मदा नदी (म.प्र. - गुजरात)", "सोन नदी (म.प्र. - बिहार)"],
+                correct: 1,
+                tag: "MP GK स्पेशल",
+                exp: "राजघाट सागर बांध अशोकनगर (चंदेरी) में बेतवा नदी पर म.प्र. और उ.प्र. की सीमा पर स्थित है।"
+            },
+            {
+                q: "राजघाट सागर बांध की विद्युत उत्पादन क्षमता कितनी है?",
+                options: ["13.5 मेगावाट", "30.6 मेगावाट", "45 मेगावाट", "60 मेगावाट"],
+                correct: 2,
+                tag: "MP GK स्पेशल",
+                exp: "राजघाट सागर बांध में 15 मेगावाट की 3 यूनिट हैं, जिनकी कुल क्षमता 45 मेगावाट है।"
+            },
+            {
+                q: "भीमगढ़ बांध (संजय सरोवर परियोजना) किस नदी पर स्थित है?",
+                options: ["वैनगंगा नदी", "सिंध नदी", "सांक नदी", "आसन नदी"],
+                correct: 0,
+                tag: "MP GK स्पेशल",
+                exp: "भीमगढ़ बांध (संजय सरोवर परियोजना, 1971) सिवनी जिले में वैनगंगा नदी पर स्थित है।"
+            },
+            {
+                q: "पगारा बांध (1931) मध्य प्रदेश के मुरैना जिले में किस नदी पर स्थित है?",
+                options: ["सांक नदी", "आसन नदी", "सिंध नदी", "बेतवा नदी"],
+                correct: 1,
+                tag: "MP GK स्पेशल",
+                exp: "पगारा बांध मुरैना में आसन नदी (चंबल की सहायक) पर स्थित है और यहाँ विद्युत उत्पादन नहीं होता है।"
+            },
+            {
+                q: "मढ़ीखेड़ा बांध (अटल सागर परियोजना) की विद्युत उत्पादन क्षमता कितनी है?",
+                options: ["45 मेगावाट", "60 मेगावाट", "99 मेगावाट", "115 मेगावाट"],
+                correct: 1,
+                tag: "MP GK स्पेशल",
+                exp: "शिवपुरी में सिंध नदी पर स्थित मढ़ीखेड़ा बांध में 20 मेगावाट की 3 यूनिट से कुल 60 मेगावाट बिजली बनती है।"
+            }
+        ];
+
+        // APP STATE
+        let testMode = 'exam'; // 'exam' or 'practice'
+        let currentQuestionIndex = 0;
+        let userAnswers = new Array(QUESTIONS.length).fill(null); // null or index 0-3
+        let userMarked = new Array(QUESTIONS.length).fill(false); // boolean
+        
+        // TIMER STATE
+        const TOTAL_TIME_SECONDS = 40 * 60; // 40 minutes = 2400 seconds
+        let timeRemaining = TOTAL_TIME_SECONDS;
+        let timerInterval = null;
+        let isPaused = false;
+        let timeTakenSeconds = 0;
+
+        // ATTEMPTS HISTORY (localStorage)
+        let attemptsHistory = [];
+        const STORAGE_KEY = 'mp_dams_exam_attempts_v1';
+
+        // SOLUTION FILTER STATE
+        let activeSolutionFilter = 'all';
+
+        // INITIALIZATION
+        window.onload = function() {
+            loadAttemptsHistory();
+            updateAttemptBanner();
+            renderPaletteButtons();
+        };
+
+        // LOAD ATTEMPTS HISTORY
+        function loadAttemptsHistory() {
+            try {
+                const saved = localStorage.getItem(STORAGE_KEY);
+                if (saved) {
+                    attemptsHistory = JSON.parse(saved);
+                }
+            } catch(e) {
+                attemptsHistory = [];
+            }
+        }
+
+        // SAVE ATTEMPTS
+        function saveAttemptRecord(attemptObj) {
+            attemptsHistory.push(attemptObj);
+            try {
+                localStorage.setItem(STORAGE_KEY, JSON.stringify(attemptsHistory));
+            } catch(e) {}
+            updateAttemptBanner();
+        }
+
+        // UPDATE START SCREEN BANNER
+        function updateAttemptBanner() {
+            const nextAttemptNum = attemptsHistory.length + 1;
+            document.getElementById('current-attempt-label').innerHTML = 
+                `वर्तमान प्रयास: <span class="font-bold text-indigo-600">Test: Attempt ${nextAttemptNum}</span>`;
+
+            const summaryDiv = document.getElementById('previous-attempt-summary');
+            if (attemptsHistory.length > 0) {
+                const last = attemptsHistory[attemptsHistory.length - 1];
+                summaryDiv.innerHTML = `
+                    <div class="font-medium text-slate-800">पिछला प्रयास (${last.attemptName}): <strong class="text-indigo-600">${last.score}/50 Marks</strong> (${last.accuracy}%)</div>
+                    <div class="text-[11px] text-slate-500">मोड: ${last.mode === 'exam' ? 'Exam Mode' : 'Practice Mode'} • समय: ${last.timeTaken}</div>
+                `;
+            } else {
+                summaryDiv.innerHTML = `पिछला कोई प्रयास दर्ज नहीं है।`;
+            }
+        }
+
+        // MODE SELECTION RADIO STYLES
+        function updateModeSelectionStyle() {
+            const selected = document.querySelector('input[name="test-mode"]:checked').value;
+            const examLabel = document.getElementById('label-mode-exam');
+            const practiceLabel = document.getElementById('label-mode-practice');
+
+            if (selected === 'exam') {
+                examLabel.className = "relative flex p-4 rounded-xl border-2 cursor-pointer transition-all border-indigo-600 bg-indigo-50/50 hover:bg-indigo-50";
+                practiceLabel.className = "relative flex p-4 rounded-xl border-2 cursor-pointer transition-all border-slate-200 hover:border-slate-300";
+            } else {
+                practiceLabel.className = "relative flex p-4 rounded-xl border-2 cursor-pointer transition-all border-indigo-600 bg-indigo-50/50 hover:bg-indigo-50";
+                examLabel.className = "relative flex p-4 rounded-xl border-2 cursor-pointer transition-all border-slate-200 hover:border-slate-300";
+            }
+        }
+
+        // START TEST
+        function startTest() {
+            const modeInput = document.querySelector('input[name="test-mode"]:checked');
+            testMode = modeInput ? modeInput.value : 'exam';
+
+            // Reset state
+            currentQuestionIndex = 0;
+            userAnswers = new Array(QUESTIONS.length).fill(null);
+            userMarked = new Array(QUESTIONS.length).fill(false);
+            timeRemaining = TOTAL_TIME_SECONDS;
+            isPaused = false;
+            timeTakenSeconds = 0;
+
+            const attemptNum = attemptsHistory.length + 1;
+            document.getElementById('exam-attempt-badge').innerText = `Attempt ${attemptNum}`;
+            document.getElementById('exam-mode-badge').innerText = testMode === 'exam' ? 'Exam Mode' : 'Practice Mode';
+
+            // Switch screens
+            document.getElementById('screen-start').classList.add('hidden');
+            document.getElementById('screen-result').classList.add('hidden');
+            document.getElementById('screen-exam').classList.remove('hidden');
+
+            // Render first question & palette
+            renderQuestion();
+            updatePaletteUI();
+            startTimer();
+        }
+
+        // TIMER LOGIC
+        function startTimer() {
+            if (timerInterval) clearInterval(timerInterval);
+
+            timerInterval = setInterval(() => {
+                if (!isPaused) {
+                    timeRemaining--;
+                    timeTakenSeconds++;
+
+                    if (timeRemaining <= 0) {
+                        clearInterval(timerInterval);
+                        timeRemaining = 0;
+                        updateTimerDisplay();
+                        submitTest(); // Auto submit
+                    } else {
+                        updateTimerDisplay();
+                    }
+                }
+            }, 1000);
+            updateTimerDisplay();
+        }
+
+        function updateTimerDisplay() {
+            const minutes = Math.floor(timeRemaining / 60);
+            const seconds = timeRemaining % 60;
+            const formatted = `${String(minutes).padStart(2, '0')}:${String(seconds).padStart(2, '0')}`;
+            document.getElementById('timer-display').innerText = formatted;
+
+            // Progress bar
+            const percent = (timeRemaining / TOTAL_TIME_SECONDS) * 100;
+            const bar = document.getElementById('timer-progress-bar');
+            bar.style.width = `${percent}%`;
+
+            if (timeRemaining < 300) { // < 5 mins
+                bar.className = "bg-rose-500 h-1.5 transition-all duration-1000";
+            } else {
+                bar.className = "bg-indigo-600 h-1.5 transition-all duration-1000";
+            }
+        }
+
+        function togglePauseTimer() {
+            isPaused = !isPaused;
+            const modal = document.getElementById('modal-pause');
+            const pauseBtnText = document.getElementById('pause-btn-text');
+            const pauseIcon = document.getElementById('pause-icon');
+
+            if (isPaused) {
+                modal.classList.remove('hidden');
+                pauseBtnText.innerText = "जारी रखें";
+                pauseIcon.innerText = "▶️";
+            } else {
+                modal.classList.add('hidden');
+                pauseBtnText.innerText = "रोकें";
+                pauseIcon.innerText = "⏸️";
+            }
+        }
+
+        // RENDER QUESTION
+        function renderQuestion() {
+            const qData = QUESTIONS[currentQuestionIndex];
+
+            // Badge & Info
+            document.getElementById('question-number-badge').innerText = `प्रश्न ${currentQuestionIndex + 1} / 50`;
+            document.getElementById('question-tag-badge').innerText = qData.tag;
+
+            // Review Badge
+            const revBadge = document.getElementById('question-review-badge');
+            if (userMarked[currentQuestionIndex]) {
+                revBadge.classList.remove('hidden');
+                document.getElementById('mark-btn-label').innerText = "मार्क हटाएं";
+            } else {
+                revBadge.classList.add('hidden');
+                document.getElementById('mark-btn-label').innerText = "रिव्यू के लिए मार्क करें";
+            }
+
+            // Question Text
+            document.getElementById('question-text').innerText = `${currentQuestionIndex + 1}. ${qData.q}`;
+
+            // Options Container
+            const optsContainer = document.getElementById('options-container');
+            optsContainer.innerHTML = '';
+
+            const selectedOpt = userAnswers[currentQuestionIndex];
+            const optionPrefixes = ['A', 'B', 'C', 'D'];
+
+            qData.options.forEach((optText, optIdx) => {
+                const optBtn = document.createElement('button');
+                optBtn.onclick = () => selectOption(optIdx);
+                
+                let baseClass = "w-full text-left p-4 rounded-xl border-2 flex items-center gap-3.5 transition-all text-xs sm:text-sm font-medium ";
+
+                if (testMode === 'practice' && selectedOpt !== null) {
+                    // Practice Mode Evaluation: Immediately show green/red
+                    if (optIdx === qData.correct) {
+                        baseClass += "border-emerald-500 bg-emerald-50 text-emerald-950 font-bold shadow-sm";
+                    } else if (optIdx === selectedOpt && selectedOpt !== qData.correct) {
+                        baseClass += "border-rose-500 bg-rose-50 text-rose-950 font-bold";
+                    } else {
+                        baseClass += "border-slate-200 bg-slate-50/50 text-slate-500 opacity-70";
+                    }
+                } else {
+                    // Standard Exam Mode
+                    if (selectedOpt === optIdx) {
+                        baseClass += "border-indigo-600 bg-indigo-50 text-indigo-950 font-bold shadow-sm";
+                    } else {
+                        baseClass += "border-slate-200 hover:border-slate-300 bg-white text-slate-700 hover:bg-slate-50";
+                    }
+                }
+
+                optBtn.className = baseClass;
+
+                // Option Choice Circle Badge
+                let circleClass = "w-7 h-7 rounded-lg flex items-center justify-center font-bold text-xs shrink-0 ";
+                if (testMode === 'practice' && selectedOpt !== null) {
+                    if (optIdx === qData.correct) {
+                        circleClass += "bg-emerald-600 text-white";
+                    } else if (optIdx === selectedOpt && selectedOpt !== qData.correct) {
+                        circleClass += "bg-rose-600 text-white";
+                    } else {
+                        circleClass += "bg-slate-200 text-slate-600";
+                    }
+                } else {
+                    if (selectedOpt === optIdx) {
+                        circleClass += "bg-indigo-600 text-white";
+                    } else {
+                        circleClass += "bg-slate-100 text-slate-600 border border-slate-300";
+                    }
+                }
+
+                optBtn.innerHTML = `
+                    <span class="${circleClass}">${optionPrefixes[optIdx]}</span>
+                    <span class="leading-snug">${optText}</span>
+                `;
+
+                optsContainer.appendChild(optBtn);
+            });
+
+            // Practice Mode Explanation Box
+            const expBox = document.getElementById('practice-explanation');
+            if (testMode === 'practice' && selectedOpt !== null) {
+                expBox.classList.remove('hidden');
+                document.getElementById('practice-explanation-text').innerText = qData.exp;
+            } else {
+                expBox.classList.add('hidden');
+            }
+
+            // Update Previous/Next Buttons state
+            document.getElementById('btn-prev').disabled = (currentQuestionIndex === 0);
+            document.getElementById('btn-prev').style.opacity = (currentQuestionIndex === 0) ? '0.5' : '1';
+
+            updatePaletteUI();
+        }
+
+        // SELECT OPTION
+        function selectOption(optIndex) {
+            userAnswers[currentQuestionIndex] = optIndex;
+            renderQuestion();
+            updatePaletteUI();
+        }
+
+        // CLEAR RESPONSE
+        function clearResponse() {
+            userAnswers[currentQuestionIndex] = null;
+            renderQuestion();
+            updatePaletteUI();
+        }
+
+        // TOGGLE MARK FOR REVIEW
+        function toggleMarkForReview() {
+            userMarked[currentQuestionIndex] = !userMarked[currentQuestionIndex];
+            renderQuestion();
+            updatePaletteUI();
+        }
+
+        // NAVIGATION
+        function prevQuestion() {
+            if (currentQuestionIndex > 0) {
+                currentQuestionIndex--;
+                renderQuestion();
+            }
+        }
+
+        function nextQuestion() {
+            if (currentQuestionIndex < QUESTIONS.length - 1) {
+                currentQuestionIndex++;
+                renderQuestion();
+            }
+        }
+
+        function goToQuestion(index) {
+            currentQuestionIndex = index;
+            renderQuestion();
+            // Close mobile drawer if open
+            const drawerWrapper = document.getElementById('palette-drawer-wrapper');
+            const backdrop = document.getElementById('palette-backdrop');
+            const container = document.getElementById('palette-container');
+            if (window.innerWidth < 1024) {
+                backdrop.classList.add('hidden');
+                container.classList.add('hidden');
+                drawerWrapper.classList.add('hidden');
+            }
+        }
+
+        // PALETTE UI GENERATION & UPDATE
+        function renderPaletteButtons() {
+            const grid = document.getElementById('palette-grid');
+            grid.innerHTML = '';
+
+            for (let i = 0; i < QUESTIONS.length; i++) {
+                const btn = document.createElement('button');
+                btn.id = `palette-btn-${i}`;
+                btn.onclick = () => goToQuestion(i);
+                btn.innerText = i + 1;
+                grid.appendChild(btn);
+            }
+        }
+
+        function updatePaletteUI() {
+            let answeredCnt = 0;
+            let unansweredCnt = 0;
+            let markedCnt = 0;
+            let ansMarkedCnt = 0;
+
+            for (let i = 0; i < QUESTIONS.length; i++) {
+                const btn = document.getElementById(`palette-btn-${i}`);
+                if (!btn) continue;
+
+                const isAns = (userAnswers[i] !== null);
+                const isMrk = userMarked[i];
+                const isCurr = (i === currentQuestionIndex);
+
+                let btnStyle = "w-10 h-10 rounded-xl font-bold text-xs flex items-center justify-center transition-all shadow-sm border ";
+
+                if (isAns && isMrk) {
+                    btnStyle += "bg-amber-500 text-white border-amber-600";
+                    ansMarkedCnt++;
+                } else if (isMrk) {
+                    btnStyle += "bg-purple-500 text-white border-purple-600";
+                    markedCnt++;
+                } else if (isAns) {
+                    btnStyle += "bg-emerald-500 text-white border-emerald-600";
+                    answeredCnt++;
+                } else {
+                    btnStyle += "bg-slate-100 text-slate-700 border-slate-300 hover:bg-slate-200";
+                    unansweredCnt++;
+                }
+
+                if (isCurr) {
+                    btnStyle += " ring-2 ring-indigo-600 ring-offset-2 font-black scale-105";
+                }
+
+                btn.className = btnStyle;
+            }
+
+            document.getElementById('count-answered').innerText = answeredCnt;
+            document.getElementById('count-unanswered').innerText = unansweredCnt;
+            document.getElementById('count-marked').innerText = markedCnt;
+            document.getElementById('count-ans-marked').innerText = ansMarkedCnt;
+        }
+
+        // MOBILE PALETTE DRAWER TOGGLE
+        function toggleMobilePalette() {
+            const drawerWrapper = document.getElementById('palette-drawer-wrapper');
+            const backdrop = document.getElementById('palette-backdrop');
+            const container = document.getElementById('palette-container');
+
+            if (drawerWrapper.classList.contains('hidden') || container.classList.contains('hidden')) {
+                drawerWrapper.classList.remove('hidden');
+                backdrop.classList.remove('hidden');
+                container.classList.remove('hidden');
+            } else {
+                backdrop.classList.add('hidden');
+                container.classList.add('hidden');
+                drawerWrapper.classList.add('hidden');
+            }
+        }
+
+        // SUBMIT MODAL HANDLERS
+        function openSubmitModal() {
+            let answered = 0;
+            let unanswered = 0;
+            let marked = 0;
+
+            userAnswers.forEach((ans, idx) => {
+                if (ans !== null) answered++;
+                else unanswered++;
+                if (userMarked[idx]) marked++;
+            });
+
+            document.getElementById('modal-submit-ans').innerText = answered;
+            document.getElementById('modal-submit-unans').innerText = unanswered;
+            document.getElementById('modal-submit-marked').innerText = marked;
+
+            document.getElementById('modal-submit').classList.remove('hidden');
+        }
+
+        function closeSubmitModal() {
+            document.getElementById('modal-submit').classList.add('hidden');
+        }
+
+        // SUBMIT TEST
+        function submitTest() {
+            closeSubmitModal();
+            if (timerInterval) clearInterval(timerInterval);
+
+            // Compute score & stats
+            let correctCount = 0;
+            let wrongCount = 0;
+            let unattemptedCount = 0;
+
+            QUESTIONS.forEach((q, idx) => {
+                const userAns = userAnswers[idx];
+                if (userAns === null) {
+                    unattemptedCount++;
+                } else if (userAns === q.correct) {
+                    correctCount++;
+                } else {
+                    wrongCount++;
+                }
+            });
+
+            const score = correctCount; // +1 for correct, no negative
+            const attempted = correctCount + wrongCount;
+            const accuracy = attempted > 0 ? Math.round((correctCount / attempted) * 100) : 0;
+            
+            // Time taken format
+            const timeSpentSec = Math.max(0, TOTAL_TIME_SECONDS - timeRemaining);
+            const m = Math.floor(timeSpentSec / 60);
+            const s = timeSpentSec % 60;
+            const timeTakenFormatted = `${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}`;
+
+            // Performance Badge text
+            let badgeText = "अधिक अभ्यास आवश्यक 📚";
+            if (accuracy >= 85 && score >= 40) {
+                badgeText = "उत्कृष्ट प्रदर्शन 🏆";
+            } else if (accuracy >= 65 && score >= 30) {
+                badgeText = "बहुत अच्छा 🌟";
+            } else if (accuracy >= 45 || score >= 20) {
+                badgeText = "अच्छा प्रयास 👍";
+            }
+
+            const attemptNumber = attemptsHistory.length + 1;
+            const attemptObj = {
+                attemptNumber: attemptNumber,
+                attemptName: `Attempt ${attemptNumber}`,
+                mode: testMode,
+                score: score,
+                accuracy: accuracy,
+                timeTaken: timeTakenFormatted,
+                correct: correctCount,
+                wrong: wrongCount,
+                unattempted: unattemptedCount,
+                date: new Date().toLocaleDateString('hi-IN')
+            };
+
+            saveAttemptRecord(attemptObj);
+
+            // Render Results Screen
+            renderResultsScreen(attemptObj, badgeText);
+        }
+
+        // RENDER RESULTS SCREEN
+        function renderResultsScreen(attemptObj, badgeText) {
+            document.getElementById('screen-exam').classList.add('hidden');
+            document.getElementById('screen-result').classList.remove('hidden');
+
+            document.getElementById('result-attempt-tag').innerText = attemptObj.attemptName;
+            document.getElementById('result-performance-badge').innerText = badgeText;
+
+            document.getElementById('res-score').innerText = attemptObj.score;
+            document.getElementById('res-accuracy').innerText = `${attemptObj.accuracy}%`;
+            document.getElementById('res-time-taken').innerText = attemptObj.timeTaken;
+            document.getElementById('res-correct').innerText = attemptObj.correct;
+            document.getElementById('res-wrong').innerText = attemptObj.wrong;
+            document.getElementById('res-unattempted').innerText = attemptObj.unattempted;
+
+            // Render Attempts Comparison Table
+            renderAttemptsTable();
+
+            // Set Solution Filters count
+            document.getElementById('filter-cnt-all').innerText = QUESTIONS.length;
+            document.getElementById('filter-cnt-correct').innerText = attemptObj.correct;
+            document.getElementById('filter-cnt-wrong').innerText = attemptObj.wrong;
+            document.getElementById('filter-cnt-unanswered').innerText = attemptObj.unattempted;
+
+            // Render Solution Cards with default filter 'all'
+            setSolutionFilter('all');
+        }
+
+        // RENDER ATTEMPTS TABLE
+        function renderAttemptsTable() {
+            const tbody = document.getElementById('attempts-history-tbody');
+            tbody.innerHTML = '';
+
+            attemptsHistory.forEach((att) => {
+                const tr = document.createElement('tr');
+                tr.className = "hover:bg-slate-50 transition-colors";
+                tr.innerHTML = `
+                    <td class="p-3 font-bold text-indigo-700">${att.attemptName}</td>
+                    <td class="p-3"><span class="px-2 py-0.5 rounded bg-slate-100 text-slate-700 text-xs">${att.mode === 'exam' ? 'Exam Mode' : 'Practice Mode'}</span></td>
+                    <td class="p-3 font-bold text-slate-900">${att.score} / 50</td>
+                    <td class="p-3 font-bold text-emerald-600">${att.accuracy}%</td>
+                    <td class="p-3 text-slate-500">${att.timeTaken}</td>
+                `;
+                tbody.appendChild(tr);
+            });
+        }
+
+        // SOLUTION FILTER HANDLER
+        function setSolutionFilter(filter) {
+            activeSolutionFilter = filter;
+            const filterBtns = ['all', 'correct', 'wrong', 'unanswered'];
+
+            filterBtns.forEach(f => {
+                const btn = document.getElementById(`filter-btn-${f}`);
+                if (f === filter) {
+                    btn.className = "px-3 py-1.5 rounded-lg bg-indigo-600 text-white transition-colors shadow-sm";
+                } else {
+                    btn.className = "px-3 py-1.5 rounded-lg text-slate-600 hover:text-slate-900 transition-colors";
+                }
+            });
+
+            renderSolutionsList();
+        }
+
+        // RENDER SOLUTIONS CARDS
+        function renderSolutionsList() {
+            const container = document.getElementById('solutions-list-container');
+            container.innerHTML = '';
+
+            const optionPrefixes = ['A', 'B', 'C', 'D'];
+
+            QUESTIONS.forEach((q, idx) => {
+                const userAns = userAnswers[idx];
+                const isCorrect = (userAns === q.correct);
+                const isUnanswered = (userAns === null);
+                const isWrong = (!isUnanswered && !isCorrect);
+
+                // Filter check
+                if (activeSolutionFilter === 'correct' && !isCorrect) return;
+                if (activeSolutionFilter === 'wrong' && !isWrong) return;
+                if (activeSolutionFilter === 'unanswered' && !isUnanswered) return;
+
+                const card = document.createElement('div');
+                card.className = "bg-slate-50 border border-slate-200 rounded-2xl p-5 space-y-4 shadow-sm";
+
+                // Header status badge
+                let statusBadge = '';
+                if (isCorrect) {
+                    statusBadge = `<span class="px-2.5 py-1 bg-emerald-100 text-emerald-800 rounded-md text-xs font-bold border border-emerald-200">✓ सही उत्तर (+1)</span>`;
+                } else if (isWrong) {
+                    statusBadge = `<span class="px-2.5 py-1 bg-rose-100 text-rose-800 rounded-md text-xs font-bold border border-rose-200">✗ गलत उत्तर (0)</span>`;
+                } else {
+                    statusBadge = `<span class="px-2.5 py-1 bg-slate-200 text-slate-700 rounded-md text-xs font-bold">⚪ छूट गया (0)</span>`;
+                }
+
+                let optionsHtml = '';
+                q.options.forEach((optText, oIdx) => {
+                    let optStyle = "p-3 rounded-xl border text-xs sm:text-sm font-medium flex items-center justify-between ";
+
+                    if (oIdx === q.correct) {
+                        optStyle += "bg-emerald-50 border-emerald-400 text-emerald-950 font-bold";
+                    } else if (oIdx === userAns && isWrong) {
+                        optStyle += "bg-rose-50 border-rose-400 text-rose-950 font-bold";
+                    } else {
+                        optStyle += "bg-white border-slate-200 text-slate-600";
+                    }
+
+                    let choiceLabel = '';
+                    if (oIdx === q.correct && oIdx === userAns) {
+                        choiceLabel = `<span class="text-[10px] bg-emerald-600 text-white px-2 py-0.5 rounded font-bold">आपका चयन (सही)</span>`;
+                    } else if (oIdx === userAns) {
+                        choiceLabel = `<span class="text-[10px] bg-rose-600 text-white px-2 py-0.5 rounded font-bold">आपका चयन</span>`;
+                    } else if (oIdx === q.correct) {
+                        choiceLabel = `<span class="text-[10px] bg-emerald-600 text-white px-2 py-0.5 rounded font-bold">सही उत्तर</span>`;
+                    }
+
+                    optionsHtml += `
+                        <div class="${optStyle}">
+                            <span><strong>${optionPrefixes[oIdx]}.</strong> ${optText}</span>
+                            ${choiceLabel}
+                        </div>
+                    `;
+                });
+
+                card.innerHTML = `
+                    <div class="flex items-center justify-between gap-2 border-b border-slate-200 pb-3">
+                        <div class="flex items-center gap-2">
+                            <span class="font-extrabold text-slate-800 text-sm">प्रश्न ${idx + 1}</span>
+                            <span class="text-xs bg-slate-200 text-slate-700 px-2 py-0.5 rounded">${q.tag}</span>
+                        </div>
+                        ${statusBadge}
+                    </div>
+
+                    <h4 class="font-bold text-slate-900 text-sm sm:text-base leading-relaxed">${q.q}</h4>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                        ${optionsHtml}
+                    </div>
+
+                    <div class="bg-amber-50 border border-amber-200 p-3.5 rounded-xl text-amber-950 text-xs sm:text-sm space-y-1">
+                        <div class="font-bold text-amber-900 flex items-center gap-1">
+                            <span>💡</span> व्याख्या (Explanation):
+                        </div>
+                        <p class="leading-relaxed">${q.exp}</p>
+                    </div>
+                `;
+
+                container.appendChild(card);
+            });
+
+            if (container.children.length === 0) {
+                container.innerHTML = `
+                    <div class="text-center py-8 text-slate-400 text-sm font-medium">
+                        इस फ़िल्टर में कोई प्रश्न नहीं है।
+                    </div>
+                `;
+            }
+        }
+
+        // RETRY TEST
+        function retryTest() {
+            startTest();
+        }
+
+        // GO HOME SCREEN
+        function goHome() {
+            if (timerInterval) clearInterval(timerInterval);
+            document.getElementById('screen-exam').classList.add('hidden');
+            document.getElementById('screen-result').classList.add('hidden');
+            document.getElementById('screen-start').classList.remove('hidden');
+            updateAttemptBanner();
+        }
+    </script>
+</body>
+</html>
