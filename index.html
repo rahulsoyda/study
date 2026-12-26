@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Smart Study - MP ESB Mock Test Dashboard</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Noto+Sans+Devanagari:wght@400;600;700&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Noto Sans Devanagari', 'Inter', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+</head>
+<body class="bg-slate-50 text-slate-800 dark:bg-slate-900 dark:text-slate-100 min-h-screen transition-colors duration-200">
+
+  <!-- हेडर (Header) -->
+  <header class="bg-gradient-to-r from-indigo-600 to-blue-600 text-white shadow-md">
+    <div class="max-w-5xl mx-auto px-4 py-6 flex items-center justify-between gap-4">
+      <div>
+        <h1 class="text-2xl sm:text-3xl font-bold tracking-tight">📚 Smart Study</h1>
+        <p class="text-indigo-100 text-sm sm:text-base mt-1">MP ESB मॉक टेस्ट और PYQ प्रैक्टिस पोर्टल</p>
+      </div>
+      <button id="themeToggle" class="bg-white/20 hover:bg-white/30 px-3 py-2 rounded-lg text-sm font-semibold backdrop-blur transition">
+        🌙 डार्क मोड
+      </button>
+    </div>
+  </header>
+
+  <!-- मुख्य भाग (Main Content) -->
+  <main class="max-w-5xl mx-auto px-4 py-8">
+
+    <!-- सर्च बॉक्स -->
+    <div class="mb-6">
+      <input
+        type="text"
+        id="searchInput"
+        placeholder="🔍 विषय या मॉक टेस्ट खोजें (जैसे: MP GK, Reasoning)..."
+        class="w-full px-4 py-3 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 focus:outline-none focus:ring-2 focus:ring-indigo-500 shadow-sm"
+      />
+    </div>
+
+    <!-- मॉक टेस्ट कार्ड्स की सूची -->
+    <div id="testGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5"></div>
+
+    <!-- यदि कोई टेस्ट न मिले -->
+    <p id="noResult" class="hidden text-center text-slate-500 dark:text-slate-400 py-10">
+      कोई मॉक टेस्ट नहीं मिला।
+    </p>
+  </main>
+
+  <!-- फ़ुटर -->
+  <footer class="text-center text-xs text-slate-500 dark:text-slate-400 py-6 mt-8 border-t border-slate-200 dark:border-slate-800">
+    Smart Study Portal • निरंतर अभ्यास ही सफलता की कुंजी है ✨
+  </footer>
+
+  <script>
+    // ==========================================
+    // नए मॉक टेस्ट जोड़ने के लिए बस नीचे एक नया बॉक्स जोड़ें
+    // ==========================================
+    const mockTests = [
+      {
+        title: "मध्य प्रदेश सामान्य ज्ञान",
+        subtitle: "MP GK (PYQ 2025-26)",
+        tag: "MP GK",
+        icon: "🗺️",
+        file: "mpgk.html",
+        color: "from-emerald-500 to-teal-600"
+      },
+      {
+        title: "तर्कशक्ति (Reasoning)",
+        subtitle: "MP ESB प्रैक्टिस सेट",
+        tag: "Reasoning",
+        icon: "🧠",
+        file: "reasoning.html",
+        color: "from-indigo-500 to-purple-600"
+      }
+      // अगला टेस्ट जोड़ने के लिए नीचे से // हटाकर नाम बदल दें:
+      // ,{
+      //   title: "कंप्यूटर ज्ञान (Computer)",
+      //   subtitle: "CPCT व MP ESB PYQ",
+      //   tag: "Computer",
+      //   icon: "💻",
+      //   file: "computer.html",
+      //   color: "from-blue-500 to-cyan-600"
+      // }
+    ];
+
+    const grid = document.getElementById("testGrid");
+    const searchInput = document.getElementById("searchInput");
+    const noResult = document.getElementById("noResult");
+
+    function renderTests(filter = "") {
+      grid.innerHTML = "";
+      const query = filter.toLowerCase().trim();
+      const filtered = mockTests.filter(t =>
+        t.title.toLowerCase().includes(query) ||
+        t.subtitle.toLowerCase().includes(query) ||
+        t.tag.toLowerCase().includes(query)
+      );
+
+      if (filtered.length === 0) {
+        noResult.classList.remove("hidden");
+        return;
+      }
+      noResult.classList.add("hidden");
+
+      filtered.forEach(test => {
+        const card = document.createElement("a");
+        card.href = test.file;
+        card.className = "group block bg-white dark:bg-slate-800 rounded-2xl shadow-sm hover:shadow-lg border border-slate-200 dark:border-slate-700 overflow-hidden transition-all duration-200 hover:-translate-y-1";
+        card.innerHTML = `
+          <div class="h-2 bg-gradient-to-r ${test.color}"></div>
+          <div class="p-5">
+            <div class="flex items-center justify-between mb-3">
+              <span class="text-3xl">${test.icon}</span>
+              <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-slate-100 dark:bg-slate-700 text-slate-600 dark:text-slate-300">
+                ${test.tag}
+              </span>
+            </div>
+            <h2 class="text-lg font-bold text-slate-800 dark:text-white group-hover:text-indigo-600 dark:group-hover:text-indigo-400 transition">
+              ${test.title}
+            </h2>
+            <p class="text-sm text-slate-500 dark:text-slate-400 mt-1">${test.subtitle}</p>
+            <div class="mt-4 inline-flex items-center text-sm font-semibold text-indigo-600 dark:text-indigo-400">
+              टेस्ट शुरू करें →
+            </div>
+          </div>
+        `;
+        grid.appendChild(card);
+      });
+    }
+
+    searchInput.addEventListener("input", (e) => renderTests(e.target.value));
+    renderTests();
+
+    // डार्क/लाइट मोड टॉगल
+    const themeBtn = document.getElementById("themeToggle");
+    const html = document.documentElement;
+    if (localStorage.getItem("theme") === "dark") {
+      html.classList.add("dark");
+      themeBtn.textContent = "☀️ लाइट मोड";
+    }
+    themeBtn.addEventListener("click", () => {
+      html.classList.toggle("dark");
+      const isDark = html.classList.contains("dark");
+      localStorage.setItem("theme", isDark ? "dark" : "light");
+      themeBtn.textContent = isDark ? "☀️ लाइट मोड" : "🌙 डार्क मोड";
+    });
+  </script>
+</body>
+</html>
