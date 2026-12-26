@@ -35,9 +35,9 @@
       --text-muted: #94a3b8;
       --accent: #818cf8;
       --pill-bg: rgba(255, 255, 255, 0.08);
+      --track-bg: rgba(255, 255, 255, 0.1);
     }
 
-    /* वॉलपेपर 2: साइबर निऑन */
     [data-wallpaper="cyber"] {
       --bg-base: #070712;
       --bg-gradient: radial-gradient(circle at 20% 20%, rgba(236, 72, 153, 0.32), transparent 45%),
@@ -53,9 +53,9 @@
       --text-muted: #a1a1aa;
       --accent: #22d3ee;
       --pill-bg: rgba(255, 255, 255, 0.08);
+      --track-bg: rgba(255, 255, 255, 0.1);
     }
 
-    /* वॉलपेपर 3: एमराल्ड स्टडी (आँखों के लिए आरामदायक) */
     [data-wallpaper="emerald"] {
       --bg-base: #051614;
       --bg-gradient: radial-gradient(circle at 15% 20%, rgba(16, 185, 129, 0.32), transparent 45%),
@@ -71,9 +71,9 @@
       --text-muted: #99d5c9;
       --accent: #34d399;
       --pill-bg: rgba(255, 255, 255, 0.08);
+      --track-bg: rgba(255, 255, 255, 0.1);
     }
 
-    /* वॉलपेपर 4: रॉयल सनसेट */
     [data-wallpaper="sunset"] {
       --bg-base: #160b18;
       --bg-gradient: radial-gradient(circle at 20% 15%, rgba(249, 115, 22, 0.32), transparent 45%),
@@ -89,9 +89,9 @@
       --text-muted: #d6b4c8;
       --accent: #fb923c;
       --pill-bg: rgba(255, 255, 255, 0.09);
+      --track-bg: rgba(255, 255, 255, 0.1);
     }
 
-    /* वॉलपेपर 5: क्लीन डेलाइट (लाइट मोड) */
     [data-wallpaper="light"] {
       --bg-base: #f1f5f9;
       --bg-gradient: radial-gradient(circle at 15% 15%, rgba(99, 102, 241, 0.16), transparent 45%),
@@ -100,13 +100,14 @@
       --orb-1: #6366f1;
       --orb-2: #0ea5e9;
       --orb-3: #a855f7;
-      --card-bg: rgba(255, 255, 255, 0.82);
+      --card-bg: rgba(255, 255, 255, 0.85);
       --card-border: rgba(15, 23, 42, 0.09);
-      --nav-bg: rgba(255, 255, 255, 0.82);
+      --nav-bg: rgba(255, 255, 255, 0.85);
       --text-main: #0f172a;
       --text-muted: #475569;
       --accent: #4f46e5;
       --pill-bg: rgba(15, 23, 42, 0.06);
+      --track-bg: rgba(15, 23, 42, 0.1);
     }
 
     body {
@@ -118,43 +119,15 @@
       overflow-x: hidden;
     }
 
-    /* लाइव एनिमेटेड बैकग्राउंड ऑर्ब्स */
-    .live-bg {
-      position: fixed;
-      inset: 0;
-      z-index: -1;
-      overflow: hidden;
-      pointer-events: none;
-    }
-
+    .live-bg { position: fixed; inset: 0; z-index: -1; overflow: hidden; pointer-events: none; }
     .orb {
-      position: absolute;
-      border-radius: 9999px;
-      filter: blur(90px);
-      opacity: 0.35;
-      animation: floatOrb 18s ease-in-out infinite;
-      transition: background-color 0.6s ease;
+      position: absolute; border-radius: 9999px; filter: blur(90px); opacity: 0.35;
+      animation: floatOrb 18s ease-in-out infinite; transition: background-color 0.6s ease;
     }
     [data-wallpaper="light"] .orb { opacity: 0.18; }
-
-    .orb-1 {
-      width: 420px; height: 420px;
-      background: var(--orb-1);
-      top: -120px; left: -100px;
-      animation-delay: 0s;
-    }
-    .orb-2 {
-      width: 380px; height: 380px;
-      background: var(--orb-2);
-      top: 30%; right: -120px;
-      animation-delay: -6s;
-    }
-    .orb-3 {
-      width: 360px; height: 360px;
-      background: var(--orb-3);
-      bottom: -120px; left: 30%;
-      animation-delay: -12s;
-    }
+    .orb-1 { width: 420px; height: 420px; background: var(--orb-1); top: -120px; left: -100px; }
+    .orb-2 { width: 380px; height: 380px; background: var(--orb-2); top: 30%; right: -120px; animation-delay: -6s; }
+    .orb-3 { width: 360px; height: 360px; background: var(--orb-3); bottom: -120px; left: 30%; animation-delay: -12s; }
 
     @keyframes floatOrb {
       0%, 100% { transform: translate(0, 0) scale(1); }
@@ -162,40 +135,27 @@
       66% { transform: translate(-25px, 30px) scale(0.95); }
     }
 
-    /* हल्का लाइव ग्रिड पैटर्न */
     .grid-overlay {
-      position: fixed;
-      inset: 0;
-      z-index: -1;
+      position: fixed; inset: 0; z-index: -1; pointer-events: none;
       background-image: linear-gradient(rgba(255,255,255,0.03) 1px, transparent 1px),
                         linear-gradient(90deg, rgba(255,255,255,0.03) 1px, transparent 1px);
       background-size: 36px 36px;
-      pointer-events: none;
     }
     [data-wallpaper="light"] .grid-overlay {
       background-image: linear-gradient(rgba(15,23,42,0.035) 1px, transparent 1px),
                         linear-gradient(90deg, rgba(15,23,42,0.035) 1px, transparent 1px);
     }
 
-    /* ग्लास कार्ड्स */
     .glass-nav {
-      background: var(--nav-bg);
-      backdrop-filter: blur(18px);
-      -webkit-backdrop-filter: blur(18px);
+      background: var(--nav-bg); backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px);
       border-bottom: 1px solid var(--card-border);
     }
-
     .glass-card {
-      background: var(--card-bg);
-      backdrop-filter: blur(16px);
-      -webkit-backdrop-filter: blur(16px);
+      background: var(--card-bg); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);
       border: 1px solid var(--card-border);
-      transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1),
-                  box-shadow 0.28s ease,
-                  border-color 0.28s ease;
+      transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.28s ease, border-color 0.28s ease;
     }
-
-    .glass-card:hover {
+    .glass-card-hover:hover {
       transform: translateY(-6px) scale(1.01);
       border-color: var(--accent);
       box-shadow: 0 20px 40px -15px rgba(0, 0, 0, 0.35);
@@ -208,15 +168,18 @@
       from { opacity: 0; transform: translateY(16px); }
       to { opacity: 1; transform: translateY(0); }
     }
-    .card-animate {
-      animation: fadeUp 0.45s ease forwards;
-      opacity: 0;
+    .card-animate { animation: fadeUp 0.45s ease forwards; opacity: 0; }
+
+    .ring-progress {
+      transition: stroke-dashoffset 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+      transform: rotate(-90deg);
+      transform-origin: 50% 50%;
     }
   </style>
 </head>
 <body class="min-h-screen flex flex-col">
 
-  <!-- लाइव एनिमेटेड बैकग्राउंड -->
+  <!-- लाइव बैकग्राउंड -->
   <div class="live-bg">
     <div class="orb orb-1"></div>
     <div class="orb orb-2"></div>
@@ -224,33 +187,25 @@
   </div>
   <div class="grid-overlay"></div>
 
-  <!-- स्टिकी ग्लास नैवबार -->
+  <!-- नैवबार -->
   <nav class="sticky top-0 z-40 glass-nav">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3">
-      <!-- ब्रांड लोगो -->
       <div class="flex items-center gap-3">
         <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-indigo-500 via-blue-500 to-cyan-400 text-white flex items-center justify-center text-xl font-bold shadow-lg shadow-indigo-500/30">
           🎓
         </div>
         <div>
-          <span class="text-base sm:text-xl font-extrabold tracking-tight block leading-none">
-            Smart Study
-          </span>
-          <span class="text-[10px] sm:text-[11px] font-semibold tracking-wider uppercase text-indigo-400">
-            MP ESB & MPPSC LIVE PORTAL
-          </span>
+          <span class="text-base sm:text-xl font-extrabold tracking-tight block leading-none">Smart Study</span>
+          <span class="text-[10px] sm:text-[11px] font-semibold tracking-wider uppercase text-indigo-400">MP ESB & MPPSC LIVE PORTAL</span>
         </div>
       </div>
 
-      <!-- दाईं ओर: लाइव क्लॉक + वॉलपेपर स्विचर -->
       <div class="flex items-center gap-2 sm:gap-3">
-        <!-- लाइव समय -->
         <div class="hidden md:flex items-center gap-2 px-3 py-1.5 rounded-full pill-surface text-xs font-semibold">
           <span class="w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span>
           <span id="liveClock">--:--:--</span>
         </div>
 
-        <!-- कुल टेस्ट बैज -->
         <span id="navCount" class="hidden sm:inline-flex items-center gap-1.5 text-xs font-semibold px-3 py-1.5 rounded-full pill-surface">
           लोड हो रहा है...
         </span>
@@ -260,8 +215,6 @@
           <button id="wallpaperMenuBtn" class="px-3 py-2 rounded-xl text-xs sm:text-sm font-semibold pill-surface hover:scale-105 transition flex items-center gap-1.5">
             🎨 <span class="hidden sm:inline">वॉलपेपर</span>
           </button>
-
-          <!-- वॉलपेपर ड्रॉपडाउन -->
           <div id="wallpaperDropdown" class="hidden absolute right-0 mt-2 w-52 rounded-2xl glass-card p-2 shadow-2xl z-50">
             <p class="text-[11px] font-bold uppercase tracking-wider text-muted px-2.5 py-1.5">लाइव वॉलपेपर चुनें</p>
             <button data-wp="aurora" class="wp-opt w-full text-left px-3 py-2 rounded-xl text-xs font-semibold hover:bg-white/10 flex items-center justify-between transition">
@@ -286,44 +239,91 @@
   </nav>
 
   <!-- हीरो सेक्शन -->
-  <header class="max-w-6xl w-full mx-auto px-4 sm:px-6 pt-10 pb-6">
-    <div class="glass-card rounded-3xl p-6 sm:p-10 relative overflow-hidden">
+  <header class="max-w-6xl w-full mx-auto px-4 sm:px-6 pt-8 pb-4">
+    <div class="glass-card rounded-3xl p-6 sm:p-9 relative overflow-hidden">
       <div class="max-w-2xl relative z-10">
-        <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full pill-surface text-xs font-semibold mb-4">
+        <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full pill-surface text-xs font-semibold mb-3">
           <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
           ✨ अपडेटेड PYQ और टॉपिक-वाइज़ लाइव मॉक टेस्ट
         </div>
-        <h1 class="text-2xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight leading-tight">
+        <h1 class="text-2xl sm:text-4xl font-extrabold tracking-tight leading-tight">
           सफलता की <span class="bg-gradient-to-r from-amber-300 via-orange-400 to-pink-400 bg-clip-text text-transparent">सटीक तैयारी</span> अब एक ही प्लेटफार्म पर
         </h1>
-        <p class="mt-3 text-sm sm:text-base text-muted leading-relaxed">
-          MP ESB, CPCT, MPPSC और अन्य प्रतियोगी परीक्षाओं के लिए सभी विषय-वार ऑनलाइन मॉक टेस्ट एक ही जगह। नीचे से अपना विषय चुनें और तुरंत प्रैक्टिस शुरू करें।
+        <p class="mt-2.5 text-sm sm:text-base text-muted leading-relaxed">
+          MP ESB, CPCT और MPPSC के लिए विषय-वार मॉक टेस्ट। जो टेस्ट आप प्रैक्टिस करेंगे, उसका प्रोग्रेस नीचे गोले और ग्राफ़ में लाइव दिखेगा।
         </p>
 
-        <!-- सर्च बार -->
-        <div class="mt-6 relative max-w-xl">
+        <div class="mt-5 relative max-w-xl">
           <span class="absolute left-4 top-1/2 -translate-y-1/2 text-lg opacity-70">🔍</span>
           <input
             type="text"
             id="searchInput"
             placeholder="विषय या मॉक टेस्ट खोजें (जैसे: Computer, Hindi, Maths, MP GK)..."
-            class="w-full pl-12 pr-4 py-3.5 rounded-2xl pill-surface placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-indigo-400 text-sm sm:text-base transition"
+            class="w-full pl-12 pr-4 py-3 rounded-2xl pill-surface placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-indigo-400 text-sm sm:text-base transition"
           />
         </div>
       </div>
     </div>
   </header>
 
-  <!-- मुख्य कंटेंट -->
-  <main class="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 py-4">
-
-    <!-- फ़िल्टर पिल्स -->
-    <div class="flex flex-wrap items-center justify-between gap-4 mb-6">
-      <div id="filterBar" class="flex flex-wrap items-center gap-2">
-        <button data-tag="ALL" class="filter-btn px-4 py-1.5 rounded-full text-xs sm:text-sm font-semibold bg-indigo-600 text-white shadow-md transition">
-          सभी टेस्ट
+  <!-- लाइव प्रोग्रेस एनालिटिक्स (गोला + बार ग्राफ़) -->
+  <section class="max-w-6xl w-full mx-auto px-4 sm:px-6 py-3">
+    <div class="glass-card rounded-3xl p-5 sm:p-6">
+      <div class="flex items-center justify-between gap-3 mb-5">
+        <div>
+          <h2 class="text-base sm:text-lg font-extrabold flex items-center gap-2">
+            📊 आपकी प्रैक्टिस रिपोर्ट (Live Progress)
+          </h2>
+          <p class="text-xs text-muted mt-0.5">टेस्ट खोलते ही या ✓ बटन दबाते ही प्रोग्रेस अपने आप अपडेट होगा</p>
+        </div>
+        <button id="resetProgressBtn" class="px-3 py-1.5 rounded-xl text-xs font-semibold pill-surface hover:bg-rose-500/20 hover:text-rose-400 transition">
+          🔄 रीसेट करें
         </button>
       </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-6 items-center">
+        <!-- बाईं ओर: सर्कुलर गोला (Donut Chart) -->
+        <div class="md:col-span-4 flex flex-col items-center justify-center p-4 rounded-2xl pill-surface">
+          <div class="relative w-36 h-36 flex items-center justify-center">
+            <svg class="w-36 h-36" viewBox="0 0 120 120">
+              <defs>
+                <linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#34d399" />
+                  <stop offset="50%" stop-color="#38bdf8" />
+                  <stop offset="100%" stop-color="#818cf8" />
+                </linearGradient>
+              </defs>
+              <circle cx="60" cy="60" r="52" fill="none" stroke="var(--track-bg)" stroke-width="10" />
+              <circle id="progressRing" class="ring-progress" cx="60" cy="60" r="52" fill="none" stroke="url(#ringGrad)" stroke-width="10" stroke-linecap="round" stroke-dasharray="326.73" stroke-dashoffset="326.73" />
+            </svg>
+            <div class="absolute inset-0 flex flex-col items-center justify-center text-center">
+              <span id="ringPercent" class="text-2xl font-extrabold">0%</span>
+              <span class="text-[11px] font-semibold text-muted">पूरा हुआ</span>
+            </div>
+          </div>
+          <div class="mt-3 flex items-center gap-4 text-xs font-semibold">
+            <span class="text-emerald-400">✓ प्रैक्टिस: <b id="practicedCountNum">0</b></span>
+            <span class="text-muted">•</span>
+            <span class="text-amber-400">⏳ बाकी: <b id="pendingCountNum">0</b></span>
+          </div>
+        </div>
+
+        <!-- दाईं ओर: विषय-वार बार ग्राफ़ -->
+        <div class="md:col-span-8">
+          <p class="text-xs font-bold uppercase tracking-wider text-muted mb-3">विषय-वार प्रैक्टिस ग्राफ़ (Subject Graph)</p>
+          <div id="subjectGraph" class="space-y-3">
+            <p class="text-xs text-muted">ग्राफ़ लोड हो रहा है...</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- मुख्य कंटेंट -->
+  <main class="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 py-4">
+    <!-- फ़िल्टर पिल्स -->
+    <div class="flex flex-wrap items-center justify-between gap-4 mb-6">
+      <div id="filterBar" class="flex flex-wrap items-center gap-2"></div>
       <p id="resultCount" class="text-xs sm:text-sm font-semibold text-muted"></p>
     </div>
 
@@ -346,7 +346,7 @@
     <div id="testGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
   </main>
 
-  <!-- प्रोफेशनल फुटर -->
+  <!-- फुटर -->
   <footer class="glass-nav mt-12">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 py-5 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-muted">
       <p class="font-bold">🎓 Smart Study Portal • RS Smart Study</p>
@@ -355,8 +355,8 @@
   </footer>
 
   <script>
-    // आपकी GitHub रिपॉज़िटरी का लिंक
     const REPO_API = "https://api.github.com/repos/rssmartstudy/mock-mp/contents/";
+    const STORAGE_KEY = "smartStudyPracticedTests";
 
     const customInfo = {
       "mpgk.html": { title: "मध्य प्रदेश सामान्य ज्ञान", subtitle: "MP GK • PYQ व महत्वपूर्ण प्रश्न संग्रह", tag: "MP GK", icon: "🗺️", grad: "from-emerald-500 to-teal-500" },
@@ -378,6 +378,7 @@
 
     let allTests = [];
     let activeTag = "ALL";
+    let practicedSet = new Set(JSON.parse(localStorage.getItem(STORAGE_KEY) || "[]"));
 
     const grid = document.getElementById("testGrid");
     const skeletonGrid = document.getElementById("skeletonGrid");
@@ -389,29 +390,29 @@
     const navCount = document.getElementById("navCount");
     const resultCount = document.getElementById("resultCount");
 
+    function savePracticed() {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify([...practicedSet]));
+    }
+
     // लाइव घड़ी
     function updateClock() {
-      const now = new Date();
-      document.getElementById("liveClock").textContent = now.toLocaleTimeString("hi-IN", {
+      document.getElementById("liveClock").textContent = new Date().toLocaleTimeString("hi-IN", {
         hour: "2-digit", minute: "2-digit", second: "2-digit"
       });
     }
     updateClock();
     setInterval(updateClock, 1000);
 
-    // मल्टी-वॉलपेपर लॉजिक
+    // वॉलपेपर स्विचर
     const wpBtn = document.getElementById("wallpaperMenuBtn");
     const wpDropdown = document.getElementById("wallpaperDropdown");
-    const savedWp = localStorage.getItem("smartStudyWallpaper") || "aurora";
-    document.documentElement.setAttribute("data-wallpaper", savedWp);
+    document.documentElement.setAttribute("data-wallpaper", localStorage.getItem("smartStudyWallpaper") || "aurora");
 
     wpBtn.addEventListener("click", (e) => {
       e.stopPropagation();
       wpDropdown.classList.toggle("hidden");
     });
-
     document.addEventListener("click", () => wpDropdown.classList.add("hidden"));
-
     document.querySelectorAll(".wp-opt").forEach(btn => {
       btn.addEventListener("click", () => {
         const wp = btn.dataset.wp;
@@ -421,18 +422,74 @@
       });
     });
 
+    // रीसेट बटन
+    document.getElementById("resetProgressBtn").addEventListener("click", () => {
+      if (confirm("क्या आप अपना सारा प्रैक्टिस प्रोग्रेस रीसेट करना चाहते हैं?")) {
+        practicedSet.clear();
+        savePracticed();
+        updateAnalytics();
+        buildFilters();
+        renderTests(searchInput.value);
+      }
+    });
+
+    // गोला + बार ग्राफ़ अपडेट करें
+    function updateAnalytics() {
+      const total = allTests.length;
+      const done = allTests.filter(t => practicedSet.has(t.file)).length;
+      const pending = total - done;
+      const percent = total > 0 ? Math.round((done / total) * 100) : 0;
+
+      // गोले का एनिमेशन
+      const circumference = 326.73;
+      const offset = circumference - (percent / 100) * circumference;
+      document.getElementById("progressRing").style.strokeDashoffset = offset;
+      document.getElementById("ringPercent").textContent = `${percent}%`;
+      document.getElementById("practicedCountNum").textContent = done;
+      document.getElementById("pendingCountNum").textContent = pending;
+
+      // विषय-वार बार ग्राफ़
+      const tagMap = {};
+      allTests.forEach(t => {
+        if (!tagMap[t.tag]) tagMap[t.tag] = { total: 0, done: 0, grad: t.grad };
+        tagMap[t.tag].total++;
+        if (practicedSet.has(t.file)) tagMap[t.tag].done++;
+      });
+
+      const graphEl = document.getElementById("subjectGraph");
+      graphEl.innerHTML = "";
+      Object.entries(tagMap).forEach(([tag, stats]) => {
+        const pct = Math.round((stats.done / stats.total) * 100);
+        graphEl.innerHTML += `
+          <div>
+            <div class="flex justify-between text-xs font-semibold mb-1">
+              <span>${tag}</span>
+              <span class="text-muted">${stats.done} / ${stats.total} (${pct}%)</span>
+            </div>
+            <div class="w-full h-2.5 rounded-full overflow-hidden" style="background: var(--track-bg);">
+              <div class="h-full rounded-full bg-gradient-to-r ${stats.grad} transition-all duration-700" style="width: ${pct}%"></div>
+            </div>
+          </div>
+        `;
+      });
+    }
+
     function formatFileName(name) {
-      return name
-        .replace(/\.html$/i, "")
-        .replace(/[-_]+/g, " ")
-        .replace(/\b\w/g, (c) => c.toUpperCase());
+      return name.replace(/\.html$/i, "").replace(/[-_]+/g, " ").replace(/\b\w/g, (c) => c.toUpperCase());
     }
 
     function buildFilters() {
+      const doneCount = allTests.filter(t => practicedSet.has(t.file)).length;
+      const pendingCount = allTests.length - doneCount;
       const tags = [...new Set(allTests.map(t => t.tag))];
-      filterBar.innerHTML = `<button data-tag="ALL" class="filter-btn px-4 py-1.5 rounded-full text-xs sm:text-sm font-semibold transition">सभी टेस्ट (${allTests.length})</button>`;
+
+      filterBar.innerHTML = `
+        <button data-tag="ALL" class="filter-btn px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold transition">सभी (${allTests.length})</button>
+        <button data-tag="PRACTICED" class="filter-btn px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold transition">✓ प्रैक्टिस किए (${doneCount})</button>
+        <button data-tag="PENDING" class="filter-btn px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold transition">⏳ बाकी (${pendingCount})</button>
+      `;
       tags.forEach(tag => {
-        filterBar.innerHTML += `<button data-tag="${tag}" class="filter-btn px-4 py-1.5 rounded-full text-xs sm:text-sm font-semibold transition">${tag}</button>`;
+        filterBar.innerHTML += `<button data-tag="${tag}" class="filter-btn px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold transition">${tag}</button>`;
       });
 
       document.querySelectorAll(".filter-btn").forEach(btn => {
@@ -448,18 +505,37 @@
     function updateFilterStyles() {
       document.querySelectorAll(".filter-btn").forEach(btn => {
         if (btn.dataset.tag === activeTag) {
-          btn.className = "filter-btn px-4 py-1.5 rounded-full text-xs sm:text-sm font-semibold bg-gradient-to-r from-indigo-600 to-blue-600 text-white shadow-lg shadow-indigo-500/25 transition";
+          btn.className = "filter-btn px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold bg-gradient-to-r from-indigo-600 to-blue-600 text-white shadow-lg shadow-indigo-500/25 transition";
         } else {
-          btn.className = "filter-btn px-4 py-1.5 rounded-full text-xs sm:text-sm font-semibold pill-surface hover:scale-105 transition";
+          btn.className = "filter-btn px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold pill-surface hover:scale-105 transition";
         }
       });
+    }
+
+    function togglePracticed(file, e) {
+      e.preventDefault();
+      e.stopPropagation();
+      if (practicedSet.has(file)) {
+        practicedSet.delete(file);
+      } else {
+        practicedSet.add(file);
+      }
+      savePracticed();
+      updateAnalytics();
+      buildFilters();
+      renderTests(searchInput.value);
     }
 
     function renderTests(filter = "") {
       grid.innerHTML = "";
       const query = filter.toLowerCase().trim();
       const filtered = allTests.filter(t => {
-        const matchesTag = activeTag === "ALL" || t.tag === activeTag;
+        const isDone = practicedSet.has(t.file);
+        let matchesTag = true;
+        if (activeTag === "PRACTICED") matchesTag = isDone;
+        else if (activeTag === "PENDING") matchesTag = !isDone;
+        else if (activeTag !== "ALL") matchesTag = t.tag === activeTag;
+
         const matchesQuery =
           t.title.toLowerCase().includes(query) ||
           t.subtitle.toLowerCase().includes(query) ||
@@ -471,7 +547,7 @@
       resultCount.textContent = `${filtered.length} मॉक टेस्ट उपलब्ध`;
 
       if (filtered.length === 0) {
-        statusMsg.textContent = "आपकी खोज के अनुसार कोई मॉक टेस्ट नहीं मिला।";
+        statusMsg.textContent = "इस सेक्शन में अभी कोई मॉक टेस्ट नहीं है।";
         retryBtn.classList.add("hidden");
         statusBox.classList.remove("hidden");
         return;
@@ -479,33 +555,41 @@
       statusBox.classList.add("hidden");
 
       filtered.forEach((test, i) => {
+        const isDone = practicedSet.has(test.file);
         const card = document.createElement("a");
         card.href = encodeURIComponent(test.file);
-        card.style.animationDelay = `${i * 60}ms`;
-        card.className = "group glass-card card-animate rounded-2xl p-6 flex flex-col justify-between";
+        card.style.animationDelay = `${i * 50}ms`;
+        card.className = `group glass-card glass-card-hover card-animate rounded-2xl p-6 flex flex-col justify-between ${isDone ? "ring-1 ring-emerald-400/50" : ""}`;
+
+        // टेस्ट खोलते ही अपने आप Practiced मार्क करें
+        card.addEventListener("click", () => {
+          practicedSet.add(test.file);
+          savePracticed();
+        });
+
         card.innerHTML = `
           <div>
             <div class="flex items-start justify-between gap-3 mb-4">
               <div class="w-12 h-12 rounded-2xl bg-gradient-to-br ${test.grad} text-white flex items-center justify-center text-2xl shadow-lg">
                 ${test.icon}
               </div>
-              <span class="text-[11px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-lg pill-surface">
-                ${test.tag}
-              </span>
+              <div class="flex items-center gap-1.5">
+                <button
+                  onclick="togglePracticed('${test.file.replace(/'/g, "\\'")}', event)"
+                  title="प्रैक्टिस स्टेटस बदलें"
+                  class="px-2.5 py-1 rounded-lg text-[11px] font-bold transition ${isDone ? "bg-emerald-500/20 text-emerald-400 border border-emerald-500/40" : "pill-surface text-muted hover:text-emerald-400"}"
+                >
+                  ${isDone ? "✓ प्रैक्टिस किया" : "○ मार्क करें"}
+                </button>
+              </div>
             </div>
-            <h2 class="text-lg font-bold group-hover:text-indigo-400 transition">
-              ${test.title}
-            </h2>
-            <p class="text-sm text-muted mt-1.5 leading-relaxed">
-              ${test.subtitle}
-            </p>
+            <h2 class="text-lg font-bold group-hover:text-indigo-400 transition">${test.title}</h2>
+            <p class="text-sm text-muted mt-1.5 leading-relaxed">${test.subtitle}</p>
           </div>
           <div class="mt-6 pt-4 border-t border-white/10 flex items-center justify-between">
-            <span class="text-xs font-medium text-muted flex items-center gap-1.5">
-              <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span> ऑनलाइन प्रैक्टिस
-            </span>
+            <span class="text-[11px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-lg pill-surface">${test.tag}</span>
             <span class="inline-flex items-center gap-1 text-sm font-bold text-indigo-400 group-hover:gap-2 transition-all">
-              टेस्ट शुरू करें <span>→</span>
+              ${isDone ? "दोबारा प्रैक्टिस करें" : "टेस्ट शुरू करें"} <span>→</span>
             </span>
           </div>
         `;
@@ -532,9 +616,7 @@
 
         allTests = htmlFiles.map((f, idx) => {
           const key = f.name.toLowerCase();
-          if (customInfo[key]) {
-            return { ...customInfo[key], file: f.name };
-          }
+          if (customInfo[key]) return { ...customInfo[key], file: f.name };
           return {
             title: formatFileName(f.name),
             subtitle: "ऑनलाइन मॉक टेस्ट एवं अभ्यास सेट",
@@ -547,6 +629,7 @@
 
         skeletonGrid.classList.add("hidden");
         navCount.innerHTML = `<span class="w-2 h-2 rounded-full bg-emerald-400"></span> कुल ${allTests.length} टेस्ट लाइव`;
+        updateAnalytics();
         buildFilters();
         renderTests();
       } catch (err) {
