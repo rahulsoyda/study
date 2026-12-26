@@ -1,0 +1,3023 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MP करंट अफेयर्स 2026 महा-मॉक टेस्ट (200 प्रश्न)</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Noto Sans Devanagari"', 'Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            50: '#f0f9ff',
+                            100: '#e0f2fe',
+                            500: '#0284c7',
+                            600: '#0369a1',
+                            700: '#075985',
+                            800: '#0c4a6e',
+                            900: '#0a3651',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Noto Sans Devanagari', sans-serif;
+            background-color: #f8fafc;
+            color: #0f172a;
+        }
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 6px;
+            height: 6px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: #f1f5f9;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: #cbd5e1;
+            border-radius: 4px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+            background: #94a3b8;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 min-h-screen text-slate-800 antialiased selection:bg-sky-500 selection:text-white flex flex-col">
+
+    <!-- Navbar Header -->
+    <header class="bg-slate-900 text-white shadow-md sticky top-0 z-30">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+            <div class="flex items-center space-x-3">
+                <div class="bg-sky-600 text-white font-bold p-2 rounded-lg text-lg tracking-wider">MP</div>
+                <div>
+                    <h1 class="font-bold text-base sm:text-lg leading-tight text-slate-100">MP करंट अफेयर्स 2026 महा-मॉक टेस्ट</h1>
+                    <p class="text-xs text-sky-400 hidden sm:block">जनवरी से नवंबर 2026 संपूर्ण निचोड़ (200 MCQs)</p>
+                </div>
+            </div>
+            <div id="header-right-status" class="hidden items-center space-x-3">
+                <span id="header-mode-badge" class="px-2.5 py-1 text-xs rounded-full bg-slate-800 text-sky-300 border border-sky-500/30 font-medium"></span>
+                <span id="header-timer-display" class="font-mono text-base font-bold bg-slate-800 px-3 py-1 rounded-md text-amber-400 border border-slate-700">00:00:00</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- MAIN CONTAINER -->
+    <main class="flex-grow max-w-7xl w-full mx-auto p-4 sm:p-6 lg:p-8 flex flex-col">
+
+        <!-- 1. START SCREEN -->
+        <section id="start-screen" class="space-y-6">
+            <!-- Hero Header Card -->
+            <div class="bg-gradient-to-r from-slate-900 via-sky-950 to-slate-900 text-white rounded-2xl p-6 sm:p-8 shadow-xl border border-slate-800">
+                <div class="inline-flex items-center space-x-2 bg-sky-500/20 text-sky-300 border border-sky-400/30 px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold mb-4">
+                    <span>⚡ 200 प्रश्न | जनवरी–नवंबर 2026 संपूर्ण निचोड़</span>
+                </div>
+                <h2 class="text-2xl sm:text-4xl font-extrabold tracking-tight mb-3 text-white">म.प्र. करंट अफेयर्स 2026 परीक्षा पोर्टल</h2>
+                <p class="text-slate-300 text-sm sm:text-base max-w-3xl leading-relaxed">
+                    MPPSC, MP Police SI, Sub-Inspector, Constable, Vyapam/MPESB एवं अन्य सभी राज्य स्तरीय प्रतियोगी परीक्षाओं हेतु 100% सटीक, अद्यतन (Updated) एवं व्याख्या सहित 200 परीक्षा-उपयोगी प्रश्न।
+                </p>
+            </div>
+
+            <!-- Test Options & Selection Grid -->
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+                <!-- Select Test Mode & Test Type -->
+                <div class="lg:col-span-2 bg-white rounded-2xl p-6 shadow-sm border border-slate-200/80 space-y-6">
+                    <h3 class="text-lg font-bold text-slate-800 border-b pb-3 border-slate-100 flex items-center gap-2">
+                        <span>🎯 1. टेस्ट पैटर्न एवं सेट चुनें</span>
+                    </h3>
+
+                    <!-- Test Selection Cards -->
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                        <label class="relative flex flex-col p-4 bg-slate-50 rounded-xl border-2 border-sky-600 cursor-pointer transition hover:bg-sky-50/50" id="card-test-full">
+                            <input type="radio" name="test-scope" value="full" checked class="sr-only" onchange="updateTestSelectionUI()">
+                            <span class="text-xs uppercase tracking-wider font-bold text-sky-600 mb-1">सर्वश्रेष्ठ अभ्यास</span>
+                            <span class="font-bold text-slate-900 text-sm sm:text-base mb-1">संपूर्ण महा-टेस्ट</span>
+                            <span class="text-xs text-slate-500">सभी 200 प्रश्न • 120 मिनट</span>
+                        </label>
+
+                        <label class="relative flex flex-col p-4 bg-slate-50 rounded-xl border-2 border-slate-200 cursor-pointer transition hover:bg-sky-50/50" id="card-test-set1">
+                            <input type="radio" name="test-scope" value="set1" class="sr-only" onchange="updateTestSelectionUI()">
+                            <span class="text-xs uppercase tracking-wider font-bold text-indigo-600 mb-1">भाग - 1</span>
+                            <span class="font-bold text-slate-900 text-sm sm:text-base mb-1">सेट 1 (1–100)</span>
+                            <span class="text-xs text-slate-500">100 प्रश्न • 60 मिनट</span>
+                        </label>
+
+                        <label class="relative flex flex-col p-4 bg-slate-50 rounded-xl border-2 border-slate-200 cursor-pointer transition hover:bg-sky-50/50" id="card-test-set2">
+                            <input type="radio" name="test-scope" value="set2" class="sr-only" onchange="updateTestSelectionUI()">
+                            <span class="text-xs uppercase tracking-wider font-bold text-emerald-600 mb-1">भाग - 2</span>
+                            <span class="font-bold text-slate-900 text-sm sm:text-base mb-1">सेट 2 (101–200)</span>
+                            <span class="text-xs text-slate-500">100 प्रश्न • 60 मिनट</span>
+                        </label>
+                    </div>
+
+                    <!-- Topic Wise Drill Selector -->
+                    <div class="pt-2">
+                        <label class="block text-sm font-semibold text-slate-700 mb-2">या विषयवार अभ्यास चुनें (25 प्रश्न प्रति विषय):</label>
+                        <select id="topic-select" class="w-full bg-slate-50 border border-slate-300 text-slate-800 text-sm rounded-xl p-3 focus:ring-2 focus:ring-sky-500 focus:border-sky-500 outline-none transition" onchange="onTopicSelectChanged()">
+                            <option value="all" selected>-- सभी 8 विषय (पूरा टेस्ट) --</option>
+                            <option value="1">1. मंत्रिमंडल, राजनीति, चुनाव एवं नियुक्तियाँ (25 Qs)</option>
+                            <option value="2">2. प्रमुख योजनाएँ एवं अभियान 2025-26 (25 Qs)</option>
+                            <option value="3">3. मध्य प्रदेश बजट 2026-27 एवं कृषि वर्ष 2026 (25 Qs)</option>
+                            <option value="4">4. प्रमुख पुरस्कार, सम्मान एवं निधन (25 Qs)</option>
+                            <option value="5">5. सांस्कृतिक विरासत, यूनेस्को एवं स्वच्छ सर्वेक्षण (25 Qs)</option>
+                            <option value="6">6. खेलकूद एवं मध्य प्रदेश खेल पुरस्कार (25 Qs)</option>
+                            <option value="7">7. मध्य प्रदेश के जीआई टैग (GI Tags) (25 Qs)</option>
+                            <option value="8">8. UCC, रक्षा, अधोसंरचना एवं MP SI Pre 2026 विशेष (25 Qs)</option>
+                        </select>
+                    </div>
+
+                    <!-- Mode Toggle (Exam vs Practice) -->
+                    <div class="pt-4 border-t border-slate-100">
+                        <h4 class="text-sm font-bold text-slate-800 mb-3">⚙️ 2. टेस्ट मोड चुनें</h4>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <label class="flex items-start p-3.5 bg-slate-50 rounded-xl border border-slate-200 cursor-pointer hover:border-sky-300">
+                                <input type="radio" name="test-mode" value="exam" checked class="mt-1 text-sky-600 focus:ring-sky-500">
+                                <div class="ml-3">
+                                    <span class="block text-sm font-bold text-slate-900">एग्जाम मोड (Exam Mode)</span>
+                                    <span class="block text-xs text-slate-500 leading-tight">टाइमर के साथ असली परीक्षा का अनुभव। उत्तर व व्याख्या अंत में दिखेंगे।</span>
+                                </div>
+                            </label>
+                            <label class="flex items-start p-3.5 bg-slate-50 rounded-xl border border-slate-200 cursor-pointer hover:border-sky-300">
+                                <input type="radio" name="test-mode" value="practice" class="mt-1 text-sky-600 focus:ring-sky-500">
+                                <div class="ml-3">
+                                    <span class="block text-sm font-bold text-slate-900">प्रैक्टिस मोड (Practice Mode)</span>
+                                    <span class="block text-xs text-slate-500 leading-tight">प्रत्येक उत्तर का तुरंत सही/गलत उत्तर व व्याख्या प्राप्त करें।</span>
+                                </div>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- CTA Button -->
+                    <button onclick="startTest()" class="w-full py-4 bg-sky-600 hover:bg-sky-700 text-white font-bold text-lg rounded-xl shadow-lg shadow-sky-600/25 transition transform active:scale-[0.99] flex items-center justify-center gap-2">
+                        <span>🚀 टेस्ट शुरू करें</span>
+                    </button>
+                </div>
+
+                <!-- Topic Overview & Instructions Sidebar -->
+                <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200/80 space-y-4 flex flex-col justify-between">
+                    <div>
+                        <h3 class="text-base font-bold text-slate-800 border-b pb-3 border-slate-100 flex items-center gap-2">
+                            <span>📚 8 विषय सूची (200 Qs)</span>
+                        </h3>
+                        <ul class="text-xs text-slate-600 space-y-2.5 mt-3">
+                            <li class="flex items-center justify-between p-2 bg-slate-50 rounded-lg">
+                                <span>1. मंत्रिमंडल, राजनीति व नियुक्तियाँ</span>
+                                <span class="font-bold text-sky-600 bg-sky-100 px-2 py-0.5 rounded">25 Qs</span>
+                            </li>
+                            <li class="flex items-center justify-between p-2 bg-slate-50 rounded-lg">
+                                <span>2. प्रमुख योजनाएँ एवं अभियान</span>
+                                <span class="font-bold text-sky-600 bg-sky-100 px-2 py-0.5 rounded">25 Qs</span>
+                            </li>
+                            <li class="flex items-center justify-between p-2 bg-slate-50 rounded-lg">
+                                <span>3. म.प्र. बजट 2026-27 व कृषि वर्ष</span>
+                                <span class="font-bold text-sky-600 bg-sky-100 px-2 py-0.5 rounded">25 Qs</span>
+                            </li>
+                            <li class="flex items-center justify-between p-2 bg-slate-50 rounded-lg">
+                                <span>4. प्रमुख पुरस्कार, सम्मान एवं निधन</span>
+                                <span class="font-bold text-sky-600 bg-sky-100 px-2 py-0.5 rounded">25 Qs</span>
+                            </li>
+                            <li class="flex items-center justify-between p-2 bg-slate-50 rounded-lg">
+                                <span>5. सांस्कृतिक विरासत व यूनेस्को</span>
+                                <span class="font-bold text-sky-600 bg-sky-100 px-2 py-0.5 rounded">25 Qs</span>
+                            </li>
+                            <li class="flex items-center justify-between p-2 bg-slate-50 rounded-lg">
+                                <span>6. खेलकूद एवं खेल पुरस्कार 2026</span>
+                                <span class="font-bold text-sky-600 bg-sky-100 px-2 py-0.5 rounded">25 Qs</span>
+                            </li>
+                            <li class="flex items-center justify-between p-2 bg-slate-50 rounded-lg">
+                                <span>7. मध्य प्रदेश के जीआई टैग (GI Tags)</span>
+                                <span class="font-bold text-sky-600 bg-sky-100 px-2 py-0.5 rounded">25 Qs</span>
+                            </li>
+                            <li class="flex items-center justify-between p-2 bg-slate-50 rounded-lg">
+                                <span>8. UCC, रक्षा व MP SI Pre विशेष</span>
+                                <span class="font-bold text-sky-600 bg-sky-100 px-2 py-0.5 rounded">25 Qs</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="bg-amber-50 border border-amber-200 rounded-xl p-3.5 text-xs text-amber-800 space-y-1">
+                        <p class="font-bold">ℹ️ निर्देश:</p>
+                        <p>• प्रत्येक प्रश्न का 1 अंक है। ऋणात्मक अंकन (Negative Marking) नहीं है।</p>
+                        <p>• आप कभी भी टेस्ट सबमिट कर परिणाम देख सकते हैं।</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. LIVE EXAM DASHBOARD -->
+        <section id="exam-dashboard" class="hidden flex-grow flex flex-col space-y-4">
+
+            <!-- Sub Top Bar -->
+            <div class="bg-white rounded-xl p-4 shadow-sm border border-slate-200 flex items-center justify-between">
+                <div class="flex items-center space-x-3">
+                    <span id="exam-progress-text" class="text-sm font-bold bg-sky-100 text-sky-800 px-3 py-1 rounded-full">प्रश्न 1 / 200</span>
+                    <span id="exam-timer-inline" class="text-sm font-mono font-bold text-amber-600 bg-amber-50 px-2.5 py-1 rounded-md border border-amber-200">60:00</span>
+                    <button onclick="toggleTimerPause()" id="pause-btn" class="text-xs bg-slate-100 hover:bg-slate-200 px-2.5 py-1 rounded text-slate-700 font-medium">पॉज़ करें</button>
+                </div>
+                <div>
+                    <!-- Mobile Drawer Toggle -->
+                    <button onclick="toggleMobilePalette()" class="lg:hidden px-3 py-1.5 bg-slate-800 text-white text-xs font-bold rounded-lg flex items-center gap-1">
+                        <span>📊 प्रश्न ग्रिड</span>
+                    </button>
+                </div>
+            </div>
+
+            <div class="flex-grow grid grid-cols-1 lg:grid-cols-4 gap-6">
+
+                <!-- MAIN QUESTION CARD -->
+                <div class="lg:col-span-3 bg-white rounded-2xl p-5 sm:p-7 shadow-sm border border-slate-200/90 flex flex-col justify-between">
+                    <div>
+                        <!-- Header info badges -->
+                        <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-100 pb-3 mb-4">
+                            <div class="flex items-center space-x-2">
+                                <span id="q-set-badge" class="text-xs font-bold bg-indigo-50 text-indigo-700 px-2.5 py-1 rounded-md border border-indigo-100">सेट 1</span>
+                                <span id="q-topic-badge" class="text-xs font-semibold bg-slate-100 text-slate-700 px-2.5 py-1 rounded-md">Topic</span>
+                            </div>
+                            <span class="text-xs text-slate-400 font-medium">अंक: 1.0</span>
+                        </div>
+
+                        <!-- Question Text -->
+                        <div class="mb-6">
+                            <h3 id="q-text" class="text-lg sm:text-xl font-bold text-slate-900 leading-snug">
+                                प्रश्न लोड हो रहा है...
+                            </h3>
+                        </div>
+
+                        <!-- Options Container -->
+                        <div id="options-container" class="space-y-3 mb-6">
+                            <!-- Option cards inserted by JS -->
+                        </div>
+
+                        <!-- Instant Feedback Box (Practice Mode) -->
+                        <div id="practice-feedback-box" class="hidden p-4 rounded-xl text-sm mb-4 transition-all">
+                            <div id="feedback-status" class="font-bold mb-1 text-base"></div>
+                            <div id="feedback-explanation" class="text-slate-700"></div>
+                        </div>
+                    </div>
+
+                    <!-- Footer Action Controls -->
+                    <div class="pt-4 border-t border-slate-100 flex flex-wrap items-center justify-between gap-3">
+                        <div class="flex items-center space-x-2">
+                            <button onclick="prevQuestion()" id="btn-prev" class="px-4 py-2 bg-slate-100 hover:bg-slate-200 text-slate-700 font-medium text-sm rounded-xl transition">
+                                ⬅️ पिछला
+                            </button>
+                            <button onclick="toggleMarkReview()" id="btn-review" class="px-4 py-2 bg-purple-50 hover:bg-purple-100 text-purple-700 font-semibold text-sm rounded-xl border border-purple-200 transition">
+                                🔖 मार्क करें
+                            </button>
+                            <button onclick="clearCurrentSelection()" class="px-3 py-2 text-slate-500 hover:text-slate-700 font-medium text-xs rounded-xl transition">
+                                🧹 साफ़ करें
+                            </button>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <button onclick="nextQuestion()" id="btn-next" class="px-5 py-2.5 bg-sky-600 hover:bg-sky-700 text-white font-bold text-sm rounded-xl shadow transition">
+                                अगला ➡️
+                            </button>
+                            <button onclick="confirmSubmitTest()" class="px-4 py-2.5 bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-sm rounded-xl shadow transition">
+                                सबमिट करें ✨
+                            </button>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- DESKTOP QUESTION PALETTE SIDEBAR -->
+                <div class="hidden lg:flex flex-col bg-white rounded-2xl p-5 shadow-sm border border-slate-200/90 h-full">
+                    <h4 class="font-bold text-slate-800 text-sm mb-3 pb-2 border-b border-slate-100">प्रश्न पैलेट (Question Palette)</h4>
+
+                    <!-- Color Legend -->
+                    <div class="grid grid-cols-2 gap-2 text-xs mb-4">
+                        <div class="flex items-center space-x-1.5"><span class="w-3 h-3 rounded-full bg-emerald-500 inline-block"></span><span>उत्तर दिया (<span id="count-answered">0</span>)</span></div>
+                        <div class="flex items-center space-x-1.5"><span class="w-3 h-3 rounded-full bg-purple-500 inline-block"></span><span>रिव्यू (<span id="count-review">0</span>)</span></div>
+                        <div class="flex items-center space-x-1.5"><span class="w-3 h-3 rounded-full bg-slate-200 inline-block"></span><span>अनदेखा (<span id="count-unanswered">0</span>)</span></div>
+                        <div class="flex items-center space-x-1.5"><span class="w-3 h-3 rounded-full bg-sky-500 inline-block"></span><span>वर्तमान</span></div>
+                    </div>
+
+                    <!-- Question Grid -->
+                    <div id="desktop-grid" class="flex-grow overflow-y-auto max-h-[420px] custom-scrollbar grid grid-cols-5 gap-2 p-1">
+                        <!-- Grid buttons generated by JS -->
+                    </div>
+
+                    <div class="mt-4 pt-3 border-t border-slate-100">
+                        <button onclick="confirmSubmitTest()" class="w-full py-2.5 bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-bold rounded-xl transition shadow">
+                            अंतिम सबमिट
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- MOBILE SLIDE-OUT PALETTE DRAWER -->
+        <div id="mobile-drawer" class="fixed inset-0 bg-slate-900/60 z-50 hidden lg:hidden flex justify-end">
+            <div class="bg-white w-4/5 max-w-xs h-full p-5 flex flex-col justify-between shadow-2xl overflow-y-auto">
+                <div>
+                    <div class="flex items-center justify-between pb-3 border-b mb-4">
+                        <h4 class="font-bold text-slate-800">प्रश्न पैलेट</h4>
+                        <button onclick="toggleMobilePalette()" class="text-slate-500 hover:text-slate-800 font-bold text-lg">✕</button>
+                    </div>
+                    <div id="mobile-grid" class="grid grid-cols-4 gap-2">
+                        <!-- Grid buttons generated by JS -->
+                    </div>
+                </div>
+                <div class="pt-4 border-t mt-4">
+                    <button onclick="confirmSubmitTest()" class="w-full py-3 bg-emerald-600 text-white font-bold text-sm rounded-xl">
+                        सबमिट टेस्ट
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- 3. COMPREHENSIVE RESULT & ANALYTICS SCREEN -->
+        <section id="result-screen" class="hidden space-y-6">
+
+            <!-- Summary Top Card -->
+            <div class="bg-gradient-to-r from-slate-900 via-sky-950 to-slate-900 text-white rounded-2xl p-6 sm:p-8 shadow-xl">
+                <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+                    <div>
+                        <span class="inline-block bg-emerald-500/20 text-emerald-300 border border-emerald-500/30 px-3 py-1 rounded-full text-xs font-bold mb-2">🎉 टेस्ट संपन्न! रिपोर्ट कार्ड</span>
+                        <h2 class="text-2xl sm:text-3xl font-extrabold">आपका कुल स्कोर: <span id="res-score-display" class="text-emerald-400">0 / 200</span></h2>
+                        <p id="res-subtitle" class="text-slate-300 text-sm mt-1">आपकी तैयारी का विस्तृत विश्लेषण नीचे देखें।</p>
+                    </div>
+
+                    <div class="flex items-center space-x-4 bg-white/10 p-4 rounded-xl backdrop-blur-sm border border-white/10">
+                        <div class="text-center">
+                            <span class="block text-2xl font-black text-amber-300" id="res-accuracy-pct">0%</span>
+                            <span class="text-xs text-slate-300">सटीकता (Accuracy)</span>
+                        </div>
+                        <div class="h-8 w-px bg-white/20"></div>
+                        <div class="text-center">
+                            <span class="block text-2xl font-black text-sky-300" id="res-percentage">0%</span>
+                            <span class="text-xs text-slate-300">प्रतिशत (Score %)</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Stats KPI Cards -->
+            <div class="grid grid-cols-2 sm:grid-cols-5 gap-4">
+                <div class="bg-white p-4 rounded-xl border border-slate-200 shadow-sm text-center">
+                    <span class="text-xs text-slate-500 font-semibold block">कुल प्रश्न</span>
+                    <span id="res-total-q" class="text-xl font-bold text-slate-800">200</span>
+                </div>
+                <div class="bg-emerald-50 p-4 rounded-xl border border-emerald-200 shadow-sm text-center">
+                    <span class="text-xs text-emerald-700 font-semibold block">सही (Correct)</span>
+                    <span id="res-correct-q" class="text-xl font-bold text-emerald-600">0</span>
+                </div>
+                <div class="bg-rose-50 p-4 rounded-xl border border-rose-200 shadow-sm text-center">
+                    <span class="text-xs text-rose-700 font-semibold block">गलत (Incorrect)</span>
+                    <span id="res-wrong-q" class="text-xl font-bold text-rose-600">0</span>
+                </div>
+                <div class="bg-slate-100 p-4 rounded-xl border border-slate-200 shadow-sm text-center">
+                    <span class="text-xs text-slate-600 font-semibold block">छूटे हुए (Skipped)</span>
+                    <span id="res-skipped-q" class="text-xl font-bold text-slate-700">0</span>
+                </div>
+                <div class="bg-sky-50 p-4 rounded-xl border border-sky-200 shadow-sm text-center col-span-2 sm:col-span-1">
+                    <span class="text-xs text-sky-700 font-semibold block">समय लिया गया</span>
+                    <span id="res-time-taken" class="text-xl font-bold text-sky-600">00:00</span>
+                </div>
+            </div>
+
+            <!-- Topic Wise Performance Chart/Breakdown -->
+            <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200">
+                <h3 class="text-base font-bold text-slate-800 mb-4 flex items-center gap-2">
+                    <span>📊 विषयवार प्रदर्शन विश्लेषण (Topic-wise Performance)</span>
+                </h3>
+                <div id="topic-performance-list" class="space-y-3">
+                    <!-- Dynamic topic progress bars inserted by JS -->
+                </div>
+            </div>
+
+            <!-- Detailed Question Review Section -->
+            <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200 space-y-4">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b pb-4 border-slate-100">
+                    <h3 class="text-base font-bold text-slate-800">🔍 विस्तृत उत्तर एवं व्याख्या (Detailed Review)</h3>
+
+                    <!-- Filter buttons -->
+                    <div class="flex flex-wrap items-center gap-2" id="review-filter-buttons">
+                        <button onclick="filterReview('all')" class="px-3 py-1 text-xs font-bold rounded-lg bg-sky-600 text-white" id="rf-all">सभी</button>
+                        <button onclick="filterReview('wrong')" class="px-3 py-1 text-xs font-bold rounded-lg bg-slate-100 text-slate-600 hover:bg-rose-100 hover:text-rose-700" id="rf-wrong">केवल गलत</button>
+                        <button onclick="filterReview('correct')" class="px-3 py-1 text-xs font-bold rounded-lg bg-slate-100 text-slate-600 hover:bg-emerald-100 hover:text-emerald-700" id="rf-correct">केवल सही</button>
+                        <button onclick="filterReview('skipped')" class="px-3 py-1 text-xs font-bold rounded-lg bg-slate-100 text-slate-600" id="rf-skipped">छूटे हुए</button>
+                    </div>
+                </div>
+
+                <div id="review-questions-list" class="space-y-4 max-h-[600px] overflow-y-auto custom-scrollbar pr-2">
+                    <!-- Review cards generated by JS -->
+                </div>
+            </div>
+
+            <!-- Bottom Action Buttons -->
+            <div class="flex flex-wrap items-center justify-center gap-4 pt-4">
+                <button onclick="reattemptWrongSkipped()" class="px-6 py-3 bg-amber-500 hover:bg-amber-600 text-white font-bold text-sm rounded-xl shadow-md transition">
+                    🔄 केवल गलत/छूटे प्रश्नों का पुनः टेस्ट दें
+                </button>
+                <button onclick="resetToHome()" class="px-6 py-3 bg-slate-800 hover:bg-slate-900 text-white font-bold text-sm rounded-xl shadow-md transition">
+                    🏠 मुख्य पृष्ठ पर जाएं
+                </button>
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 text-slate-400 text-xs py-4 text-center border-t border-slate-800 mt-auto">
+        <p>© 2026 MP Current Affairs Mega Portal • 200 Questions Edition</p>
+    </footer>
+
+    <!-- SCRIPT: DATABASE & LOGIC -->
+    <script>
+        // ==========================================
+        // 200 FACTUAL MP CURRENT AFFAIRS 2026 MCQS
+        // ==========================================
+        const questionBank = [
+            // TOPIC 1: मंत्रिमंडल, राजनीति, चुनाव एवं नियुक्तियाँ (1-25)
+            {
+                id: 1,
+                topicId: 1,
+                topic: "मंत्रिमंडल, राजनीति, चुनाव एवं नियुक्तियाँ",
+                set: "सेट 1 (1–100)",
+                question: "91वें संविधान संशोधन 2003 के अनुसार मध्य प्रदेश की 230 सदस्यीय विधानसभा में मुख्यमंत्री सहित अधिकतम कितने मंत्री हो सकते हैं?",
+                options: ["30 मंत्री", "34 मंत्री", "36 मंत्री", "32 मंत्री"],
+                correct: 1,
+                explanation: "91वें संशोधन के अनुसार मंत्रिपरिषद का आकार विधानसभा की कुल सीट (230) का अधिकतम 15% (34 मंत्री) तथा न्यूनतम 12 मंत्री हो सकता है।"
+            },
+            {
+                id: 2,
+                topicId: 1,
+                topic: "मंत्रिमंडल, राजनीति, चुनाव एवं नियुक्तियाँ",
+                set: "सेट 1 (1–100)",
+                question: "मध्य प्रदेश के वर्तमान मुख्यमंत्री डॉ. मोहन यादव का निर्वाचन क्षेत्र कौन-सा है तथा वे व्यक्तिगत रूप से राज्य के कौन-से मुख्यमंत्री हैं?",
+                options: ["उज्जैन उत्तर, 18वें", "उज्जैन दक्षिण, 19वें", "इंदौर-3, 20वें", "रतलाम शहर, 19वें"],
+                correct: 1,
+                explanation: "डॉ. मोहन यादव उज्जैन दक्षिण सीट से विधायक हैं। वे व्यक्तिगत रूप से 19वें तथा शपथ के क्रमानुसार 33वें मुख्यमंत्री हैं।"
+            },
+            {
+                id: 3,
+                topicId: 1,
+                topic: "मंत्रिमंडल, राजनीति, चुनाव एवं नियुक्तियाँ",
+                set: "सेट 1 (1–100)",
+                question: "जुलाई 2026 में मुख्यमंत्री डॉ. मोहन यादव ने किस विभाग का प्रत्यक्ष प्रभार स्वयं संभाला, जो पहले लखन पटेल के पास था?",
+                options: ["जल संसाधन विभाग", "पशुपालन एवं डेयरी विभाग", "नवीन एवं नवकरणीय ऊर्जा", "कुटीर एवं ग्रामोद्योग"],
+                correct: 1,
+                explanation: "जुलाई 2026 में सीएम मोहन यादव ने पशुपालन व डेयरी विभाग स्वयं संभाला और लखन पटेल को आनंद विभाग का प्रभार दिया गया।"
+            },
+            {
+                id: 4,
+                topicId: 1,
+                topic: "मंत्रिमंडल, राजनीति, चुनाव एवं नियुक्तियाँ",
+                set: "सेट 1 (1–100)",
+                question: "मध्य प्रदेश के वर्तमान उपमुख्यमंत्री जगदीश देवड़ा का निर्वाचन क्षेत्र मंदसौर है, वे किस विभाग के मंत्री हैं?",
+                options: ["लोक स्वास्थ्य एवं परिवार कल्याण", "वित्त एवं वाणिज्य कर", "गृह एवं सामान्य प्रशासन", "पंचायत एवं ग्रामीण विकास"],
+                correct: 1,
+                explanation: "उपमुख्यमंत्री जगदीश देवड़ा मंदसौर से विधायक हैं और राज्य के वित्त तथा वाणिज्य कर मंत्री हैं।"
+            },
+            {
+                id: 5,
+                topicId: 1,
+                topic: "मंत्रिमंडल, राजनीति, चुनाव एवं नियुक्तियाँ",
+                set: "सेट 1 (1–100)",
+                question: "रीवा सीट से विधायक तथा मध्य प्रदेश के उपमुख्यमंत्री राजेन्द्र शुक्ल के पास कौन-सा मुख्य विभाग है?",
+                options: ["जनजातीय कार्य विभाग", "लोक स्वास्थ्य एवं परिवार कल्याण तथा चिकित्सा शिक्षा", "नगरीय विकास एवं आवास", "उच्च शिक्षा विभाग"],
+                correct: 1,
+                explanation: "उपमुख्यमंत्री राजेन्द्र शुक्ल के पास लोक स्वास्थ्य एवं परिवार कल्याण तथा चिकित्सा शिक्षा विभाग है।"
+            },
+            {
+                id: 6,
+                topicId: 1,
+                topic: "मंत्रिमंडल, राजनीति, चुनाव एवं नियुक्तियाँ",
+                set: "सेट 1 (1–100)",
+                question: "कैलाश विजयवर्गीय (इंदौर) म.प्र. सरकार में किस विभाग के कैबिनेट मंत्री हैं?",
+                options: ["नगरीय विकास एवं आवास तथा संसदीय कार्य", "लोक निर्माण विभाग (PWD)", "किसान कल्याण एवं कृषि विकास", "खाद्य नागरिक आपूर्ति"],
+                correct: 0,
+                explanation: "कैलाश विजयवर्गीय नगरीय विकास एवं आवास तथा संसदीय कार्य विभाग के कैबिनेट मंत्री हैं।"
+            },
+            {
+                id: 7,
+                topicId: 1,
+                topic: "मंत्रिमंडल, राजनीति, चुनाव एवं नियुक्तियाँ",
+                set: "सेट 1 (1–100)",
+                question: "जबलपुर से कैबिनेट मंत्री राकेश सिंह के पास कौन सा महत्वपूर्ण विभाग है?",
+                options: ["लोक निर्माण विभाग (PWD)", "परिवहन विभाग", "ऊर्जा विभाग", "सहकारिता विभाग"],
+                correct: 0,
+                explanation: "राकेश सिंह जबलपुर से विधायक हैं और वर्तमान में लोक निर्माण विभाग (PWD) के कैबिनेट मंत्री हैं।"
+            },
+            {
+                id: 8,
+                topicId: 1,
+                topic: "मंत्रिमंडल, राजनीति, चुनाव एवं नियुक्तियाँ",
+                set: "सेट 1 (1–100)",
+                question: "16वीं विधानसभा (अगस्त 2026 की स्थिति) में भारतीय जनता पार्टी (BJP) एवं कांग्रेस (INC) की सीटों की संख्या कितनी है?",
+                options: ["BJP 163, INC 66", "BJP 164, INC 65", "BJP 165, INC 64", "BJP 160, INC 68"],
+                correct: 1,
+                explanation: "उपचुनावों के बाद अगस्त 2026 की स्थिति में BJP 164 सीट, INC 65 सीट और BAP 1 सीट पर है।"
+            },
+            {
+                id: 9,
+                topicId: 1,
+                topic: "मंत्रिमंडल, राजनीति, चुनाव एवं नियुक्तियाँ",
+                set: "सेट 1 (1–100)",
+                question: "16वीं मध्य प्रदेश विधानसभा में कुल कितनी महिला विधायक निर्वाचित हुई हैं?",
+                options: ["20 महिला विधायक", "27 महिला विधायक", "31 महिला विधायक", "23 महिला विधायक"],
+                correct: 1,
+                explanation: "16वीं विधानसभा में कुल 27 महिला विधायक चुनी गई हैं (जिसमें 4 SC तथा 10 ST वर्ग से हैं)।"
+            },
+            {
+                id: 10,
+                topicId: 1,
+                topic: "मंत्रिमंडल, राजनीति, चुनाव एवं नियुक्तियाँ",
+                set: "सेट 1 (1–100)",
+                question: "18वीं लोकसभा चुनाव 2024 में मध्य प्रदेश से कुल कितनी महिला सांसद चुनकर लोकसभा पहुंची हैं?",
+                options: ["4 महिला सांसद", "5 महिला सांसद", "6 महिला सांसद", "8 महिला सांसद"],
+                correct: 2,
+                explanation: "18वीं लोकसभा में MP से 6 महिला सांसद हैं: लता वानखेड़े, संध्या राय, हिमाद्री सिंह, अनीता नागर सिंह, भारती पारधी व सावित्री ठाकुर।"
+            },
+            {
+                id: 11,
+                topicId: 1,
+                topic: "मंत्रिमंडल, राजनीति, चुनाव एवं नियुक्तियाँ",
+                set: "सेट 1 (1–100)",
+                question: "केंद्रीय मंत्रिपरिषद (मोदी 3.0) में मध्य प्रदेश से कुल कितने सांसदों को मंत्री पद दिया गया है?",
+                options: ["5 सांसद", "6 सांसद", "7 सांसद", "8 सांसद"],
+                correct: 2,
+                explanation: "केंद्र सरकार में MP से 7 मंत्री हैं: शिवराज सिंह चौहान, डॉ. वीरेंद्र कुमार, ज्योतिरादित्य सिंधिया, सावित्री ठाकुर, दुर्गादास उइके, डॉ. एल. मुरुगन, जॉर्ज कुरियन।"
+            },
+            {
+                id: 12,
+                topicId: 1,
+                topic: "मंत्रिमंडल, राजनीति, चुनाव एवं नियुक्तियाँ",
+                set: "सेट 1 (1–100)",
+                question: "16वीं विधानसभा चुनाव 2023 में मध्य प्रदेश में कुल कितने प्रतिशत रिकॉर्ड मतदान हुआ?",
+                options: ["75.63%", "77.15%", "78.21%", "76.03%"],
+                correct: 1,
+                explanation: "16वीं विधानसभा चुनाव में कुल 77.15% मतदान दर्ज हुआ, जो 2018 के चुनाव से 2.10% अधिक था।"
+            },
+            {
+                id: 13,
+                topicId: 1,
+                topic: "मंत्रिमंडल, राजनीति, चुनाव एवं नियुक्तियाँ",
+                set: "सेट 1 (1–100)",
+                question: "2023 के विधानसभा चुनाव में मध्य प्रदेश के किस जिले में सर्वाधिक मतदान प्रतिशत (86.29%) दर्ज किया गया?",
+                options: ["इंदौर जिला", "सिवनी जिला", "छिंदवाड़ा जिला", "रतलाम जिला"],
+                correct: 1,
+                explanation: "सर्वाधिक मतदान प्रतिशत सिवनी जिले (86.29%) में रहा, जबकि न्यूनतम मतदान अलीराजपुर जिले (61.81%) में हुआ।"
+            },
+            {
+                id: 14,
+                topicId: 1,
+                topic: "मंत्रिमंडल, राजनीति, चुनाव एवं नियुक्तियाँ",
+                set: "सेट 1 (1–100)",
+                question: "18वीं लोकसभा चुनाव 2024 में मध्य प्रदेश की सभी 29 सीटों पर BJP ने जीत दर्ज की। देश में सबसे बड़ी जीत का रिकॉर्ड किस सीट से बना?",
+                options: ["विदिशा (शिवराज सिंह)", "इंदौर (शंकर लालवानी)", "गुना (ज्योतिरादित्य सिंधिया)", "खजुराहो (वी.डी. शर्मा)"],
+                correct: 1,
+                explanation: "इंदौर से शंकर लालवानी ने 11.75 लाख से अधिक मतों के रिकॉर्ड अंतर से ऐतिहासिक जीत हासिल की।"
+            },
+            {
+                id: 15,
+                topicId: 1,
+                topic: "मंत्रिमंडल, राजनीति, चुनाव एवं नियुक्तियाँ",
+                set: "सेट 1 (1–100)",
+                question: "मुख्यमंत्री डॉ. मोहन यादव ने जनवरी 2026 में किस अंतरराष्ट्रीय मंच/सम्मेलन में भाग लेने हेतु स्विट्जरलैंड (दावोस) की यात्रा की?",
+                options: ["G-20 शिखर सम्मेलन", "विश्व आर्थिक मंच (WEF) की वार्षिक बैठक", "यूनेस्को विश्व धरोहर सम्मेलन", "कॉप-30 जलवायु सम्मेलन"],
+                correct: 1,
+                explanation: "सीएम डॉ. मोहन यादव ने 19-23 जनवरी 2026 तक दावोस (स्विट्जरलैंड) में विश्व आर्थिक मंच (World Economic Forum) में भाग लिया।"
+            },
+            {
+                id: 16,
+                topicId: 1,
+                topic: "मंत्रिमंडल, राजनीति, चुनाव एवं नियुक्तियाँ",
+                set: "सेट 1 (1–100)",
+                question: "मध्य प्रदेश के 30वें मुख्य न्यायाधीश के रूप में सितंबर 2026 में किसने पदभार ग्रहण किया?",
+                options: ["न्यायमूर्ति सुरेश कुमार कैत", "न्यायमूर्ति अल्पेश यशवंत कोगजे", "न्यायमूर्ति विवेक रूसिया", "न्यायमूर्ति सत्येन्द्र कुमार सिंह"],
+                correct: 1,
+                explanation: "न्यायमूर्ति अल्पेश यशवंत कोगजे ने 10 सितंबर 2026 को शपथ लेकर 11 सितंबर 2026 से म.प्र. के 30वें मुख्य न्यायाधीश का प्रभार संभाला।"
+            },
+            {
+                id: 17,
+                topicId: 1,
+                topic: "मंत्रिमंडल, राजनीति, चुनाव एवं नियुक्तियाँ",
+                set: "सेट 1 (1–100)",
+                question: "16वीं मध्य प्रदेश विधानसभा के 19वें अध्यक्ष के रूप में कौन पदस्थ हैं?",
+                options: ["गोपाल भार्गव", "नरेन्द्र सिंह तोमर", "गौतम टेटवाल", "विश्वास सारंग"],
+                correct: 1,
+                explanation: "पूर्व केंद्रीय मंत्री नरेन्द्र सिंह तोमर (मुरैना सीट) 16वीं विधानसभा के अध्यक्ष हैं।"
+            },
+            {
+                id: 18,
+                topicId: 1,
+                topic: "मंत्रिमंडल, राजनीति, चुनाव एवं नियुक्तियाँ",
+                set: "सेट 1 (1–100)",
+                question: "16वीं मध्य प्रदेश विधानसभा में नेता प्रतिपक्ष (Leader of Opposition) कौन हैं?",
+                options: ["कमलनाथ", "उमंग सिंघार", "जीतू पटवारी", "अजय सिंह"],
+                correct: 1,
+                explanation: "गंधवानी सीट से विधायक उमंग सिंघार 16वीं विधानसभा में नेता प्रतिपक्ष हैं।"
+            },
+            {
+                id: 19,
+                topicId: 1,
+                topic: "मंत्रिमंडल, राजनीति, चुनाव एवं नियुक्तियाँ",
+                set: "सेट 1 (1–100)",
+                question: "जुलाई 2026 में मध्य प्रदेश के 36वें मुख्य सचिव (Chief Secretary) के रूप में किसे नियुक्त किया गया?",
+                options: ["अनुराग जैन", "अशोक वर्णवाल", "वीरा राणा", "इक़बाल सिंह बैंस"],
+                correct: 1,
+                explanation: "अशोक वर्णवाल 22 जुलाई 2026 को 36वें मुख्य सचिव बने। पूर्व मुख्य सचिव अनुराग जैन नीति आयोग के CEO नियुक्त हुए।"
+            },
+            {
+                id: 20,
+                topicId: 1,
+                topic: "मंत्रिमंडल, राजनीति, चुनाव एवं नियुक्तियाँ",
+                set: "सेट 1 (1–100)",
+                question: "मध्य प्रदेश के 32वें पुलिस महानिदेशक (DGP) के रूप में 1 दिसंबर 2024 से कौन से आईपीएस अधिकारी कार्यरत हैं?",
+                options: ["सुधीर सक्सेना", "कैलाश मकवाना", "विवेक जौहरी", "विजय यादव"],
+                correct: 1,
+                explanation: "कैलाश मकवाना 1 दिसंबर 2024 से मध्य प्रदेश के 32वें पुलिस महानिदेशक (DGP) पद पर कार्यरत हैं।"
+            },
+            {
+                id: 21,
+                topicId: 1,
+                topic: "मंत्रिमंडल, राजनीति, चुनाव एवं नियुक्तियाँ",
+                set: "सेट 1 (1–100)",
+                question: "1 जनवरी 2025 से मध्य प्रदेश के राज्य निर्वाचन आयुक्त (State Election Commissioner) का पद किसने संभाला?",
+                options: ["बसंत प्रताप सिंह", "मनोज कुमार श्रीवास्तव", "प्रशांत सिंह", "सत्येन्द्र कुमार सिंह"],
+                correct: 1,
+                explanation: "पूर्व वरिष्ठ IAS अधिकारी मनोज कुमार श्रीवास्तव ने 1 जनवरी 2025 को म.प्र. राज्य निर्वाचन आयुक्त पद ग्रहण किया।"
+            },
+            {
+                id: 22,
+                topicId: 1,
+                topic: "मंत्रिमंडल, राजनीति, चुनाव एवं नियुक्तियाँ",
+                set: "सेट 1 (1–100)",
+                question: "मध्य प्रदेश के वर्तमान लोकायुक्त (Lokayukta) कौन हैं?",
+                options: ["न्यायमूर्ति एन.के. गुप्ता", "न्यायमूर्ति सत्येन्द्र कुमार सिंह", "न्यायमूर्ति पी.पी. नावलेकर", "नरेंद्र प्रताप सिंह"],
+                correct: 1,
+                explanation: "न्यायमूर्ति सत्येन्द्र कुमार सिंह म.प्र. के लोकायुक्त हैं, जबकि नरेंद्र प्रताप सिंह उप लोकायुक्त हैं।"
+            },
+            {
+                id: 23,
+                topicId: 1,
+                topic: "मंत्रिमंडल, राजनीति, चुनाव एवं नियुक्तियाँ",
+                set: "सेट 1 (1–100)",
+                question: "मध्य प्रदेश के महाधिवक्ता (Advocate General) के रूप में कौन सेवाएँ दे रहे हैं?",
+                options: ["प्रशांत सिंह", "पुरुषेंद्र कौरव", "अंशुल तिवारी", "राघवेंद्र सिंह"],
+                correct: 0,
+                explanation: "वरिष्ठ अधिवक्ता प्रशांत सिंह मध्य प्रदेश के महाधिवक्ता पद पर पदस्थ हैं।"
+            },
+            {
+                id: 24,
+                topicId: 1,
+                topic: "मंत्रिमंडल, राजनीति, चुनाव एवं नियुक्तियाँ",
+                set: "सेट 1 (1–100)",
+                question: "मध्य प्रदेश के राज्यपाल मंगुभाई पटेल का क्रमानुसार राज्य के कौन-से राज्यपाल हैं तथा वे कब से इस पद पर हैं?",
+                options: ["28वें, 2020", "30वें, 8 जुलाई 2021", "29वें, 2022", "31वें, 2023"],
+                correct: 1,
+                explanation: "मंगुभाई छगनभाई पटेल मध्य प्रदेश के 30वें राज्यपाल हैं, जो 8 जुलाई 2021 से कार्यरत हैं।"
+            },
+            {
+                id: 25,
+                topicId: 1,
+                topic: "मंत्रिमंडल, राजनीति, चुनाव एवं नियुक्तियाँ",
+                set: "सेट 1 (1–100)",
+                question: "शाजापुर से कैबिनेट मंत्री इन्दर सिंह परमार के पास वर्तमान में कौन-से विभाग हैं?",
+                options: ["स्कूल शिक्षा एवं परिवहन", "उच्च शिक्षा, आयुष तथा तकनीकी शिक्षा", "वन एवं पर्यावरण", "श्रम एवं रोजगार"],
+                correct: 1,
+                explanation: "इन्दर सिंह परमार उच्च शिक्षा, आयुष एवं तकनीकी शिक्षा विभाग के कैबिनेट मंत्री हैं।"
+            },
+
+            // TOPIC 2: प्रमुख योजनाएँ एवं अभियान 2025-26 (26-50)
+            {
+                id: 26,
+                topicId: 2,
+                topic: "प्रमुख योजनाएँ एवं अभियान 2025-26",
+                set: "सेट 1 (1–100)",
+                question: "25 सितंबर 2026 को भोपाल से शुरू 'मुख्यमंत्री सुगम परिवहन सेवा' के तहत प्रथम चरण में राज्य के 7 शहरों में कितनी बसें चलाई जा रही हैं?",
+                options: ["200 बसें", "351 बसें (CNG + Electric)", "500 बसें", "1000 बसें"],
+                correct: 1,
+                explanation: "21 वर्ष बाद पुनः शुरू परिवहन योजना में प्रथम चरण में 351 सीएनजी व इलेक्ट्रिक बसें इंदौर, भोपाल, जबलपुर आदि में शुरू की गईं।"
+            },
+            {
+                id: 27,
+                topicId: 2,
+                topic: "प्रमुख योजनाएँ एवं अभियान 2025-26",
+                set: "सेट 1 (1–100)",
+                question: "मुख्यमंत्री स्कूटी योजना 2026 के अंतर्गत सरकारी स्कूल 12वीं परीक्षा में प्रथम स्थान प्राप्त करने वाले मेधावी छात्रों को ई-स्कूटी हेतु कितनी राशि दी जा रही है?",
+                options: ["₹1,00,000", "₹1,20,000", "₹90,000", "₹1,50,000"],
+                correct: 1,
+                explanation: "ई-स्कूटी हेतु ₹1.20 लाख तथा पेट्रोल स्कूटी हेतु ₹90,000 की राशि प्रदान की जाती है। पात्रता हेतु न्यूनतम 70% अंक अनिवार्य हैं।"
+            },
+            {
+                id: 28,
+                topicId: 2,
+                topic: "प्रमुख योजनाएँ एवं अभियान 2025-26",
+                set: "सेट 1 (1–100)",
+                question: "केंद्रीय कृषि मंत्री शिवराज सिंह चौहान ने 1 जून 2026 को मध्य प्रदेश के किस जिले के रामसिया गाँव से 'खेत बचाओ अभियान' का शुभारंभ किया?",
+                options: ["विदिशा", "रायसेन", "सीहोर", "होशंगाबाद"],
+                correct: 1,
+                explanation: "रायसेन जिले के रामसिया गाँव से 'खेत बचाओ अभियान' का राष्ट्रीय शुभारंभ 1 जून 2026 को हुआ।"
+            },
+            {
+                id: 29,
+                topicId: 2,
+                topic: "प्रमुख योजनाएँ एवं अभियान 2025-26",
+                set: "सेट 1 (1–100)",
+                question: "16 अगस्त 2026 को मध्य प्रदेश के किस चिड़ियाघर में ₹4.5 करोड़ की लागत से भारत का पहला वर्चुअल चिड़ियाघर (14-D तकनीक) शुरू किया गया?",
+                options: ["वन विहार भोपाल", "कमला नेहरू प्राणी संग्रहालय इंदौर", "मुकुंदपुर व्हाइट टाइगर सफारी रीवा", "ग्वालियर चिड़ियाघर"],
+                correct: 1,
+                explanation: "इंदौर के कमला नेहरू प्राणी संग्रहालय में दक्षिण कोरियाई तकनीक पर आधारित देश का पहला 14-D वर्चुअल चिड़ियाघर शुरू हुआ।"
+            },
+            {
+                id: 30,
+                topicId: 2,
+                topic: "प्रमुख योजनाएँ एवं अभियान 2025-26",
+                set: "सेट 1 (1–100)",
+                question: "6 अक्टूबर 2026 को भोपाल के लाल परेड मैदान में आयोजित 'सीएम यूथ कॉन्क्लेव 2026' में वैज्ञानिकों का मानदेय बढ़ाकर कितना किया गया?",
+                options: ["₹10,000 से ₹15,000", "₹16,000 से ₹25,000", "₹20,000 से ₹30,000", "₹25,000 से ₹40,000"],
+                correct: 1,
+                explanation: "युवा सम्मेलन में युवा वैज्ञानिकों का मासिक मानदेय ₹16,000 से बढ़ाकर ₹25,000 करने की घोषणा की गई।"
+            },
+            {
+                id: 31,
+                topicId: 2,
+                topic: "प्रमुख योजनाएँ एवं अभियान 2025-26",
+                set: "सेट 1 (1–100)",
+                question: "17 सितंबर से 17 अक्टूबर 2026 तक चले 'सेवा संकल्प अभियान' के अंतर्गत किस धार्मिक स्थल पर 58 लाख दीपक जलाए गए?",
+                options: ["ओंकारेश्वर खंडवा", "महाकाल लोक उज्जैन", "चित्रकूट सतना", "मैहर"],
+                correct: 1,
+                explanation: "प्रधानमंत्री नरेंद्र मोदी के 76वें जन्मदिन पर उज्जैन के महाकाल लोक में 58 लाख दीप जलाकर सेवा पखवाड़ा मनाया गया।"
+            },
+            {
+                id: 32,
+                topicId: 2,
+                topic: "प्रमुख योजनाएँ एवं अभियान 2025-26",
+                set: "सेट 1 (1–100)",
+                question: "2 सितंबर 2026 को बलराम जयंती के अवसर पर ग्वालियर से किसानों के लिए किस नई योजना की घोषणा की गई?",
+                options: ["कृषक समृद्ध योजना", "कृषक कवच योजना", "किसान मित्र योजना", "सूर्य मित्र कृषि योजना"],
+                correct: 1,
+                explanation: "बलराम जयंती पर किसानों को कृषि यंत्र सुरक्षा एवं व्यक्तिगत दुर्घटना बीमा देने हेतु 'कृषक कवच योजना' लॉन्च की गई।"
+            },
+            {
+                id: 33,
+                topicId: 2,
+                topic: "प्रमुख योजनाएँ एवं अभियान 2025-26",
+                set: "सेट 1 (1–100)",
+                question: "मुख्यमंत्री लाड़ली बहना योजना के अंतर्गत नवंबर 2025 से पात्र महिलाओं को प्रतिमाह कितनी वित्तीय सहायता दी जा रही है?",
+                options: ["₹1,000", "₹1,250", "₹1,500", "₹2,000"],
+                correct: 2,
+                explanation: "लाड़ली बहना योजना में शुरुआत में ₹1000 थे, जिसे बढ़ाकर ₹1250 किया गया तथा नवंबर 2025 से यह राशि ₹1,500 प्रतिमाह कर दी गई।"
+            },
+            {
+                id: 34,
+                topicId: 2,
+                topic: "प्रमुख योजनाएँ एवं अभियान 2025-26",
+                set: "सेट 1 (1–100)",
+                question: "मुख्यमंत्री लाड़ली बहना योजना की 42वीं किस्त (नवंबर 2026) का राज्य स्तरीय अंतरण समारोह किस जिले में आयोजित हुआ?",
+                options: ["आगर मालवा", "उमरिया", "पिछोर (शिवपुरी)", "सागर"],
+                correct: 2,
+                explanation: "42वीं किस्त (14 नव. 2026) पिछोर (शिवपुरी) से, 41वीं किस्त (14 अक्टू. 2026) उमरिया से और 40वीं किस्त (13 सित. 2026) आगर मालवा से जारी हुई।"
+            },
+            {
+                id: 35,
+                topicId: 2,
+                topic: "प्रमुख योजनाएँ एवं अभियान 2025-26",
+                set: "सेट 1 (1–100)",
+                question: "राज्य सरकार द्वारा 2026 में स्वीकृत 'मुख्यमंत्री स्पोर्ट्स कॉम्प्लेक्स योजना' का बजट परिव्यय कितना रखा गया है?",
+                options: ["₹500 करोड़ (100 कॉम्प्लेक्स)", "₹960 करोड़ (190 नए कॉम्प्लेक्स)", "₹1200 करोड़ (250 कॉम्प्लेक्स)", "₹750 करोड़ (150 कॉम्प्लेक्स)"],
+                correct: 1,
+                explanation: "5 वर्षों में राज्य के विभिन्न प्रखंडों में 190 नए बहुउद्देशीय खेल परिसर बनाने हेतु ₹960 करोड़ की योजना स्वीकृत हुई।"
+            },
+            {
+                id: 36,
+                topicId: 2,
+                topic: "प्रमुख योजनाएँ एवं अभियान 2025-26",
+                set: "सेट 1 (1–100)",
+                question: "17 सितंबर 2026 से शुरू 'स्वामित्व अधिकार अभिलेख पंजीयन योजना' के तहत संपदा पोर्टल पर ग्रामीण निजी संपत्तियों का पंजीयन शुल्क कितना है?",
+                options: ["₹500", "निःशुल्क (फ्री)", "₹100", "₹1,000"],
+                correct: 1,
+                explanation: "इस योजना के अंतर्गत 50 लाख से अधिक ग्रामीणों की निजी आवास भूमि का पंजीयन पूर्णतः निःशुल्क किया जा रहा है।"
+            },
+            {
+                id: 37,
+                topicId: 2,
+                topic: "प्रमुख योजनाएँ एवं अभियान 2025-26",
+                set: "सेट 1 (1–100)",
+                question: "अगस्त 2026 में शुरू 'भगवान श्रीकृष्ण मेधावी छात्रवृत्ति योजना' के तहत कुल कितने मेधावी विद्यार्थियों को ₹1 लाख की राशि प्रदान की जाती है?",
+                options: ["50 छात्र", "102 छात्र (51 स्कूल + 51 कॉलेज)", "200 छात्र", "150 छात्र"],
+                correct: 1,
+                explanation: "योजना के तहत प्रदेश भर से 51 स्कूली एवं 51 कॉलेज स्तरीय (कुल 102) सर्वोच्च अंक प्राप्त छात्रों को ₹1 लाख छात्रवृत्ति दी जाती है।"
+            },
+            {
+                id: 38,
+                topicId: 2,
+                topic: "प्रमुख योजनाएँ एवं अभियान 2025-26",
+                set: "सेट 1 (1–100)",
+                question: "8 जुलाई 2026 को घोषित 'नमो हरित-नगर योजना' का मुख्य उद्देश्य क्या है?",
+                options: ["नदियों का सौंदर्यीकरण", "शहरी क्षेत्रों में वृक्षारोपण व ग्रीन बेल्ट विकास (5 वर्ष, ₹100 करोड़)", "सौर ऊर्जा स्ट्रीट लाइट", "प्लास्टिक कचरा प्रबंधन"],
+                correct: 1,
+                explanation: "नमो हरित-नगर योजना के तहत 5 वर्षों में ₹100 करोड़ व्यय कर शहरों को हरा-भरा व प्रदूषण मुक्त बनाया जाएगा।"
+            },
+            {
+                id: 39,
+                topicId: 2,
+                topic: "प्रमुख योजनाएँ एवं अभियान 2025-26",
+                set: "सेट 1 (1–100)",
+                question: "15 मई 2026 को राज्य सरकार द्वारा घोषित 'शौर्य संकल्प प्रशिक्षण योजना' किस वर्ग के युवाओं को रक्षा बलों हेतु निःशुल्क कोचिंग देती है?",
+                options: ["SC वर्ग", "ST वर्ग", "OBC (अन्य पिछड़ा वर्ग)", "EWS वर्ग"],
+                correct: 2,
+                explanation: "शौर्य संकल्प योजना ओबीसी वर्ग के प्रतिभावान युवाओं को सेना, पुलिस व होमगार्ड भर्ती हेतु शारीरिक व लिखित निःशुल्क प्रशिक्षण देती है।"
+            },
+            {
+                id: 40,
+                topicId: 2,
+                topic: "प्रमुख योजनाएँ एवं अभियान 2025-26",
+                set: "सेट 1 (1–100)",
+                question: "बिजली उपभोक्ता बकायेदारों के लिए लागू की गई 'समाधान योजना' की समयावधि क्या थी?",
+                options: ["1 जन. - 31 मार्च 2026", "3 नव. 2025 - 28 फर. 2026", "1 अप्रै. - 30 जून 2026", "15 अग. - 15 अक्टू. 2026"],
+                correct: 1,
+                explanation: "समाधान योजना 3 नवंबर 2025 से 28 फरवरी 2026 तक संचालित की गई, जिसमें सरचार्ज पर भारी छूट दी गई।"
+            },
+            {
+                id: 41,
+                topicId: 2,
+                topic: "प्रमुख योजनाएँ एवं अभियान 2025-26",
+                set: "सेट 1 (1–100)",
+                question: "SDG (सतत विकास लक्ष्य) मूल्यांकन योजना 2025-30 के तहत सर्वश्रेष्ठ प्रदर्शन करने वाले प्रथम जिले को कितनी प्रोत्साहन राशि दी जाती है?",
+                options: ["₹50 लाख", "₹1 करोड़", "₹75 लाख", "₹2 करोड़"],
+                correct: 1,
+                explanation: "14 अक्टूबर 2025 को स्वीकृत योजना में SDG लक्ष्यों की प्राप्ति में प्रथम आने वाले जिले को ₹1 करोड़ व द्वितीय को ₹75 लाख मिलते हैं।"
+            },
+            {
+                id: 42,
+                topicId: 2,
+                topic: "प्रमुख योजनाएँ एवं अभियान 2025-26",
+                set: "सेट 1 (1–100)",
+                question: "'रेशम समृद्धि योजना 2025-26' के तहत अनुसूचित जाति एवं जनजाति (SC/ST) के हितग्राहियों को कितने प्रतिशत वित्तीय सहायता प्रदान की जाती है?",
+                options: ["50%", "75%", "90%", "100%"],
+                correct: 2,
+                explanation: "सिल्क समग्र-2 के तहत सामान्य वर्ग को 75% तथा SC/ST हितग्राहियों को 90% शासकीय अनुदान दिया जाता है।"
+            },
+            {
+                id: 43,
+                topicId: 2,
+                topic: "प्रमुख योजनाएँ एवं अभियान 2025-26",
+                set: "सेट 1 (1–100)",
+                question: "कृषि क्षेत्र को दिन में निर्बाध बिजली देने हेतु 'सूर्य मित्र कृषि फीडर योजना' (PM-KUSUM-C) के तहत कितने सौर फीडर स्थापित किए जा रहे हैं?",
+                options: ["2,000 से अधिक", "5,000 से अधिक", "8,000 से अधिक", "12,000 से अधिक"],
+                correct: 2,
+                explanation: "जून 2025 से तीव्र गति से लागू योजना के तहत म.प्र. में 8,000 से अधिक कृषि सौर फीडर स्थापित किए जा रहे हैं।"
+            },
+            {
+                id: 44,
+                topicId: 2,
+                topic: "प्रमुख योजनाएँ एवं अभियान 2025-26",
+                set: "सेट 1 (1–100)",
+                question: "21 अप्रैल 2025 से लागू 'राह-वीर योजना' (Good Samaritan Policy) के तहत सड़क हादसे के घायल को गोल्डन आवर में अस्पताल पहुंचाने वाले नागरिक को राज्य स्तर पर कितनी पुरस्कार राशि मिलती है?",
+                options: ["₹5,000", "₹10,000", "₹25,000", "₹50,000"],
+                correct: 2,
+                explanation: "म.प्र. सरकार राह-वीर योजना के तहत मददगार व्यक्ति को ₹25,000 नकद व प्रशस्ति पत्र देती है (राष्ट्रीय स्तर पर ₹1 लाख)।"
+            },
+            {
+                id: 45,
+                topicId: 2,
+                topic: "प्रमुख योजनाएँ एवं अभियान 2025-26",
+                set: "सेट 1 (1–100)",
+                question: "सितंबर 2025 में सागर से शुरू सोयाबीन भावांतर योजना के तहत वर्ष 2026 में किस अन्य फसल को शामिल करने की स्वीकृति दी गई?",
+                options: ["चना", "सरसों", "गेहूँ", "मक्का"],
+                correct: 1,
+                explanation: "सोयाबीन (MSP ₹5,328) के सफल भावांतर भुगतान के बाद 2026 में सरसों की फसल को भी भावांतर सुरक्षा में जोड़ा गया।"
+            },
+            {
+                id: 46,
+                topicId: 2,
+                topic: "प्रमुख योजनाएँ एवं अभियान 2025-26",
+                set: "सेट 1 (1–100)",
+                question: "मुख्यमंत्री लाड़ली बहना योजना की शुरुआत औपचारिक रूप से कब और कहाँ से हुई थी?",
+                options: ["5 मार्च 2023, भोपाल", "28 जनवरी 2023, नर्मदापुरम", "15 अगस्त 2023, इंदौर", "10 जून 2023, ग्वालियर"],
+                correct: 0,
+                explanation: "घोषणा 28 जन. 2023 को नर्मदापुरम से हुई थी, जबकि योजना का शुभारंभ 5 मार्च 2023 को भोपाल से हुआ।"
+            },
+            {
+                id: 47,
+                topicId: 2,
+                topic: "प्रमुख योजनाएँ एवं अभियान 2025-26",
+                set: "सेट 1 (1–100)",
+                question: "लाड़ली बहना योजना की पात्रता हेतु परिवार की वार्षिक आय सीमा एवं कृषि भूमि सीमा क्रमशः कितनी निर्धारित है?",
+                options: ["आय ≤ 1.5 लाख, भूमि ≤ 2.5 एकड़", "आय ≤ 2.5 लाख, भूमि ≤ 5 एकड़", "आय ≤ 3 लाख, भूमि ≤ 10 एकड़", "आय ≤ 5 लाख, भूमि ≤ 5 एकड़"],
+                correct: 1,
+                explanation: "योजना हेतु परिवार की वार्षिक आय ₹2.5 लाख से कम तथा कुल कृषि भूमि 5 एकड़ से अधिक नहीं होनी चाहिए।"
+            },
+            {
+                id: 48,
+                topicId: 2,
+                topic: "प्रमुख योजनाएँ एवं अभियान 2025-26",
+                set: "सेट 1 (1–100)",
+                question: "19 सितंबर 2026 को भोपाल के शिवाजी नगर से वितरित ई-स्कूटी प्राप्त करने हेतु कक्षा 12वीं में न्यूनतम अंकों की सीमा 60% से बढ़ाकर कितनी की गई?",
+                options: ["65%", "70%", "75%", "80%"],
+                correct: 1,
+                explanation: "वर्ष 2026 में नए नियमों के तहत केवल सरकारी स्कूल के वे छात्र पात्र हैं जिन्होंने प्रथम प्रयास में न्यूनतम 70% अंक लाकर पहला स्थान प्राप्त किया है।"
+            },
+            {
+                id: 49,
+                topicId: 2,
+                topic: "प्रमुख योजनाएँ एवं अभियान 2025-26",
+                set: "सेट 1 (1–100)",
+                question: "सीएम सुगम परिवहन योजना के तहत वर्ष 2031 तक मध्य प्रदेश की सड़कों पर कुल कितनी नई बसें चलाने का लक्ष्य रखा गया है?",
+                options: ["5,000 बसें", "10,000 बसें", "15,000 बसें", "20,000 बसें"],
+                correct: 2,
+                explanation: "पहले वर्ष 1,500 बसें तथा 2031 तक चरणबद्ध तरीके से 15,000 आधुनिक बसें चलाने का दीर्घकालिक लक्ष्य रखा गया है।"
+            },
+            {
+                id: 50,
+                topicId: 2,
+                topic: "प्रमुख योजनाएँ एवं अभियान 2025-26",
+                set: "सेट 1 (1–100)",
+                question: "खेत बचाओ अभियान 2026 का दूसरा चरण किस अवधि के दौरान संचालित किया गया?",
+                options: ["1 जुलाई - 31 अगस्त 2026", "22 अक्टूबर - 30 नवंबर 2026", "15 सितंबर - 15 अक्टूबर 2026", "1 दिसंबर - 31 दिसंबर 2026"],
+                correct: 1,
+                explanation: "प्रथम चरण 1-30 जून 2026 तथा द्वितीय चरण 22 अक्टूबर से 30 नवंबर 2026 तक पराली व मिट्टी सुरक्षा हेतु चलाया गया।"
+            },
+
+            // TOPIC 3: मध्य प्रदेश बजट 2026-27 एवं कृषि वर्ष 2026 (51-75)
+            {
+                id: 51,
+                topicId: 3,
+                topic: "मध्य प्रदेश बजट 2026-27 एवं कृषि वर्ष",
+                set: "सेट 1 (1–100)",
+                question: "18 फरवरी 2026 को वित्त मंत्री जगदीश देवड़ा द्वारा पेश मध्य प्रदेश के बजट 2026-27 का कुल परिव्यय (अनुदान मांगें) कितना है?",
+                options: ["₹3.48 लाख करोड़", "₹3.95 लाख करोड़", "₹4.38 लाख करोड़ (₹4,38,317 Cr)", "₹5.10 लाख करोड़"],
+                correct: 2,
+                explanation: "वित्त मंत्री ने ₹4,38,317 करोड़ (लगभग ₹4.38 लाख करोड़) का अब तक का सबसे बड़ा बजट बिना किसी नए कर के प्रस्तुत किया।"
+            },
+            {
+                id: 52,
+                topicId: 3,
+                topic: "मध्य प्रदेश बजट 2026-27 एवं कृषि वर्ष",
+                set: "सेट 1 (1–100)",
+                question: "बजट 2026-27 के अनुसार मध्य प्रदेश का सकल राज्य घरेलू उत्पाद (GSDP) अनुमानित रूप से कितना पहुँच गया है?",
+                options: ["₹12.50 लाख करोड़", "₹15.20 लाख करोड़", "₹18,48,274 करोड़ (₹18.48 लाख Cr)", "₹22.10 लाख करोड़"],
+                correct: 2,
+                explanation: "राज्य का GSDP ₹18,48,274 करोड़ तक पहुँच गया है, जो राज्य की तीव्र आर्थिक प्रगति दर्शाता है।"
+            },
+            {
+                id: 53,
+                topicId: 3,
+                topic: "मध्य प्रदेश बजट 2026-27 एवं कृषि वर्ष",
+                set: "सेट 1 (1–100)",
+                question: "आर्थिक सर्वेक्षण 2025-26 के अनुसार मध्य प्रदेश की प्रचलित भावों पर प्रति व्यक्ति आय (Per Capita Income) बढ़कर कितनी हो गई है?",
+                options: ["₹1,21,000", "₹1,40,200", "₹1,52,615", "₹1,75,000"],
+                correct: 2,
+                explanation: "वर्ष 2024-25/2026 आंकड़ों के अनुसार मध्य प्रदेश की प्रति व्यक्ति आय बढ़कर ₹1,52,615 हो गई है।"
+            },
+            {
+                id: 54,
+                topicId: 3,
+                topic: "मध्य प्रदेश बजट 2026-27 एवं कृषि वर्ष",
+                set: "सेट 1 (1–100)",
+                question: "बजट 2026-27 में राजकोषीय घाटा (Fiscal Deficit) GSDP के कितने प्रतिशत पर नियंत्रित रखने का लक्ष्य रखा गया है?",
+                options: ["3.00%", "3.50%", "3.87%", "4.20%"],
+                correct: 2,
+                explanation: "राजकोषीय घाटा GSDP का 3.87% अनुमानित है, जो FRBM अधिनियम की निर्धारित सीमाओं के भीतर है।"
+            },
+            {
+                id: 55,
+                topicId: 3,
+                topic: "मध्य प्रदेश बजट 2026-27 एवं कृषि वर्ष",
+                set: "सेट 1 (1–100)",
+                question: "बजट 2026-27 में 'लाड़ली बहना योजना' हेतु कुल कितना बजट प्रावधान किया गया है?",
+                options: ["₹15,000 करोड़", "₹18,500 करोड़", "₹23,883 करोड़", "₹30,000 करोड़"],
+                correct: 2,
+                explanation: "लाड़ली बहना योजना हेतु बजट में रिकॉर्ड ₹23,883 करोड़ का प्रावधान किया गया है।"
+            },
+            {
+                id: 56,
+                topicId: 3,
+                topic: "मध्य प्रदेश बजट 2026-27 एवं कृषि वर्ष",
+                set: "सेट 1 (1–100)",
+                question: "मध्य प्रदेश बजट 2026-27 का मुख्य फोकस 'GYANII' फॉर्मूले पर है। इसमें 'N' का क्या तात्पर्य है?",
+                options: ["Niti (नीति)", "Nari (नारी)", "Navachhar (नवाचार)", "Nirman (निर्माण)"],
+                correct: 1,
+                explanation: "GYANII = G (गरीब), Y (युवा), A (अन्नदाता), N (नारी), I (इंफ्रास्ट्रक्चर), I (इंडस्ट्री)।"
+            },
+            {
+                id: 57,
+                topicId: 3,
+                topic: "मध्य प्रदेश बजट 2026-27 एवं कृषि वर्ष",
+                set: "सेट 1 (1–100)",
+                question: "3-वर्षीय रोलिंग बजट (2026-27, 2027-28, 2028-29) का ढांचा अपनाने वाला देश का पहला राज्य कौन बना?",
+                options: ["उत्तर प्रदेश", "मध्य प्रदेश", "गुजरात", "महाराष्ट्र"],
+                correct: 1,
+                explanation: "मध्य प्रदेश देश का संभवतः पहला राज्य है जिसने मध्यम अवधि की वित्तीय योजना हेतु 3-वर्षीय रोलिंग बजट लागू किया।"
+            },
+            {
+                id: 58,
+                topicId: 3,
+                topic: "मध्य प्रदेश बजट 2026-27 एवं कृषि वर्ष",
+                set: "सेट 1 (1–100)",
+                question: "मध्य प्रदेश विजन 2047 के तहत वर्ष 2047 तक राज्य की अर्थव्यवस्था (GSDP) को कितने डॉलर तक पहुँचाने का लक्ष्य है?",
+                options: ["$500 बिलियन", "$1 ट्रिलियन", "$2 ट्रिलियन (₹250 लाख करोड़)", "$3 ट्रिलियन"],
+                correct: 2,
+                explanation: "मध्य प्रदेश विजन 2047 का लक्ष्य GSDP को $2 ट्रिलियन तथा प्रति व्यक्ति आय को ₹22.35 लाख तक ले जाना है।"
+            },
+            {
+                id: 59,
+                topicId: 3,
+                topic: "मध्य प्रदेश बजट 2026-27 एवं कृषि वर्ष",
+                set: "सेट 1 (1–100)",
+                question: "राज्य सरकार ने वर्ष 2026 को किस वर्ष के रूप में घोषित कर समर्पित किया है?",
+                options: ["उद्योग एवं रोजगार वर्ष", "कृषि वर्ष (किसान कल्याण वर्ष)", "युवा शक्ति वर्ष", "महिला सशक्तिकरण वर्ष"],
+                correct: 1,
+                explanation: "राज्य सरकार ने 2025 को 'उद्योग व रोजगार वर्ष', 2026 को 'कृषि वर्ष' तथा 2027 को 'युवा शक्ति वर्ष' घोषित किया है।"
+            },
+            {
+                id: 60,
+                topicId: 3,
+                topic: "मध्य प्रदेश बजट 2026-27 एवं कृषि वर्ष",
+                set: "सेट 1 (1–100)",
+                question: "11 जनवरी 2026 को भोपाल से 'कृषि वर्ष 2026' का आधिकारिक शुभारंभ किस थीम के साथ किया गया?",
+                options: ["जय किसान, जय विज्ञान", "समृद्ध किसान, समृद्ध प्रदेश", "हर खेत को पानी, हर हाथ को काम", "उन्नत खेती, उन्नत राज्य"],
+                correct: 1,
+                explanation: "कृषि वर्ष 2026 की थीम 'समृद्ध किसान, समृद्ध प्रदेश' रखी गई, जिसके लिए ₹1,15,013 करोड़ का बजट आवंटित हुआ।"
+            },
+            {
+                id: 61,
+                topicId: 3,
+                topic: "मध्य प्रदेश बजट 2026-27 एवं कृषि वर्ष",
+                set: "सेट 1 (1–100)",
+                question: "मार्च 2026 में मध्य प्रदेश के इतिहास की पहली विशेष 'कृषि कैबिनेट' (Agriculture Cabinet) की बैठक किस स्थान पर आयोजित हुई?",
+                options: ["उज्जैन", "बड़वानी", "मंदसौर", "छिंदवाड़ा"],
+                correct: 1,
+                explanation: "निमाड़ अंचल के बड़वानी जिले में पहली ऐतिहासिक कृषि कैबिनेट बैठक आयोजित की गई।"
+            },
+            {
+                id: 62,
+                topicId: 3,
+                topic: "मध्य प्रदेश बजट 2026-27 एवं कृषि वर्ष",
+                set: "सेट 1 (1–100)",
+                question: "कृषि उत्पादन आंकड़ों 2026 के अनुसार मध्य प्रदेश देश में किन फसलों के उत्पादन में प्रथम स्थान पर है?",
+                options: ["गेहूँ, चावल, मक्का", "दालें (दलहन), संतरा, टमाटर, धनिया, लहसुन", "चाय, कॉफी, जूट", "सरसों, मूंगफली, कपास"],
+                correct: 1,
+                explanation: "म.प्र. दलहन (दालें), संतरा, टमाटर, धनिया एवं लहसुन उत्पादन में देश में प्रथम स्थान पर है।"
+            },
+            {
+                id: 63,
+                topicId: 3,
+                topic: "मध्य प्रदेश बजट 2026-27 एवं कृषि वर्ष",
+                set: "सेट 1 (1–100)",
+                question: "भारत के कुल सोयाबीन उत्पादन में अकेले मध्य प्रदेश का योगदान लगभग कितना प्रतिशत है?",
+                options: ["20%", "35%", "50%", "65%"],
+                correct: 1,
+                explanation: "मध्य प्रदेश भारत का 'सोया स्टेट' है, जो देश के कुल सोयाबीन उत्पादन का लगभग 35% हिस्सा उत्पादित करता है।"
+            },
+            {
+                id: 64,
+                topicId: 3,
+                topic: "मध्य प्रदेश बजट 2026-27 एवं कृषि वर्ष",
+                set: "सेट 1 (1–100)",
+                question: "APEDA 2026 रिपोर्ट के अनुसार, भारत में सर्वाधिक प्रमाणित जैविक खेती (Organic Farming) क्षेत्र किस राज्य में है?",
+                options: ["सिक्किम", "मध्य प्रदेश (10.13 लाख हेक्टेयर कृषि + वनोपज कुल 21.42 लाख)", "उत्तराखंड", "राजस्थान"],
+                correct: 1,
+                explanation: "जैविक खेती के अंतर्गत सर्वाधिक क्षेत्रफल (10.13 लाख हे. कृषि तथा वनोपज मिलाकर 21.42 लाख हे.) में म.प्र. देश में प्रथम है।"
+            },
+            {
+                id: 65,
+                topicId: 3,
+                topic: "मध्य प्रदेश बजट 2026-27 एवं कृषि वर्ष",
+                set: "सेट 1 (1–100)",
+                question: "किसानों को उर्वरक (खाद) की होम डिलीवरी प्रदान करने हेतु 'ई-विकास पोर्टल' का पायलट प्रोजेक्ट किन 3 जिलों में शुरू किया गया?",
+                options: ["इंदौर, भोपाल, ग्वालियर", "सीहोर, विदिशा, रायसेन", "जबलपुर, रीवा, सतना", "उज्जैन, देवास, धार"],
+                correct: 1,
+                explanation: "सीहोर, विदिशा और रायसेन जिलों से खाद की ऑन-डिमांड होम डिलीवरी हेतु पायलट प्रोजेक्ट शुरू किया गया।"
+            },
+            {
+                id: 66,
+                topicId: 3,
+                topic: "मध्य प्रदेश बजट 2026-27 एवं कृषि वर्ष",
+                set: "सेट 1 (1–100)",
+                question: "बजट 2026-27 में महिला-केंद्रित योजनाओं (Gender Budget) के लिए कुल कितनी राशि का प्रावधान किया गया है?",
+                options: ["₹50,000 करोड़", "₹85,000 करोड़", "₹1.27 लाख करोड़", "₹1.80 लाख करोड़"],
+                correct: 2,
+                explanation: "लैंगिक समानता व महिला सशक्तिकरण हेतु जेंडर बजट में ₹1.27 लाख करोड़ की भारी-भरकम राशि आवंटित हुई।"
+            },
+            {
+                id: 67,
+                topicId: 3,
+                topic: "मध्य प्रदेश बजट 2026-27 एवं कृषि वर्ष",
+                set: "सेट 1 (1–100)",
+                question: "बजट 2026-27 में बुनियादी ढांचे (Infrastructure) के विकास हेतु कुल कितना बजट आवंटित किया गया?",
+                options: ["₹25,000 करोड़", "₹49,084 करोड़", "₹65,000 करोड़", "₹38,850 करोड़"],
+                correct: 1,
+                explanation: "अवसंरचना (सड़क, पुल, भवन) हेतु ₹49,084 करोड़ तथा कृषि क्षेत्र हेतु ₹38,850 करोड़ आवंटित किए गए।"
+            },
+            {
+                id: 68,
+                topicId: 3,
+                topic: "मध्य प्रदेश बजट 2026-27 एवं कृषि वर्ष",
+                set: "सेट 1 (1–100)",
+                question: "बजट 2026-27 में स्वास्थ्य एवं महिला कल्याण क्षेत्र हेतु कितनी राशि तय की गई है?",
+                options: ["₹30,000 करोड़", "₹45,358 करोड़", "₹56,478 करोड़", "₹61,665 करोड़"],
+                correct: 2,
+                explanation: "स्वास्थ्य व महिला कल्याण हेतु ₹56,478 करोड़ तथा शिक्षा क्षेत्र हेतु ₹45,358 करोड़ का प्रावधान है।"
+            },
+            {
+                id: 69,
+                topicId: 3,
+                topic: "मध्य प्रदेश बजट 2026-27 एवं कृषि वर्ष",
+                set: "सेट 1 (1–100)",
+                question: "मध्य प्रदेश के बजट 2026-27 में राजस्व अधिशेष (Revenue Surplus) कितना अनुमानित है?",
+                options: ["₹10 करोड़", "₹44 करोड़", "₹100 करोड़", "शून्य (घाटा)"],
+                correct: 1,
+                explanation: "राजस्व प्राप्तियाँ (₹3,08,703 Cr) और राजस्व व्यय (₹3,08,659 Cr) के बीच ₹44 करोड़ का राजस्व अधिशेष अनुमानित है।"
+            },
+            {
+                id: 70,
+                topicId: 3,
+                topic: "मध्य प्रदेश बजट 2026-27 एवं कृषि वर्ष",
+                set: "सेट 1 (1–100)",
+                question: "अटल गृह ज्योति योजना हेतु बजट 2026-27 में कितनी राशि का प्रावधान है?",
+                options: ["₹5,000 करोड़", "₹10,428 करोड़", "₹15,000 करोड़", "₹8,000 करोड़"],
+                correct: 1,
+                explanation: "उपलब्ध सब्सिडीयुक्त सस्ती बिजली हेतु अटल गृह ज्योति योजना में ₹10,428 करोड़ का प्रावधान किया गया।"
+            },
+            {
+                id: 71,
+                topicId: 3,
+                topic: "मध्य प्रदेश बजट 2026-27 एवं कृषि वर्ष",
+                set: "सेट 1 (1–100)",
+                question: "मध्य प्रदेश बजट में पहली बार बुनियादी ढांचा पूंजीगत व्यय (Capital Expenditure) कितने का आंकड़ा पार कर गया?",
+                options: ["₹50,000 करोड़", "₹75,000 करोड़", "₹1 लाख करोड़", "₹1.50 लाख करोड़"],
+                correct: 2,
+                explanation: "इतिहास में पहली बार पूंजीगत निवेश/व्यय ₹1 लाख करोड़ से अधिक का लक्ष्य रखा गया।"
+            },
+            {
+                id: 72,
+                topicId: 3,
+                topic: "मध्य प्रदेश बजट 2026-27 एवं कृषि वर्ष",
+                set: "सेट 1 (1–100)",
+                question: "गेहूँ तथा तिलहन उत्पादन में मध्य प्रदेश का देश में कौन-सा स्थान है?",
+                options: ["प्रथम स्थान", "द्वितीय स्थान", "तृतीय स्थान", "चतुर्थ स्थान"],
+                correct: 1,
+                explanation: "गेहूँ, तिलहन, सब्जियाँ एवं फूलों के उत्पादन में म.प्र. देश में द्वितीय स्थान पर है।"
+            },
+            {
+                id: 73,
+                topicId: 3,
+                topic: "मध्य प्रदेश बजट 2026-27 एवं कृषि वर्ष",
+                set: "सेट 1 (1–100)",
+                question: "दुग्ध उत्पादन (Milk Production) में मध्य प्रदेश देश में किस स्थान पर स्थित है?",
+                options: ["प्रथम", "द्वितीय", "तृतीय", "पाँचवाँ"],
+                correct: 2,
+                explanation: "उत्तर प्रदेश और राजस्थान के बाद मध्य प्रदेश देश में तीसरे स्थान पर सर्वाधिक दुग्ध उत्पादक राज्य है।"
+            },
+            {
+                id: 74,
+                topicId: 3,
+                topic: "मध्य प्रदेश बजट 2026-27 एवं कृषि वर्ष",
+                set: "सेट 1 (1–100)",
+                question: "बजट 2026-27 में राष्ट्रीय स्वास्थ्य मिशन (NHM) हेतु कितनी राशि आवंटित की गई है?",
+                options: ["₹2,000 करोड़", "₹4,600 करोड़", "₹6,033 करोड़", "₹1,801 करोड़"],
+                correct: 1,
+                explanation: "NHM हेतु ₹4,600 करोड़, पीएम ग्राम सड़क हेतु ₹2,000 करोड़ तथा लाड़ली लक्ष्मी योजना हेतु ₹1,801 करोड़ का प्रावधान है।"
+            },
+            {
+                id: 75,
+                topicId: 3,
+                topic: "मध्य प्रदेश बजट 2026-27 एवं कृषि वर्ष",
+                set: "सेट 1 (1–100)",
+                question: "शहरी एवं ग्रामीण विकास दोनों के संयुक्त संवर्द्धन हेतु बजट में कितनी कुल राशि निर्धारित है?",
+                options: ["₹38,850 करोड़", "₹45,358 करोड़", "₹61,665 करोड़", "₹56,478 करोड़"],
+                correct: 2,
+                explanation: "शहरी एवं ग्रामीण विकास क्षेत्र हेतु सर्वाधिक ₹61,665 करोड़ की राशि आवंटित की गई।"
+            },
+
+            // TOPIC 4: प्रमुख पुरस्कार, सम्मान एवं निधन (76-100)
+            {
+                id: 76,
+                topicId: 4,
+                topic: "प्रमुख पुरस्कार, सम्मान एवं निधन",
+                set: "सेट 1 (1–100)",
+                question: "मध्य प्रदेश सरकार का सर्वोच्च 'राष्ट्रीय महात्मा गांधी सम्मान 2025' (राशि ₹20 लाख) किस संस्था को प्रदान किया गया?",
+                options: ["कस्तूरबा गांधी ट्रस्ट इंदौर", "सेवा भारती भोपाल", "पुनरुत्थान समरसता गुरुकुलम (पुणे)", "अक्षय पात्र फाउंडेशन"],
+                correct: 2,
+                explanation: "2025 का महात्मा गांधी सम्मान पुणे की संस्था 'पुनरुत्थान समरसता गुरुकुलम' को दिया गया (2024 का सेवा भारती भोपाल को मिला था)।"
+            },
+            {
+                id: 77,
+                topicId: 4,
+                topic: "प्रमुख पुरस्कार, सम्मान एवं निधन",
+                set: "सेट 1 (1–100)",
+                question: "राष्ट्रीय तानसेन सम्मान 2025 (राशि ₹5 लाख) से किस प्रसिद्ध संतूर वादक को सम्मानित किया गया?",
+                options: ["पं. राजा काले", "पं. तरुण भट्टाचार्य", "पं. सतीश व्यास", "पं. शिवकुमार शर्मा"],
+                correct: 1,
+                explanation: "2025 का तानसेन सम्मान सुप्रसिद्ध संतूर वादक पं. तरुण भट्टाचार्य को प्रदान किया गया (2024 में पं. राजा काले को मिला था)।"
+            },
+            {
+                id: 78,
+                topicId: 4,
+                topic: "प्रमुख पुरस्कार, सम्मान एवं निधन",
+                set: "सेट 1 (1–100)",
+                question: "राष्ट्रीय लता मंगेशकर सम्मान 2026 (राशि ₹5 लाख) किस सुप्रसिद्ध संगीतकार को देने की घोषणा की गई?",
+                options: ["शंकर-एहसान-लॉय", "सोनू निगम", "शांतनु मोइत्रा", "ए.आर. रहमान"],
+                correct: 2,
+                explanation: "2024 का सम्मान शंकर-एहसान-लॉय, 2025 का सोनू निगम तथा 2026 का लता मंगेशकर सम्मान संगीतकार शांतनु मोइत्रा को दिया गया।"
+            },
+            {
+                id: 79,
+                topicId: 4,
+                topic: "प्रमुख पुरस्कार, सम्मान एवं निधन",
+                set: "सेट 1 (1–100)",
+                question: "राष्ट्रीय किशोर कुमार सम्मान 2025 (राशि ₹5 लाख) से किस मशहूर फिल्म निर्देशक को अलंकृत किया गया?",
+                options: ["प्रसून जोशी", "संजय लीला भंसाली", "अमिताभ भट्टाचार्य", "राजकुमार हिरानी"],
+                correct: 1,
+                explanation: "2024 का किशोर कुमार सम्मान गीतकार प्रसून जोशी को तथा 2025 का सम्मान निर्देशक संजय लीला भंसाली को मिला।"
+            },
+            {
+                id: 80,
+                topicId: 4,
+                topic: "प्रमुख पुरस्कार, सम्मान एवं निधन",
+                set: "सेट 1 (1–100)",
+                question: "गणतंत्र दिवस 2026 पर घोषित पद्म पुरस्कारों में मध्य प्रदेश की कुल कितनी हस्तियों को पद्म श्री प्रदान किया गया?",
+                options: ["2 हस्तियाँ", "4 हस्तियाँ", "6 हस्तियाँ", "3 हस्तियाँ"],
+                correct: 1,
+                explanation: "2026 में MP के 4 व्यक्तियों को पद्म श्री मिला: मोहन नागर, कैलाशचंद्र पंत, भगवानदास रैकवार (मरणोपरांत) व डॉ. नारायण व्यास।"
+            },
+            {
+                id: 81,
+                topicId: 4,
+                topic: "प्रमुख पुरस्कार, सम्मान एवं निधन",
+                set: "सेट 1 (1–100)",
+                question: "सागर के भगवानदास रैकवार को 2026 में किस क्षेत्र में मरणोपरांत पद्म श्री पुरस्कार से सम्मानित किया गया?",
+                options: ["बैगा चित्रकारी", "पारंपरिक मार्शल आर्ट (बुंदेली अखाड़ा)", "पुरातत्व अनुसंधान", "साहित्य"],
+                correct: 1,
+                explanation: "भगवानदास रैकवार को पारंपरिक बुंदेली अखाड़ा कला व मार्शल आर्ट के संरक्षण हेतु मरणोपरांत पद्म श्री दिया गया।"
+            },
+            {
+                id: 82,
+                topicId: 4,
+                topic: "प्रमुख पुरस्कार, सम्मान एवं निधन",
+                set: "सेट 1 (1–100)",
+                question: "उज्जैन के डॉ. नारायण व्यास को 2026 में किस क्षेत्र में विशिष्ट योगदान हेतु पद्म श्री प्राप्त हुआ?",
+                options: ["चिकित्सा", "पुरातत्व एवं शैलचित्र अनुसंधान", "कथक नृत्य", "पर्यावरण संरक्षण"],
+                correct: 1,
+                explanation: "डॉ. नारायण व्यास को प्रागैतिहासिक शैलचित्रों एवं पुरातत्व खोजों के लिए पद्म श्री 2026 से अलंकृत किया गया।"
+            },
+            {
+                id: 83,
+                topicId: 4,
+                topic: "प्रमुख पुरस्कार, सम्मान एवं निधन",
+                set: "सेट 1 (1–100)",
+                question: "बैतूल जिले के मोहन नागर को 2026 में किस कार्य हेतु पद्म श्री सम्मान दिया गया?",
+                options: ["जैविक कृषि व पर्यावरण/सामाजिक कार्य", "काष्ठ कला", "संगीत", "खेल"],
+                correct: 0,
+                explanation: "मोहन नागर को ग्रामीण विकास, पर्यावरण एवं सामाजिक सेवा क्षेत्र में योगदान हेतु पद्म श्री 2026 मिला।"
+            },
+            {
+                id: 84,
+                topicId: 4,
+                topic: "प्रमुख पुरस्कार, सम्मान एवं निधन",
+                set: "सेट 1 (1–100)",
+                question: "महू (इंदौर) के कैलाशचंद्र पंत को 2026 में किस क्षेत्र में योगदान हेतु पद्म श्री पुरस्कार प्राप्त हुआ?",
+                options: ["साहित्य एवं शिक्षा", "लोक संगीत", "हथकरघा", "खेल निर्देशन"],
+                correct: 0,
+                explanation: "कैलाशचंद्र पंत को हिंदी साहित्य एवं शिक्षा के क्षेत्र में विशिष्ट सेवा हेतु पद्म श्री 2026 मिला।"
+            },
+            {
+                id: 85,
+                topicId: 4,
+                topic: "प्रमुख पुरस्कार, सम्मान एवं निधन",
+                set: "सेट 1 (1–100)",
+                question: "13 अगस्त 2026 को संगीत नाटक अकादमी पुरस्कार 2025 से मध्य प्रदेश के किस लोक कलाकार को सम्मानित किया गया?",
+                options: ["भैरों सिंह चौहान", "डॉ. पुरु दाधीच", "सतीश दवे", "रामसहाय पांडे"],
+                correct: 0,
+                explanation: "इंदौर के मालवी लोक गायक भैरों सिंह चौहान को संगीत नाटक अकादमी पुरस्कार 2025 (राशि ₹1 लाख) मिला।"
+            },
+            {
+                id: 86,
+                topicId: 4,
+                topic: "प्रमुख पुरस्कार, सम्मान एवं निधन",
+                set: "सेट 1 (1–100)",
+                question: "संगीत नाटक अकादमी का सर्वोच्च 'अकादमी रत्न 2025' (राशि ₹3 लाख) मध्य प्रदेश के किस कथक गुरु को प्राप्त हुआ?",
+                options: ["पं. प्रताप पवार", "डॉ. पुरु दाधीच", "पंडित राजा काले", "सतीश दवे"],
+                correct: 1,
+                explanation: "कथक के क्षेत्र में अतुलनीय योगदान हेतु डॉ. पुरु दाधीच (इंदौर) को संगीत नाटक अकादमी रत्न 2025 से अलंकृत किया गया।"
+            },
+            {
+                id: 87,
+                topicId: 4,
+                topic: "प्रमुख पुरस्कार, सम्मान एवं निधन",
+                set: "सेट 1 (1–100)",
+                question: "मध्य प्रदेश के विदिशा जिले में जन्मे किस नोबेल शांति पुरस्कार विजेता को 5वें 'लता दीनानाथ मंगेशकर पुरस्कार 2026' से सम्मानित किया गया?",
+                options: ["अमिताभ बच्चन", "कैलाश सत्यार्थी", "कुमार मंगलम बिड़ला", "सोनू निगम"],
+                correct: 1,
+                explanation: "नोबेल विजेता (2014) कैलाश सत्यार्थी को 2026 में 5वां लता दीनानाथ मंगेशकर पुरस्कार मिला (2022 मोदी, 2023 आशा भोसले, 2024 अमिताभ बच्चन)।"
+            },
+            {
+                id: 88,
+                topicId: 4,
+                topic: "प्रमुख पुरस्कार, सम्मान एवं निधन",
+                set: "सेट 1 (1–100)",
+                question: "हाल ही में दिवंगत प्रसिद्ध साहित्यकार प्रो. शरद पगारे का संबंध किस प्रतिष्ठित ऐतिहासिक उपन्यास से है?",
+                options: ["गुमशुदा की तलाश", "पाटलिपुत्र की सम्राज्ञी", "चित्रलेखा", "झांसी की रानी"],
+                correct: 1,
+                explanation: "व्यास सम्मान से सम्मानित वरिष्ठ इतिहासकार व उपन्यासकार प्रो. शरद पगारे 'पाटलिपुत्र की सम्राज्ञी' के रचयिता थे।"
+            },
+            {
+                id: 89,
+                topicId: 4,
+                topic: "प्रमुख पुरस्कार, सम्मान एवं निधन",
+                set: "सेट 1 (1–100)",
+                question: "उमरिया जिले की प्रसिद्ध बैगा चित्रकार जोधैया बाई का हाल ही में निधन हो गया, उन्हें किस वर्ष पद्म श्री से सम्मानित किया गया था?",
+                options: ["2020", "2021", "2023", "2025"],
+                correct: 2,
+                explanation: "बैगा कला को अंतरराष्ट्रीय पहचान दिलाने वाली जोधैया बाई बैगा को 2023 में पद्म श्री सम्मान मिला था।"
+            },
+            {
+                id: 90,
+                topicId: 4,
+                topic: "प्रमुख पुरस्कार, सम्मान एवं निधन",
+                set: "सेट 1 (1–100)",
+                question: "'मालवा की मीरा' के नाम से विख्यात किस प्रसिद्ध हिंदी कथाकार व लेखिका का हाल ही में निधन हुआ?",
+                options: ["मन्नू भंडारी", "मालती जोशी", "कृष्णा सोबती", "डॉ. नीरजा माधव"],
+                correct: 1,
+                explanation: "पद्मश्री से सम्मानित मालती जोशी को उनके भावनात्मक लेखन के कारण 'मालवा की मीरा' कहा जाता था।"
+            },
+            {
+                id: 91,
+                topicId: 4,
+                topic: "प्रमुख पुरस्कार, सम्मान एवं निधन",
+                set: "सेट 1 (1–100)",
+                question: "भोपाल निवासी विख्यात उर्दू शायर बशीर बद्र का हाल ही में निधन हो गया, उन्हें किस वर्ष पद्म श्री प्रदान किया गया था?",
+                options: ["1992", "1999", "2005", "2010"],
+                correct: 1,
+                explanation: "मशहूर उर्दू शायर बशीर बद्र ('उजाले अपनी यादों के हमारे साथ रहने दो') को 1999 में पद्म श्री दिया गया था।"
+            },
+            {
+                id: 92,
+                topicId: 4,
+                topic: "प्रमुख पुरस्कार, सम्मान एवं निधन",
+                set: "सेट 1 (1–100)",
+                question: "राष्ट्रीय देवी अहिल्या सम्मान 2024-25 (राशि ₹5 लाख) से किस आदिवासी लोक कलाकार को सम्मानित किया गया?",
+                options: ["तीजन बाई", "डॉ. जयमति कश्यप", "भूरी बाई", "दुर्गा बाई व्याम"],
+                correct: 1,
+                explanation: "केवल महिलाओं को दिए जाने वाले देवी अहिल्या सम्मान से डॉ. जयमति कश्यप को अलंकृत किया गया (प्रथम पुरस्कार तीजन बाई को मिला था)।"
+            },
+            {
+                id: 93,
+                topicId: 4,
+                topic: "प्रमुख पुरस्कार, सम्मान एवं निधन",
+                set: "सेट 1 (1–100)",
+                question: "चित्रकूट (सतना) के दृष्टिहीनता निवारण में समर्पित किस प्रख्यात नेत्र चिकित्सक का हाल ही में निधन हो गया?",
+                options: ["डॉ. बी.के. जैन", "डॉ. वी.एस. वाकणकर", "डॉ. पुरु दाधीच", "डॉ. नारायण व्यास"],
+                correct: 0,
+                explanation: "श्री सद्गुरु सेवा संघ ट्रस्ट चित्रकूट के प्रमुख डॉ. बी.के. जैन (पद्म श्री 2025) का हाल ही में निधन हुआ।"
+            },
+            {
+                id: 94,
+                topicId: 4,
+                topic: "प्रमुख पुरस्कार, सम्मान एवं निधन",
+                set: "सेट 1 (1–100)",
+                question: "राष्ट्रीय राजा मानसिंह तोमर सम्मान 2025 किस संस्था/संगठन को प्रदान किया गया?",
+                options: ["संकल्प संस्कृति समिति", "नादब्रह्म संस्था (ग्वालियर)", "उस्ताद अलाउद्दीन खां संगीत अकादमी", "मैहर वाद्यवृंद"],
+                correct: 1,
+                explanation: "संगीत व संस्कृति के संरक्षण हेतु राजा मानसिंह तोमर सम्मान 2025 'नादब्रह्म संस्था ग्वालियर' को दिया गया।"
+            },
+            {
+                id: 95,
+                topicId: 4,
+                topic: "प्रमुख पुरस्कार, सम्मान एवं निधन",
+                set: "सेट 1 (1–100)",
+                question: "सागर जिले के प्रसिद्ध राई नृत्य कलाकार रामसहाय पांडे, जिनका हाल ही में निधन हुआ, उन्हें किस वर्ष पद्म श्री मिला था?",
+                options: ["2020", "2021", "2022", "2024"],
+                correct: 2,
+                explanation: "राई लोकनृत्य को वैश्विक पटल पर प्रस्तुत करने वाले रामसहाय पांडे को 2022 में पद्म श्री सम्मान मिला था।"
+            },
+            {
+                id: 96,
+                topicId: 4,
+                topic: "प्रमुख पुरस्कार, सम्मान एवं निधन",
+                set: "सेट 1 (1–100)",
+                question: "राष्ट्रीय कवि प्रदीप सम्मान 2023 (राशि ₹5 लाख) से किसे सम्मानित किया गया?",
+                options: ["सुदेश अवस्थी", "सत्यनारायण सत्तन", "डॉ. प्रभात कुमार भट्टाचार्य", "लीलाधर जगूड़ी"],
+                correct: 0,
+                explanation: "मंच के प्रसिद्ध गीतकार सुदेश अवस्थी को राष्ट्रीय कवि प्रदीप सम्मान 2023 से सम्मानित किया गया।"
+            },
+            {
+                id: 97,
+                topicId: 4,
+                topic: "प्रमुख पुरस्कार, सम्मान एवं निधन",
+                set: "सेट 1 (1–100)",
+                question: "राष्ट्रीय कालिदास सम्मान (रूपांकर कला) 2023 से किस कलाकार को सम्मानित किया गया?",
+                options: ["अरविन्द पारेख", "कलावती देवी", "रघुपति भट्ट", "रुद्र प्रसाद सेन गुप्ता"],
+                correct: 2,
+                explanation: "2023 में शास्त्रीय संगीत अरविन्द पारेख, नृत्य कलावती देवी, रूपांकर कला रघुपति भट्ट एवं रंगकर्म हेतु रुद्र प्रसाद सेन गुप्ता को मिला।"
+            },
+            {
+                id: 98,
+                topicId: 4,
+                topic: "प्रमुख पुरस्कार, सम्मान एवं निधन",
+                set: "सेट 1 (1–100)",
+                question: "राष्ट्रीय मैथिलीशरण गुप्त सम्मान 2023 से किस प्रसिद्ध साहित्यकार को अलंकृत किया गया?",
+                options: ["डॉ. नीरजा माधव", "अब्दुल समद", "डॉ. प्रभात कुमार", "संजय भान"],
+                correct: 0,
+                explanation: "हिंदी साहित्य में योगदान हेतु डॉ. नीरजा माधव को 2023 के राष्ट्रीय मैथिलीशरण गुप्त सम्मान से सम्मानित किया गया।"
+            },
+            {
+                id: 99,
+                topicId: 4,
+                topic: "प्रमुख पुरस्कार, सम्मान एवं निधन",
+                set: "सेट 1 (1–100)",
+                question: "हाल ही में दिवंगत बालाघाट निवासी मुश्ताक खान का संबंध किस क्षेत्र से था?",
+                options: ["राजनीति", "फिल्म एवं थियेटर अभिनय", "शास्त्रीय गायन", "खेल कोचिंग"],
+                correct: 1,
+                explanation: "म.प्र. के बालाघाट जिले से संबंध रखने वाले वरिष्ठ चरित्र अभिनेता मुश्ताक खान का हाल ही में निधन हुआ।"
+            },
+            {
+                id: 100,
+                topicId: 4,
+                topic: "प्रमुख पुरस्कार, सम्मान एवं निधन",
+                set: "सेट 1 (1–100)",
+                question: "राष्ट्रीय शरद जोशी सम्मान 2023 (व्यंग्य लेखन) से किसे सम्मानित किया गया?",
+                options: ["डॉ. प्रभात कुमार भट्टाचार्य", "दिनेश चंद्र कुम्हार", "लीलाधर जगूड़ी", "शरद पगारे"],
+                correct: 0,
+                explanation: "व्यंग्य एवं ललित निबंध क्षेत्र में योगदान हेतु डॉ. प्रभात कुमार भट्टाचार्य को राष्ट्रीय शरद जोशी सम्मान मिला।"
+            },
+
+            // TOPIC 5: सांस्कृतिक विरासत, यूनेस्को एवं स्वच्छ सर्वेक्षण (101-125)
+            {
+                id: 101,
+                topicId: 5,
+                topic: "सांस्कृतिक विरासत, यूनेस्को एवं स्वच्छ सर्वेक्षण",
+                set: "सेट 2 (101–200)",
+                question: "2026 में भारत की राष्ट्रीय अमूर्त सांस्कृतिक विरासत (Intangible Cultural Heritage) सूची में मध्य प्रदेश की कितनी परंपराओं को शामिल किया गया?",
+                options: ["2 परंपराएं", "3 परंपराएं", "5 परंपराएं", "4 परंपराएं"],
+                correct: 1,
+                explanation: "म.प्र. की 3 परंपराएं शामिल हुईं: (1) मैहर वाद्यवृंद/बैंड, (2) अगरिया समुदाय की लौह-प्रगलन कला, (3) निमाड़ी व्यंजन (दाल-पानिया)।"
+            },
+            {
+                id: 102,
+                topicId: 5,
+                topic: "सांस्कृतिक विरासत, यूनेस्को एवं स्वच्छ सर्वेक्षण",
+                set: "सेट 2 (101–200)",
+                question: "राष्ट्रीय अमूर्त विरासत में शामिल मैहर वाद्यवृंद (Maihar Band) की स्थापना 1918 में किसके द्वारा की गई थी?",
+                options: ["तानसेन", "उस्ताद अलाउद्दीन खां (राजा बृजनाथ सिंह जूदेव के सहयोग से)", "उस्ताद अमजद अली खां", "पंडित रविशंकर"],
+                correct: 1,
+                explanation: "मैहर बैंड की स्थापना 1918 में महान संगीत साधक उस्ताद अलाउद्दीन खां ने मैहर राजा बृजनाथ सिंह के संरक्षण में की थी।"
+            },
+            {
+                id: 103,
+                topicId: 5,
+                topic: "सांस्कृतिक विरासत, यूनेस्को एवं स्वच्छ सर्वेक्षण",
+                set: "सेट 2 (101–200)",
+                question: "मध्य प्रदेश के यूनेस्को (UNESCO) की विश्व धरोहर सूची में कुल कितने स्थल (स्थाई + अस्थाई) सम्मिलित हैं?",
+                options: ["3 स्थाई + 15 अस्थाई", "3 स्थाई + 19 अस्थाई (कुल 22)", "4 स्थाई + 12 अस्थाई", "5 स्थाई + 10 अस्थाई"],
+                correct: 1,
+                explanation: "म.प्र. में 3 स्थाई स्थल (खजुराहो, सांची, भीमबेटका) तथा 19 अस्थाई (Tentative) स्थल मिलाकर कुल 22 यूनेस्को स्थल हैं।"
+            },
+            {
+                id: 104,
+                topicId: 5,
+                topic: "सांस्कृतिक विरासत, यूनेस्को एवं स्वच्छ सर्वेक्षण",
+                set: "सेट 2 (101–200)",
+                question: "सितंबर 2026 में यूनेस्को की अस्थाई (Tentative) सूची में मध्य प्रदेश के कितने नए ऐतिहासिक स्थलों को एक साथ शामिल किया गया?",
+                options: ["2 नए स्थल", "3 नए स्थल", "4 नए स्थल", "6 नए स्थल"],
+                correct: 2,
+                explanation: "सितंबर 2026 में 4 नए स्थल जुड़े: (1) उदयगिरि गुफाएं विदिशा, (2) गिन्नौरगढ़ किला सीहोर, (3) बाघ गुफाएं धार, (4) चंबल घाटी मंदिर समूह मुरैना।"
+            },
+            {
+                id: 105,
+                topicId: 5,
+                topic: "सांस्कृतिक विरासत, यूनेस्को एवं स्वच्छ सर्वेक्षण",
+                set: "सेट 2 (101–200)",
+                question: "यूनेस्को की अस्थाई सूची में शामिल विदिशा की उदयगिरि गुफाओं की कुल संख्या कितनी है तथा गुफा संख्या 5 में किसकी प्रसिद्ध प्रतिमा है?",
+                options: ["12 गुफाएं, नटराज", "20 गुफाएं, वराह अवतार", "29 गुफाएं, बुद्ध", "15 गुफाएं, विष्णु शेषाशाई"],
+                correct: 1,
+                explanation: "उदयगिरि में गुप्तकालीन 20 गुफाएं हैं। गुफा संख्या 5 (वराह गुफा) में भगवान विष्णु के वराह अवतार की विशालकाय प्रतिमा उत्कीर्ण है।"
+            },
+            {
+                id: 106,
+                topicId: 5,
+                topic: "सांस्कृतिक विरासत, यूनेस्को एवं स्वच्छ सर्वेक्षण",
+                set: "सेट 2 (101–200)",
+                question: "तोतों के किले के नाम से प्रसिद्ध 'गिन्नौरगढ़ किला' किस जिले की अशर्फी पहाड़ी पर स्थित है, जिसे यूनेस्को की अस्थाई सूची में जगह मिली?",
+                options: ["भोपाल", "सीहोर (देलावाड़ी अभयारण्य क्षेत्र)", "रायसेन", "नर्मदापुरम"],
+                correct: 1,
+                explanation: "गिन्नौरगढ़ किला सीहोर जिले के देलावाड़ी क्षेत्र में अशर्फी पहाड़ी पर है, जो गोंड शासकों व रानी कमलापति से संबंधित है।"
+            },
+            {
+                id: 107,
+                topicId: 5,
+                topic: "सांस्कृतिक विरासत, यूनेस्को एवं स्वच्छ सर्वेक्षण",
+                set: "सेट 2 (101–200)",
+                question: "धार जिले की बाघ गुफाएं (बाघिनी नदी के तट पर) बौद्ध धर्म से संबंधित हैं। इसमें कुल सुरक्षित 5 गुफाओं में से गुफा 4 को किस नाम से जाना जाता है?",
+                options: ["पांडव गुफा", "रंग महल", "हाथी गुफा", "बौद्ध विहार"],
+                correct: 1,
+                explanation: "बाघ की कुल 9 गुफाओं में से 5 सुरक्षित हैं; गुफा नं 2 को 'पांडव गुफा' तथा गुफा नं 4 को 'रंग महल' (भित्तिचित्रों के कारण) कहते हैं।"
+            },
+            {
+                id: 108,
+                topicId: 5,
+                topic: "सांस्कृतिक विरासत, यूनेस्को एवं स्वच्छ सर्वेक्षण",
+                set: "सेट 2 (101–200)",
+                question: "मुरैना के 'चंबल घाटी मंदिर समूह' में 11वीं शताब्दी का ककनमठ मंदिर किस वंश के राजा कीर्तिराज द्वारा बनवाया गया था?",
+                options: ["गुर्जर-प्रतिहार वंश", "कच्छपघात वंश", "चंदेल वंश", "परमार वंश"],
+                correct: 1,
+                explanation: "सिहोनिया का ककनमठ शिव मंदिर कच्छपघात राजा कीर्तिराज द्वारा बनवाया गया था। बटेश्वर समूह गुर्जर-प्रतिहारकालीन है।"
+            },
+            {
+                id: 109,
+                topicId: 5,
+                topic: "सांस्कृतिक विरासत, यूनेस्को एवं स्वच्छ सर्वेक्षण",
+                set: "सेट 2 (101–200)",
+                question: "खजुराहो के प्रसिद्ध मंदिर समूह को किस वर्ष यूनेस्को की विश्व धरोहर सूची में सम्मिलित किया गया था?",
+                options: ["1986", "1989", "2003", "1995"],
+                correct: 0,
+                explanation: "खजुराहो को 1986 में, सांची के स्तूप को 1989 में तथा भीमबेटका की गुफाओं को 2003 में स्थाई धरोहर घोषित किया गया था।"
+            },
+            {
+                id: 110,
+                topicId: 5,
+                topic: "सांस्कृतिक विरासत, यूनेस्को एवं स्वच्छ सर्वेक्षण",
+                set: "सेट 2 (101–200)",
+                question: "स्वच्छ सर्वेक्षण 2025-26 (10वें संस्करण) की थीम क्या रखी गई थी?",
+                options: ["स्वच्छ भारत, स्वस्थ भारत", "बढ़ाएं हाथ, कराएं सफाई साथ", "कूड़ा मुक्त शहर", "रीड्यूस, रीयूज़, रिसाइकल"],
+                correct: 1,
+                explanation: "स्वच्छ सर्वेक्षण के 10वें संस्करण की थीम 'बढ़ाएं हाथ, कराएं सफाई साथ' रखी गई थी।"
+            },
+            {
+                id: 111,
+                topicId: 5,
+                topic: "सांस्कृतिक विरासत, यूनेस्को एवं स्वच्छ सर्वेक्षण",
+                set: "सेट 2 (101–200)",
+                question: "स्वच्छ सर्वेक्षण 2025-26 में 3 से 10 लाख आबादी श्रेणी वाले शहरों में मध्य प्रदेश का कौन-सा शहर देश में प्रथम स्थान पर रहा?",
+                options: ["भोपाल", "उज्जैन", "देवास", "ग्वालियर"],
+                correct: 1,
+                explanation: "3 से 10 लाख जनसंख्या वाली श्रेणी में धार्मिक नगरी उज्जैन ने देश में पहला स्थान हासिल किया।"
+            },
+            {
+                id: 112,
+                topicId: 5,
+                topic: "सांस्कृतिक विरासत, यूनेस्को एवं स्वच्छ सर्वेक्षण",
+                set: "सेट 2 (101–200)",
+                question: "स्वच्छ सर्वेक्षण 2025-26 में 'सुपर स्वच्छ लीग' के तहत किस शहर-तहसील जोड़ी को आदर्श क्लस्टर के रूप में सर्वोच्च स्थान मिला?",
+                options: ["इंदौर - देपालपुर", "भोपाल - बैरसिया", "उज्जैन - नागदा", "जबलपुर - पाटन"],
+                correct: 0,
+                explanation: "इंदौर तथा उसकी समीपवर्ती तहसील देपालपुर को देश की पहली मॉडल स्वच्छ जोड़ी घोषित किया गया।"
+            },
+            {
+                id: 113,
+                topicId: 5,
+                topic: "सांस्कृतिक विरासत, यूनेस्को एवं स्वच्छ सर्वेक्षण",
+                set: "सेट 2 (101–200)",
+                question: "50,000 से 3 लाख आबादी श्रेणी में मध्य प्रदेश के किस शहर ने देश भर में द्वितीय स्थान प्राप्त किया?",
+                options: ["देवास", "खरगोन", "पीथमपुर", "इटारसी"],
+                correct: 0,
+                explanation: "देवास शहर ने 50 हजार से 3 लाख की मध्यम श्रेणी में दूसरा स्थान प्राप्त किया।"
+            },
+            {
+                id: 114,
+                topicId: 5,
+                topic: "सांस्कृतिक विरासत, यूनेस्को एवं स्वच्छ सर्वेक्षण",
+                set: "सेट 2 (101–200)",
+                question: "भीमबेटका के प्रागैतिहासिक शैलचित्रों की खोज 1957 में किस महान पुरातत्ववेत्ता द्वारा की गई थी?",
+                options: ["टी.एस. बर्ट", "जनरल टेलर", "डॉ. विष्णु श्रीधर वाकणकर", "अलेक्जेंडर कनिंघम"],
+                correct: 2,
+                explanation: "रायसेन जिले में स्थित भीमबेटका गुफाओं की खोज डॉ. वी.एस. वाकणकर ने की थी।"
+            },
+            {
+                id: 115,
+                topicId: 5,
+                topic: "सांस्कृतिक विरासत, यूनेस्को एवं स्वच्छ सर्वेक्षण",
+                set: "सेट 2 (101–200)",
+                question: "सांची के बौद्ध स्तूप (रायसेन) की खोज 1818 में ब्रिटिश अधिकारी जनरल टेलर ने की थी। इसे किस मौर्य सम्राट ने बनवाया था?",
+                options: ["चंद्रगुप्त मौर्य", "सम्राट अशोक", "बिंदुसार", "दशरथ"],
+                correct: 1,
+                explanation: "सांची के मुख्य स्तूप का निर्माण तीसरी शताब्दी ईसा पूर्व में सम्राट अशोक द्वारा करवाया गया था।"
+            },
+            {
+                id: 116,
+                topicId: 5,
+                topic: "सांस्कृतिक विरासत, यूनेस्को एवं स्वच्छ सर्वेक्षण",
+                set: "सेट 2 (101–200)",
+                question: "खजुराहो के मंदिरों की खोज 1838 में ब्रिटिश इंजीनियर टी.एस. बर्ट ने की थी। इनका निर्माण किस राजवंश ने करवाया था?",
+                options: ["परमार वंश", "कलचुरि वंश", "चंदेल वंश (950-1050 ई.)", "तोमर वंश"],
+                correct: 2,
+                explanation: "खजुराहो के भव्य मंदिरों का निर्माण 10वीं-11वीं शताब्दी में चंदेल राजाओं (जैसे यशोवर्मन, धंगदेव) ने करवाया था।"
+            },
+            {
+                id: 117,
+                topicId: 5,
+                topic: "सांस्कृतिक विरासत, यूनेस्को एवं स्वच्छ सर्वेक्षण",
+                set: "सेट 2 (101–200)",
+                question: "राष्ट्रीय अमूर्त विरासत में शामिल निमाड़ी पारंपरिक व्यंजन कौन-सा है जो कंडे (उपले) की आग में पकाया जाता है?",
+                options: ["बाफला-लड्डू", "दाल-पानिया", "भुट्टे की कीस", "मावा बाटी"],
+                correct: 1,
+                explanation: "दाल-पानिया निमाड़ अंचल का अति प्राचीन व्यंजन है, जिसमें मक्के/गेहूँ के आटे को ढाक (पलाश) के पत्तों में लपेटकर सेका जाता है।"
+            },
+            {
+                id: 118,
+                topicId: 5,
+                topic: "सांस्कृतिक विरासत, यूनेस्को एवं स्वच्छ सर्वेक्षण",
+                set: "सेट 2 (101–200)",
+                question: "डिंडोरी एवं मंडला जिले के किस जनजातीय समुदाय की पारंपरिक 'लौह-प्रगलन' (Iron Smelting) कला को राष्ट्रीय अमूर्त विरासत में जगह मिली?",
+                options: ["भील जनजाति", "अगरिया जनजाति", "बैगा जनजाति", "कोर्कू जनजाति"],
+                correct: 1,
+                explanation: "गोंडों की उपजाति अगरिया जनजाति द्वारा सदियों पुरानी भट्टी तकनीक से लोहा गलाने की कला को मान्यता मिली है।"
+            },
+            {
+                id: 119,
+                topicId: 5,
+                topic: "सांस्कृतिक विरासत, यूनेस्को एवं स्वच्छ सर्वेक्षण",
+                set: "सेट 2 (101–200)",
+                question: "स्वच्छ सर्वेक्षण किस मंत्रालय द्वारा प्रतिवर्ष आयोजित किया जाने वाला दुनिया का सबसे बड़ा शहरी स्वच्छता सर्वेक्षण है?",
+                options: ["पर्यावरण एवं वन मंत्रालय", "केंद्रीय आवासन एवं शहरी कार्य मंत्रालय (MoHUA)", "गृह मंत्रालय", "जल शक्ति मंत्रालय"],
+                correct: 1,
+                explanation: "यह सर्वेक्षण केंद्रीय आवासन और शहरी कार्य मंत्रालय द्वारा आयोजित किया जाता है।"
+            },
+            {
+                id: 120,
+                topicId: 5,
+                topic: "सांस्कृतिक विरासत, यूनेस्को एवं स्वच्छ सर्वेक्षण",
+                set: "सेट 2 (101–200)",
+                question: "मध्य प्रदेश का कौन-सा राष्ट्रीय उद्यान/टाइगर रिजर्व यूनेस्को के 'मैन एंड बायोस्फीयर' (MAB) नेटवर्क में शामिल है?",
+                options: ["कान्हा टाइगर रिजर्व", "पचमढ़ी व पन्ना बायोस्फीयर रिजर्व", "बांधवगढ़ राष्ट्रीय उद्यान", "पेंच राष्ट्रीय उद्यान"],
+                correct: 1,
+                explanation: "पचमढ़ी (2009) और पन्ना (2020) यूनेस्को के विश्व बायोस्फीयर रिजर्व नेटवर्क में शामिल हैं।"
+            },
+            {
+                id: 121,
+                topicId: 5,
+                topic: "सांस्कृतिक विरासत, यूनेस्को एवं स्वच्छ सर्वेक्षण",
+                set: "सेट 2 (101–200)",
+                question: "स्वच्छ गंगा/नदी शहर श्रेणी में मध्य प्रदेश के किस शहर ने स्वच्छ सर्वेक्षण में अग्रणी स्थान प्राप्त किया?",
+                options: ["होशंगाबाद (नर्मदापुरम)", "जबलपुर (नर्मदा तट)", "उज्जैन (क्षिप्रा तट)", "ओरछा (बेतवा तट)"],
+                correct: 1,
+                explanation: "नर्मदा तट पर स्थित जबलपुर को स्वच्छ नदी तट शहर श्रेणी में विशेष पुरस्कार प्राप्त हुआ।"
+            },
+            {
+                id: 122,
+                topicId: 5,
+                topic: "सांस्कृतिक विरासत, यूनेस्को एवं स्वच्छ सर्वेक्षण",
+                set: "सेट 2 (101–200)",
+                question: "यूनेस्को की अस्थाई सूची में शामिल 'ओरछा का ऐतिहासिक स्थापत्य समूह' किस नदी के तट पर स्थित है?",
+                options: ["केण नदी", "बेतवा नदी", "सिंध नदी", "धसान नदी"],
+                correct: 1,
+                explanation: "निवाड़ी जिले में स्थित ओरछा अपने राम राजा मंदिर व भव्य महलों के लिए बेतवा नदी के तट पर बसा है।"
+            },
+            {
+                id: 123,
+                topicId: 5,
+                topic: "सांस्कृतिक विरासत, यूनेस्को एवं स्वच्छ सर्वेक्षण",
+                set: "सेट 2 (101–200)",
+                question: "मांडू (धार) के 'ऐतिहासिक स्थापत्य समूह' को किस वर्ष यूनेस्को की अस्थाई विश्व धरोहर सूची में स्थान मिला था?",
+                options: ["1998", "2011", "2015", "2021"],
+                correct: 1,
+                explanation: "मांडू के जहाज महल, रूपमती महल आदि स्थापत्य को 2011 में यूनेस्को अस्थाई सूची में शामिल किया गया था।"
+            },
+            {
+                id: 124,
+                topicId: 5,
+                topic: "सांस्कृतिक विरासत, यूनेस्को एवं स्वच्छ सर्वेक्षण",
+                set: "सेट 2 (101–200)",
+                question: "स्वच्छ सर्वेक्षण 2025-26 के तहत मध्य प्रदेश राज्य को समग्र रूप से देश में कौन-सा स्थान प्राप्त हुआ?",
+                options: ["प्रथम स्थान", "द्वितीय स्थान", "तृतीय स्थान", "चतुर्थ स्थान"],
+                correct: 1,
+                explanation: "राज्यों की रैंकिंग में मध्य प्रदेश ने महाराष्ट्र के बाद देश में द्वितीय सर्वश्रेष्ठ स्वच्छ राज्य का स्थान पाया।"
+            },
+            {
+                id: 125,
+                topicId: 5,
+                topic: "सांस्कृतिक विरासत, यूनेस्को एवं स्वच्छ सर्वेक्षण",
+                set: "सेट 2 (101–200)",
+                question: "ग्वालियर दुर्ग तथा ग्वालियर शहर को किस वर्ष यूनेस्को के 'हिस्टोरिक अर्बन लैंडस्केप प्रोजेक्ट' का हिस्सा बनाया गया था?",
+                options: ["2018", "2020", "2022", "2024"],
+                correct: 1,
+                explanation: "दिसंबर 2020 में यूनेस्को ने ग्वालियर और ओरछा को हिस्टोरिक अर्बन लैंडस्केप परियोजना के तहत चुना था।"
+            },
+
+            // TOPIC 6: खेलकूद एवं मध्य प्रदेश खेल पुरस्कार (126-150)
+            {
+                id: 126,
+                topicId: 6,
+                topic: "खेलकूद एवं मध्य प्रदेश खेल पुरस्कार",
+                set: "सेट 2 (101–200)",
+                question: "20वें एशियाई खेल 2026 (आइची-नागोया, जापान) में मध्य प्रदेश के जय मीणा (देवास) ने किस खेल में भारत हेतु कांस्य पदक जीतकर इतिहास रचा?",
+                options: ["निशानेबाजी (Shooting)", "सॉफ्ट टेनिस (पुरुष एकल)", "जूडो", "पोल वॉल्ट"],
+                correct: 1,
+                explanation: "देवास के जय मीणा ने सॉफ्ट टेनिस पुरुष एकल स्पर्धा में भारत के लिए पहला ऐतिहासिक कांस्य पदक जीता।"
+            },
+            {
+                id: 127,
+                topicId: 6,
+                topic: "खेलकूद एवं मध्य प्रदेश खेल पुरस्कार",
+                set: "सेट 2 (101–200)",
+                question: "20वें एशियाई खेल 2026 में छतरपुर की क्रांति गौड़ किस स्वर्ण पदक विजेता भारतीय टीम की मुख्य सदस्य थीं?",
+                options: ["महिला हॉकी टीम", "महिला क्रिकेट टीम (श्रीलंका को 147 रन से हराया)", "महिला कबड्डी टीम", "तीरंदाजी टीम"],
+                correct: 1,
+                explanation: "क्रांति गौड़ भारतीय महिला क्रिकेट टीम का हिस्सा थीं, जिसने एशियाई खेलों में स्वर्ण पदक हासिल किया।"
+            },
+            {
+                id: 128,
+                topicId: 6,
+                topic: "खेलकूद एवं मध्य प्रदेश खेल पुरस्कार",
+                set: "सेट 2 (101–200)",
+                question: "एशियाई खेल 2026 में शिवपुरी की निशानेबाज नीरू ढांडा ने ट्रैप स्पर्धा में कौन-सा ऐतिहासिक कारनामा किया?",
+                options: ["व्यक्तिगत कांस्य जीता", "व्यक्तिगत स्वर्ण पदक जीतने वाली पहली भारतीय महिला बनीं", "रजत पदक जीता", "कोई पदक नहीं जीता"],
+                correct: 1,
+                explanation: "नीरू ढांडा ने महिला ट्रैप स्पर्धा में व्यक्तिगत स्वर्ण पदक जीता (साथ ही मिक्स्ड टीम में स्वर्ण व टीम रजत जीता)।"
+            },
+            {
+                id: 129,
+                topicId: 6,
+                topic: "खेलकूद एवं मध्य प्रदेश खेल पुरस्कार",
+                set: "सेट 2 (101–200)",
+                question: "खरगोन जिले के ऐश्वर्य प्रताप सिंह तोमर ने एशियाई खेल 2026 में किस निशानेबाजी स्पर्धा में रजत पदक प्राप्त किया?",
+                options: ["10मी. एयर राइफल", "50मी. राइफल 3 पोजीशंस टीम स्पर्धा", "25मी. रैपिड फायर पिस्टल", "सकीट स्पर्धा"],
+                correct: 1,
+                explanation: "ऐश्वर्य प्रताप सिंह तोमर ने 50 मीटर राइफल 3 पोजीशंस टीम स्पर्धा में रजत पदक जीता।"
+            },
+            {
+                id: 130,
+                topicId: 6,
+                topic: "खेलकूद एवं मध्य प्रदेश खेल पुरस्कार",
+                set: "सेट 2 (101–200)",
+                question: "कॉमनवेल्थ गेम्स 2026 (ग्लासगो, स्कॉटलैंड) में मध्य प्रदेश से भाग लेने वाले 5 खिलाड़ियों में वल्लूरी अजय बाबू ने 79kg वेटलिफ्टिंग में कौन-सा पदक जीता?",
+                options: ["कांस्य पदक", "रजत पदक (330kg नया CWG रिकॉर्ड)", "स्वर्ण पदक", "चतुर्थ स्थान"],
+                correct: 1,
+                explanation: "अजय बाबू ने 330 किग्रा भार उठाकर नया सीडब्ल्यूजी रिकॉर्ड बनाते हुए रजत पदक हासिल किया।"
+            },
+            {
+                id: 131,
+                topicId: 6,
+                topic: "खेलकूद एवं मध्य प्रदेश खेल पुरस्कार",
+                set: "सेट 2 (101–200)",
+                question: "कॉमनवेल्थ गेम्स 2026 में सागर जिले की यामिनी मौर्य ने किस खेल में भारत के लिए रजत पदक जीता?",
+                options: ["कुश्ती", "जूडो (57kg वर्ग)", "बॉक्सिंग", "भारोत्तोलन"],
+                correct: 1,
+                explanation: "यामिनी मौर्य ने महिला 57 किलोग्राम वर्ग जूडो में भारत के लिए शानदार प्रदर्शन कर रजत पदक जीता।"
+            },
+            {
+                id: 132,
+                topicId: 6,
+                topic: "खेलकूद एवं मध्य प्रदेश खेल पुरस्कार",
+                set: "सेट 2 (101–200)",
+                question: "68वीं नेशनल शूटिंग चैंपियनशिप 2026 में राज्यों की अंक तालिका में मध्य प्रदेश की शूटिंग अकादमी किस स्थान पर रही?",
+                options: ["प्रथम स्थान", "तृतीय स्थान", "पाँचवाँ स्थान (12 स्वर्ण पदक)", "सातवाँ स्थान"],
+                correct: 2,
+                explanation: "भोपाल में आयोजित राइफल स्पर्धाओं के साथ म.प्र. 12 स्वर्ण पदकों के साथ देश में 5वें स्थान पर रहा (हरियाणा प्रथम)।"
+            },
+            {
+                id: 133,
+                topicId: 6,
+                topic: "खेलकूद एवं मध्य प्रदेश खेल पुरस्कार",
+                set: "सेट 2 (101–200)",
+                question: "IPL 2026 (19वें संस्करण) का खिताब जीतने वाली रॉयल चैलेंजर्स बेंगलुरु (RCB) के कप्तान कौन थे, जो म.प्र. के इंदौर से संबंधित हैं?",
+                options: ["वेंकटेश अय्यर", "रजत पाटीदार", "आवेश खान", "अक्षत रघुवंशी"],
+                correct: 1,
+                explanation: "इंदौर के रजत पाटीदार आईपीएल खिताब जीतने वाले मध्य प्रदेश के पहले कप्तान बने।"
+            },
+            {
+                id: 134,
+                topicId: 6,
+                topic: "खेलकूद एवं मध्य प्रदेश खेल पुरस्कार",
+                set: "सेट 2 (101–200)",
+                question: "IPL 2026 में राजस्थान रॉयल्स (RR) की ओर से खेलते हुए ऑरेंज कैप (सर्वाधिक रन) तथा मोस्ट वैल्यूएबल प्लेयर (MVP) का पुरस्कार किसने जीता?",
+                options: ["वैभव सूर्यवंशी", "आशुतोष शर्मा", "अरशद खान", "वेंकटेश अय्यर"],
+                correct: 0,
+                explanation: "युवा सनसनी वैभव सूर्यवंशी ने सीजन में सर्वाधिक रन बनाकर ऑरेंज कैप व MVP अवार्ड जीता।"
+            },
+            {
+                id: 135,
+                topicId: 6,
+                topic: "खेलकूद एवं मध्य प्रदेश खेल पुरस्कार",
+                set: "सेट 2 (101–200)",
+                question: "13 जनवरी 2026 को भोपाल के बड़े तालाब में शुरू हुए 'खेलो एमपी यूथ गेम्स 2026' में कौन-सा संभाग पदक तालिका में शीर्ष स्थान पर रहा?",
+                options: ["भोपाल संभाग", "इंदौर संभाग", "जबलपुर संभाग", "ग्वालियर संभाग"],
+                correct: 1,
+                explanation: "इंदौर संभाग ने प्रथम, भोपाल संभाग ने द्वितीय तथा जबलपुर संभाग ने तृतीय स्थान हासिल किया। शुभंकर 'वीर' (चीता) था।"
+            },
+            {
+                id: 136,
+                topicId: 6,
+                topic: "खेलकूद एवं मध्य प्रदेश खेल पुरस्कार",
+                set: "सेट 2 (101–200)",
+                question: "मध्य प्रदेश के सर्वोच्च खेल पुरस्कार 'विक्रम पुरस्कार 2023' से सम्मानित पैरालंपिक निशानेबाज रूबीना फ्रांसिस का संबंध किस जिले से है?",
+                options: ["इंदौर", "जबलपुर", "भोपाल", "ग्वालियर"],
+                correct: 1,
+                explanation: "पेरिस पैरालंपिक 2024 में पदक जीतने वाली रूबीना फ्रांसिस जबलपुर की 10मी. एयर पिस्टल पैरा शूटर हैं।"
+            },
+            {
+                id: 137,
+                topicId: 6,
+                topic: "खेलकूद एवं मध्य प्रदेश खेल पुरस्कार",
+                set: "सेट 2 (101–200)",
+                question: "माउंट एवरेस्ट पर तिरंगा फहराने वाली छिंदवाड़ा की किस पर्वतारोही को विक्रम पुरस्कार से सम्मानित किया गया?",
+                options: ["मेघा परमार", "भावना डेहरिया", "रागिनी मार्को", "श्रुति यादव"],
+                correct: 1,
+                explanation: "छिंदवाड़ा की प्रसिद्ध पर्वतारोही भावना डेहरिया को साहसिक खेल श्रेणी में विक्रम पुरस्कार मिला।"
+            },
+            {
+                id: 138,
+                topicId: 6,
+                topic: "खेलकूद एवं मध्य प्रदेश खेल पुरस्कार",
+                set: "सेट 2 (101–200)",
+                question: "वर्ष 2023 के लिए मध्य प्रदेश का 'विश्वामित्र पुरस्कार' (प्रशिक्षकों हेतु) कुल कितने प्रशिक्षकों/कोचों को प्रदान किया गया?",
+                options: ["2 कोच", "3 कोच (पीयूष कांति बरोई, अशोक कुमार यादव, लोकेंद्र शर्मा)", "5 कोच", "4 कोच"],
+                correct: 1,
+                explanation: "वर्ष 2023 हेतु 3 उत्कृष्ट प्रशिक्षकों को विश्वामित्र पुरस्कार (पुरस्कार राशि ₹2 लाख) दिया गया।"
+            },
+            {
+                id: 139,
+                topicId: 6,
+                topic: "खेलकूद एवं मध्य प्रदेश खेल पुरस्कार",
+                set: "सेट 2 (101–200)",
+                question: "IPL 2026 में छिंदवाड़ा के ऑलराउंडर खिलाड़ी मंगेश यादव किस टीम का हिस्सा रहे?",
+                options: ["गुजरात टाइटंस", "रॉयल चैलेंजर्स बेंगलुरु (RCB)", "दिल्ली कैपिटल्स", "सनराइजर्स हैदराबाद"],
+                correct: 1,
+                explanation: "छिंदवाड़ा के युवा खिलाड़ी मंगेश यादव को RCB ने आईपीएल 2026 नीलामी में खरीदा था।"
+            },
+            {
+                id: 140,
+                topicId: 6,
+                topic: "खेलकूद एवं मध्य प्रदेश खेल पुरस्कार",
+                set: "सेट 2 (101–200)",
+                question: "सिवनी जिले के बाएं हाथ के तेज गेंदबाज अरशद खान IPL 2026 में किस टीम की ओर से खेले?",
+                options: ["गुजरात टाइटंस (GT)", "लखनऊ सुपर जायंट्स", "राजस्थान रॉयल्स", "चेन्नई सुपर किंग्स"],
+                correct: 0,
+                explanation: "सिवनी के अरशद खान आईपीएल 2026 में गुजरात टाइटंस टीम के मुख्य तेज गेंदबाज रहे।"
+            },
+            {
+                id: 141,
+                topicId: 6,
+                topic: "खेलकूद एवं मध्य प्रदेश खेल पुरस्कार",
+                set: "सेट 2 (101–200)",
+                question: "मध्य प्रदेश सरकार द्वारा दिए जाने वाले 'एकलव्य पुरस्कार' की वर्तमान पुरस्कार राशि कितनी है?",
+                options: ["₹50,000", "₹1,00,000", "₹2,00,000", "₹5,00,000"],
+                correct: 1,
+                explanation: "जूनियर खिलाड़ियों हेतु दिए जाने वाले एकलव्य पुरस्कार की राशि ₹1 लाख तथा विक्रम व विश्वामित्र की ₹2 लाख है।"
+            },
+            {
+                id: 142,
+                topicId: 6,
+                topic: "खेलकूद एवं मध्य प्रदेश खेल पुरस्कार",
+                set: "सेट 2 (101–200)",
+                question: "भोपाल की मनीषा कीर एवं आशी चौकसे ने एशियाई खेल 2026 में क्रमशः किन खेलों में भारत हेतु पदक हासिल किए?",
+                options: ["तीरंदाजी व कुश्ती", "ट्रैप निशानेबाजी एवं 50मी. राइफल निशानेबाजी", "सेलिंग व नौकायन", "बैडमिंटन व टेबल टेनिस"],
+                correct: 1,
+                explanation: "मनीषा कीर ने महिला ट्रैप टीम रजत तथा आशी चौकसे ने 50मी. राइफल 3P टीम रजत जीता।"
+            },
+            {
+                id: 143,
+                topicId: 6,
+                topic: "खेलकूद एवं मध्य प्रदेश खेल पुरस्कार",
+                set: "सेट 2 (101–200)",
+                question: "एशियाई खेल 2026 में मनु फ्रांसिस एवं प्रिंस कुरिसिंकल नोबल ने किस अकादमी का प्रतिनिधित्व करते हुए स्किफ सेलिंग में रजत पदक जीता?",
+                options: ["मध्य प्रदेश वाटर स्पोर्ट्स / सेलिंग अकादमी भोपाल", "सेना खेल संस्थान", "नेवल अकादमी", "गुजरात सेलिंग क्लब"],
+                correct: 0,
+                explanation: "भोपाल स्थित म.प्र. वाटर स्पोर्ट्स एवं सेलिंग अकादमी के दोनों नाविकों ने यह उपलब्धि पाई।"
+            },
+            {
+                id: 144,
+                topicId: 6,
+                topic: "खेलकूद एवं मध्य प्रदेश खेल पुरस्कार",
+                set: "सेट 2 (101–200)",
+                question: "रीवा जिले से ताल्लुक रखने वाले तेज गेंदबाज कुलदीप सेन IPL 2026 में किस फ्रैंचाइज़ी के खिलाड़ी रहे?",
+                options: ["राजस्थान रॉयल्स (RR)", "पंजाब किंग्स", "केकेआर", "सनराइजर्स हैदराबाद"],
+                correct: 0,
+                explanation: "अपनी तेज गति के लिए प्रसिद्ध कुलदीप सेन राजस्थान रॉयल्स टीम का हिस्सा रहे।"
+            },
+            {
+                id: 145,
+                topicId: 6,
+                topic: "खेलकूद एवं मध्य प्रदेश खेल पुरस्कार",
+                set: "सेट 2 (101–200)",
+                question: "मध्य प्रदेश की निशानेबाज नीरू ढांडा ने एशियाई खेल 2026 में कुल कितने पदक (स्वर्ण/रजत) अपने नाम किए?",
+                options: ["1 स्वर्ण", "2 स्वर्ण व 1 रजत (कुल 3 पदक)", "1 स्वर्ण व 1 कांस्य", "2 रजत"],
+                correct: 1,
+                explanation: "नीरू ने व्यक्तिगत ट्रैप में स्वर्ण, मिक्स्ड टीम ट्रैप में स्वर्ण तथा महिला टीम ट्रैप में रजत (कुल 3 पदक) जीते।"
+            },
+            {
+                id: 146,
+                topicId: 6,
+                topic: "खेलकूद एवं मध्य प्रदेश खेल पुरस्कार",
+                set: "सेट 2 (101–200)",
+                question: "मध्य प्रदेश राज्य का आधिकारिक राजकीय खेल (State Sport) कौन-सा है, जिसे 2013 में घोषित किया गया था?",
+                options: ["किक-बॉक्सिंग", "मलखंब", "हॉकी", "कब्बडी"],
+                correct: 1,
+                explanation: "मलखंब को 2013 में म.प्र. का राजकीय खेल घोषित किया गया था। उज्जैन में मलखंब अकादमी स्थापित है।"
+            },
+            {
+                id: 147,
+                topicId: 6,
+                topic: "खेलकूद एवं मध्य प्रदेश खेल पुरस्कार",
+                set: "सेट 2 (101–200)",
+                question: "कॉमनवेल्थ गेम्स 2026 में पोल वॉल्ट स्पर्धा में भारत का प्रतिनिधित्व करने वाले म.प्र. के दो खिलाड़ी कौन थे?",
+                options: ["देव मीणा एवं कुलदीप कुमार", "समरदीप सिंह एवं अर्जुन वास्कले", "सचिन भार्गो एवं गौरव पचौरी", "अंकित पाल एवं प्रखर जोशी"],
+                correct: 0,
+                explanation: "देव मीणा और कुलदीप कुमार दोनों म.प्र. एथलेटिक्स अकादमी के पोल वॉल्टर हैं जिन्होंने ग्लासगो में हिस्सा लिया।"
+            },
+            {
+                id: 148,
+                topicId: 6,
+                topic: "खेलकूद एवं मध्य प्रदेश खेल पुरस्कार",
+                set: "सेट 2 (101–200)",
+                question: "अशोकनगर के युवा बल्लेबाज अक्षत रघुवंशी IPL 2026 में किस टीम की ओर से खेलते हुए नजर आए?",
+                options: ["लखनऊ सुपर जायंट्स (LSG)", "मुंबई इंडियंस", "चेन्नई सुपर किंग्स", "आरसीबी"],
+                correct: 0,
+                explanation: "अक्षत रघुवंशी लखनऊ सुपर जायंट्स (LSG) टीम में मध्यक्रम के आक्रामक बल्लेबाज रहे।"
+            },
+            {
+                id: 149,
+                topicId: 6,
+                topic: "खेलकूद एवं मध्य प्रदेश खेल पुरस्कार",
+                set: "सेट 2 (101–200)",
+                question: "68वीं नेशनल शूटिंग चैंपियनशिप 2026 में इंदौर के किस युवा शूटर ने स्वर्ण व कांस्य पदक जीता?",
+                options: ["युगप्रताप सिंह", "मानवी जैन", "प्रभाकर राजावत", "रितुराज बुंदेला"],
+                correct: 0,
+                explanation: "इंदौर के युगप्रताप सिंह ने जूनियर कैडेट श्रेणी में 1 स्वर्ण तथा 1 कांस्य पदक अपने नाम किया।"
+            },
+            {
+                id: 150,
+                topicId: 6,
+                topic: "खेलकूद एवं मध्य प्रदेश खेल पुरस्कार",
+                set: "सेट 2 (101–200)",
+                question: "रतलाम के आक्रामक फिनिशर बल्लेबाज आशुतोष शर्मा IPL 2026 में किस फ्रैंचाइज़ी टीम से खेले?",
+                options: ["दिल्ली कैपिटल्स (DC)", "पंजाब किंग्स", "गुजरात टाइटंस", "केकेआर"],
+                correct: 0,
+                explanation: "आशुतोष शर्मा आईपीएल 2026 में दिल्ली कैपिटल्स टीम के मुख्य फिनिशर बल्लेबाज रहे।"
+            },
+
+            // TOPIC 7: मध्य प्रदेश के जीआई टैग (GI Tags) (151-175)
+            {
+                id: 151,
+                topicId: 7,
+                topic: "मध्य प्रदेश के जीआई टैग (GI Tags)",
+                set: "सेट 2 (101–200)",
+                question: "जीआई टैग (भौगोलिक उपदर्शन) अधिनियम 1999 के तहत मध्य प्रदेश का पहला उत्पाद कौन-सा था जिसे 2005 में GI टैग मिला था?",
+                options: ["महेश्वर साड़ी", "चंदेरी साड़ी (अशोकनगर)", "कड़कनाथ मुर्गा", "रतलामी सेव"],
+                correct: 1,
+                explanation: "अशोकनगर जिले की 'चंदेरी साड़ी' 2005 में जीआई टैग प्राप्त करने वाला मध्य प्रदेश का पहला उत्पाद था।"
+            },
+            {
+                id: 152,
+                topicId: 7,
+                topic: "मध्य प्रदेश के जीआई टैग (GI Tags)",
+                set: "सेट 2 (101–200)",
+                question: "झाबुआ जिले के प्रसिद्ध 'कड़कनाथ मुर्गा' (कालीमासी) को किस वर्ष कृषि/पशुपालन श्रेणी में जीआई टैग प्रदान किया गया?",
+                options: ["2014-15", "2018-19", "2021-22", "2023-24"],
+                correct: 1,
+                explanation: "झाबुआ के प्रोटीन समृद्ध काले मांस वाले कड़कनाथ मुर्गे को 2018-19 में जीआई टैग मिला था।"
+            },
+            {
+                id: 153,
+                topicId: 7,
+                topic: "मध्य प्रदेश के जीआई टैग (GI Tags)",
+                set: "सेट 2 (101–200)",
+                question: "वर्ष 2021-22 में मध्य प्रदेश के किस जिले के 'चिन्नौर चावल' को राज्य का पहला कृषि GI टैग प्राप्त हुआ था?",
+                options: ["बालाघाट", "रीवा", "सीहोर", "नरसिंहपुर"],
+                correct: 0,
+                explanation: "बालाघाट जिले की अपनी विशिष्ट सुगंध के लिए प्रसिद्ध चिन्नौर धान किस्म को 2021 में पहला कृषि GI टैग मिला।"
+            },
+            {
+                id: 154,
+                topicId: 7,
+                topic: "मध्य प्रदेश के जीआई टैग (GI Tags)",
+                set: "सेट 2 (101–200)",
+                question: "2026 में मध्य प्रदेश के किस जिले के प्रसिद्ध 'कुंभराज धनिया' (Kumbhraj Coriander) को कृषि श्रेणी में नया GI टैग प्रदान किया गया?",
+                options: ["गुना जिला", "विदिशा जिला", "राजगढ़ जिला", "मंदसौर जिला"],
+                correct: 0,
+                explanation: "गुना जिले की कुंभराज मंडी का उच्च सुगंधित धनिया 2026 में आधिकारिक जीआई टैग से पंजीकृत हुआ।"
+            },
+            {
+                id: 155,
+                topicId: 7,
+                topic: "मध्य प्रदेश के जीआई टैग (GI Tags)",
+                set: "सेट 2 (101–200)",
+                question: "नरसिंहपुर जिले के किन दो उत्कृष्ट कृषि उत्पादों को वर्ष 2026 में जीआई टैग का दर्जा मिला?",
+                options: ["सुंदरजा आम व शरबती गेहूं", "बरमान घाट बैंगन एवं करेली का गुड़", "गजरिया आम व रियावन लहसुन", "सैलाना ककड़ी व जीरावन"],
+                correct: 1,
+                explanation: "नरसिंहपुर जिले के प्रसिद्ध 'बरमान घाट बैंगन' तथा रसायन-मुक्त स्वादिष्ट 'करेली के गुड़' को 2026 में GI टैग प्राप्त हुआ।"
+            },
+            {
+                id: 156,
+                topicId: 7,
+                topic: "मध्य प्रदेश के जीआई टैग (GI Tags)",
+                set: "सेट 2 (101–200)",
+                question: "अलीराजपुर जिले के कट्टीवाड़ा अंचल के किस विशालकाय आम की किस्म को 2026 में जीआई टैग मिला?",
+                options: ["सुंदरजा आम", "नूरजहाँ आम", "गजरिया आम", "लंगड़ा आम"],
+                correct: 1,
+                explanation: "दुर्लभ एवं आकार में बहुत बड़े (2 से 4 किग्रा तक) 'नूरजहाँ आम' (कट्टीवाड़ा, अलीराजपुर) को जीआई टैग प्राप्त हुआ।"
+            },
+            {
+                id: 157,
+                topicId: 7,
+                topic: "मध्य प्रदेश के जीआई टैग (GI Tags)",
+                set: "सेट 2 (101–200)",
+                question: "2026 में हस्तशिल्प श्रेणी में भोपाल के किन दो प्रसिद्ध पारंपरिक उत्पादों को जीआई टैग प्रदान किया गया?",
+                options: ["बाघ प्रिंट व बाटिक प्रिंट", "भोपाली बटुआ (Batuwa) एवं ज़री-जरदोजी शिल्प", "कालीन व पत्थरशिल्प", "बेल मेटल व फर्नीचर"],
+                correct: 1,
+                explanation: "नवाबी दौर के प्रसिद्ध 'भोपाली बटुआ' तथा हाथ से निर्मित 'जरी-जरदोजी कला' (भोपाल) को जीआई टैग मिला।"
+            },
+            {
+                id: 158,
+                topicId: 7,
+                topic: "मध्य प्रदेश के जीआई टैग (GI Tags)",
+                set: "सेट 2 (101–200)",
+                question: "रीवा जिले के गोविंदगढ़ के किस मिठास और मिर्च-रहित सुगंध वाले आम को 2023-24 में जीआई टैग मिला था?",
+                options: ["नूरजहाँ आम", "सुंदरजा आम (Sundarja Mango)", "गजरिया आम", "दशहरी आम"],
+                correct: 1,
+                explanation: "रीवा के गोविंदगढ़ क्षेत्र के प्रसिद्ध सुंदरजा आम को जीआई टैग प्राप्त है।"
+            },
+            {
+                id: 159,
+                topicId: 7,
+                topic: "मध्य प्रदेश के जीआई टैग (GI Tags)",
+                set: "सेट 2 (101–200)",
+                question: "सीहोर और विदिशा जिलों के किस प्रीमियम गेहूँ को स्वाद एवं चमक के लिए जीआई टैग मिला हुआ है?",
+                options: ["कठिया गेहूं", "शरबती गेहूं (Sharbati Wheat)", "लोकवन गेहूं", "सुजाता गेहूं"],
+                correct: 1,
+                explanation: "सीहोर-विदिशा के 'शरबती गेहूं' को 'गोल्डन ग्रेन' के नाम से जीआई टैग मिला हुआ है।"
+            },
+            {
+                id: 160,
+                topicId: 7,
+                topic: "मध्य प्रदेश के जीआई टैग (GI Tags)",
+                set: "सेट 2 (101–200)",
+                question: "मुरैना जिले की किस मिठास भरी पारंपरिक खाद्य सामग्री को जीआई टैग प्राप्त है?",
+                options: ["रतलामी सेव", "मुरैना की गजक (Gajak)", "करेली गुड़", "मावा बाटी"],
+                correct: 1,
+                explanation: "तिल व गुड़ से निर्मित मुरैना की विश्वप्रसिद्ध 'गजक' को जीआई टैग मिला हुआ है।"
+            },
+            {
+                id: 161,
+                topicId: 7,
+                topic: "मध्य प्रदेश के जीआई टैग (GI Tags)",
+                set: "सेट 2 (101–200)",
+                question: "रतलाम जिले की 'रियावन लहसुन' (Riyawan Garlic) को किस वर्ष जीआई टैग प्रदान किया गया था?",
+                options: ["2018-19", "2021-22", "2023-24", "2026"],
+                correct: 2,
+                explanation: "अपनी तेज तीखी गंध व उच्च तेल मात्रा वाली रतलाम की रियावन लहसुन को 2023-24 में जीआई टैग मिला था।"
+            },
+            {
+                id: 162,
+                topicId: 7,
+                topic: "मध्य प्रदेश के जीआई टैग (GI Tags)",
+                set: "सेट 2 (101–200)",
+                question: "खरगोन जिले की किस तीखी कृषि उपज को 2026 में जीआई टैग की सूची में पंजीकृत किया गया?",
+                options: ["बेदिया तीखी लाल मिर्च (Bediya Red Chilli)", "कुंभराज धनिया", "सैलाना ककड़ी", "जीरावन"],
+                correct: 0,
+                explanation: "खरगोन (बेदिया मंडी) की सुप्रसिद्ध लाल मिर्च को वर्ष 2026 में जीआई टैग का दर्जा प्राप्त हुआ।"
+            },
+            {
+                id: 163,
+                topicId: 7,
+                topic: "मध्य प्रदेश के जीआई टैग (GI Tags)",
+                set: "सेट 2 (101–200)",
+                question: "धार जिले की किस 200 वर्ष पुरानी पारंपरिक कपड़ा छपाई शैली को जीआई टैग प्राप्त है?",
+                options: ["बाटिक प्रिंट", "बाघ प्रिंट (Bagh Print)", "भैरवगढ़ प्रिंट", "चंदेरी प्रिंट"],
+                correct: 1,
+                explanation: "धार जिले के बाग गाँव की प्राकृतिक रंगों से निर्मित 'बाघ प्रिंट' को 2008-09 में जीआई टैग प्राप्त हुआ था।"
+            },
+            {
+                id: 164,
+                topicId: 7,
+                topic: "मध्य प्रदेश के जीआई टैग (GI Tags)",
+                set: "सेट 2 (101–200)",
+                question: "उज्जैन के किस विशिष्ट वस्त्र छपाई शिल्प को 2022-23 में जीआई टैग दिया गया था?",
+                options: ["बाघ प्रिंट", "बाटिक प्रिंट (Batik Print - भैरवगढ़)", "ज़री-जरदोजी", "जरी साड़ी"],
+                correct: 1,
+                explanation: "उज्जैन के भैरवगढ़ क्षेत्र के मोम-प्रतिरोध तकनीक आधारित 'बाटिक प्रिंट' को जीआई टैग प्राप्त है।"
+            },
+            {
+                id: 165,
+                topicId: 7,
+                topic: "मध्य प्रदेश के जीआई टैग (GI Tags)",
+                set: "सेट 2 (101–200)",
+                question: "डिंडोरी जिले की किस जनजातीय समुदाय की चित्रकला को जीआई टैग प्रदान किया गया है?",
+                options: ["भील पिथोरा पेंटिंग", "गोंड पेंटिंग (Gond Painting)", "चित्रवन कला", "मांडना चित्रकला"],
+                correct: 1,
+                explanation: "डिंडोरी की गोंड जनजाति की बिंदु व रेखा आधारित 'गोंड पेंटिंग' को जीआई टैग मिला हुआ है।"
+            },
+            {
+                id: 166,
+                topicId: 7,
+                topic: "मध्य प्रदेश के जीआई टैग (GI Tags)",
+                set: "सेट 2 (101–200)",
+                question: "बुरहानपुर जिले के किस फल को वर्ष 2026 में इसकी उच्च गुणवत्ता हेतु जीआई टैग मिला?",
+                options: ["बुरहानपुरी केला (Burhanpur Banana)", "सुंदरजा आम", "जंबो सीताफल", "नागपुरी संतरा"],
+                correct: 0,
+                explanation: "ताप्ती नदी बेसिन के बुरहानपुर जिले के स्वादिष्ट व बड़े 'बुरहानपुरी केले' को 2026 में जीआई टैग प्राप्त हुआ।"
+            },
+            {
+                id: 167,
+                topicId: 7,
+                topic: "मध्य प्रदेश के जीआई टैग (GI Tags)",
+                set: "सेट 2 (101–200)",
+                question: "मांडू (धार) की किस अनोखी खट्टी-मीठी उपज (पेड़) को 2026 में जीआई टैग मिला?",
+                options: ["कैटहौल", "खुरासानी इमली (Khorasani Tamarind)", "नादानमन कुटकी", "सैलाना ककड़ी"],
+                correct: 1,
+                explanation: "मांडू के एबॉन (Baobab) वृक्षों से प्राप्त विशालकाय 'खुरासानी इमली' को 2026 में जीआई टैग मिला।"
+            },
+            {
+                id: 168,
+                topicId: 7,
+                topic: "मध्य प्रदेश के जीआई टैग (GI Tags)",
+                set: "सेट 2 (101–200)",
+                question: "इंदौर के प्रसिद्ध चटपटे मसाले 'इंदौरी जीरावन' को किस श्रेणी में 2026 में जीआई टैग दिया गया?",
+                options: ["कृषि श्रेणी", "संस्कृत प्रसंस्कृत खाद्य/मसाला श्रेणी", "हस्तशिल्प श्रेणी", "कपड़ा श्रेणी"],
+                correct: 1,
+                explanation: "पोहा और नमकीन के साथ प्रयोग होने वाले 20+ मसालों के मिश्रण 'इंदौरी जीरावन' को GI टैग मिला।"
+            },
+            {
+                id: 169,
+                topicId: 7,
+                topic: "मध्य प्रदेश के जीआई टैग (GI Tags)",
+                set: "सेट 2 (101–200)",
+                question: "जबलपुर जिले की किन दो कृषि उपजों को 2026 में जीआई टैग से नवाजा गया?",
+                options: ["हरी मटर एवं मीठा सिंघाड़ा", "चिन्नौर चावल व लहसुन", "शरबती गेहूं व चना", "मक्का व अरहर"],
+                correct: 0,
+                explanation: "जबलपुर की सुप्रसिद्ध 'हरी मटर' तथा मटर व जल-कृषि क्षेत्र के 'मीठे सिंघाड़े' को 2026 में जीआई टैग मिला।"
+            },
+            {
+                id: 170,
+                topicId: 7,
+                topic: "मध्य प्रदेश के जीआई टैग (GI Tags)",
+                set: "सेट 2 (101–200)",
+                question: "सिवनी जिले के विशालकाय एवं अत्यंत मीठे 'जंबो सीताफल' (Custard Apple) को किस वर्ष जीआई टैग मिला?",
+                options: ["2020", "2022", "2024", "2026"],
+                correct: 3,
+                explanation: "सिवनी जिले के गुणवत्तायुक्त 'जंबो सीताफल' को कृषि श्रेणी में 2026 में जीआई टैग से पंजीकृत किया गया।"
+            },
+            {
+                id: 171,
+                topicId: 7,
+                topic: "मध्य प्रदेश के जीआई टैग (GI Tags)",
+                set: "सेट 2 (101–200)",
+                question: "छतरपुर जिले के नौगांव/महाराजपुर अंचल के किस विशेष पान को उत्तर प्रदेश के साथ संयुक्त (Shared) जीआई टैग प्राप्त है?",
+                options: ["बंगला पान / महोबा देशवारी पान", "बनारसी पान", "मीठा पान", "कलकत्तिया पान"],
+                correct: 0,
+                explanation: "महोबा देशवारी / बंगला पान को मध्य प्रदेश (छतरपुर) तथा उत्तर प्रदेश का संयुक्त जीआई टैग (2021-22) प्राप्त है।"
+            },
+            {
+                id: 172,
+                topicId: 7,
+                topic: "मध्य प्रदेश के जीआई टैग (GI Tags)",
+                set: "सेट 2 (101–200)",
+                question: "पन्ना जिले के 'पन्ना डायमंड' (हीरा) को 2025 में किस श्रेणी के तहत जीआई टैग प्रदान किया गया था?",
+                options: ["हस्तशिल्प श्रेणी", "प्राकृतिक संसाधन (Natural Goods) श्रेणी", "विनिर्मित श्रेणी", "कृषि श्रेणी"],
+                correct: 1,
+                explanation: "पन्ना के खदानों से प्राप्त प्राकृतिक हीरों को 'Natural Goods' श्रेणी में जीआई टैग दिया गया।"
+            },
+            {
+                id: 173,
+                topicId: 7,
+                topic: "मध्य प्रदेश के जीआई टैग (GI Tags)",
+                set: "सेट 2 (101–200)",
+                question: "दतिया और टीकमगढ़ जिलों के किस पारंपरिक धातु शिल्प को 2008-09 में जीआई टैग मिला था?",
+                options: ["भोरवा मेटल", "बेल मेटल क्राफ्ट (Bell Metal / पीतल-कांसा धौंकनी शिल्प)", "लौहशिल्प", "सफेद संगमरमर"],
+                correct: 1,
+                explanation: "दतिया व टीकमगढ़ की कांसा-पीतल की मूर्तियों (धातु शिल्प) को 2008-09 में 'बेल मेटल क्राफ्ट' जीआई टैग मिला।"
+            },
+            {
+                id: 174,
+                topicId: 7,
+                topic: "मध्य प्रदेश के जीआई टैग (GI Tags)",
+                set: "सेट 2 (101–200)",
+                question: "खरगोन जिले के महेश्वर में अहिल्याबाई होल्कर द्वारा प्रोत्साहित 'महेश्वर साड़ी' को किस वर्ष जीआई टैग मिला था?",
+                options: ["2005", "2012-13", "2016", "2020"],
+                correct: 1,
+                explanation: "रेशमी व सूती महेश्वरी साड़ियों को 2012-13 में जीआई टैग मिला था।"
+            },
+            {
+                id: 175,
+                topicId: 7,
+                topic: "मध्य प्रदेश के जीआई टैग (GI Tags)",
+                set: "सेट 2 (101–200)",
+                question: "नागपुरी संतरा (Nagpur Orange) जीआई टैग किन दो राज्यों द्वारा संयुक्त रूप से साझा किया जाता है?",
+                options: ["MP एवं CG", "MP एवं महाराष्ट्र (छिंदवाड़ा-नागपुर बेल्ट)", "MP एवं गुजरात", "MP एवं राजस्थान"],
+                correct: 1,
+                explanation: "छिंदवाड़ा (कलमेश्वर बेल्ट) व महाराष्ट्र का नागपुरी संतरा संयुक्त रूप से जीआई टैग (2013-14) साझा करता है।"
+            },
+
+            // TOPIC 8: UCC, रक्षा, अधोसंरचना एवं MP SI Pre 2026 विशेष (176-200)
+            {
+                id: 176,
+                topicId: 8,
+                topic: "UCC, रक्षा, अधोसंरचना एवं MP SI Special",
+                set: "सेट 2 (101–200)",
+                question: "21 जुलाई 2026 को समान नागरिक संहिता (UCC) विधेयक पारित कर इसे अपनाने वाला मध्य प्रदेश देश का कौन-सा राज्य बना?",
+                options: ["पहला राज्य", "दूसरा राज्य", "चौथा राज्य (उत्तराखंड, गुजरात, असम के बाद)", "तीसरा राज्य"],
+                correct: 2,
+                explanation: "मध्य प्रदेश उत्तराखंड, गुजरात तथा असम के बाद UCC विधेयक पारित करने वाला देश का 4था राज्य बना।"
+            },
+            {
+                id: 177,
+                topicId: 8,
+                topic: "UCC, रक्षा, अधोसंरचना एवं MP SI Special",
+                set: "सेट 2 (101–200)",
+                question: "मध्य प्रदेश यूनिफॉर्म सिविल कोड (UCC) अधिनियम 2026 में किस वर्ग/समुदाय को इसके दायरे से पूरी तरह बाहर (Exempt) रखा गया है?",
+                options: ["अनुसूचित जाति (SC)", "अनुसूचित जनजाति (ST)", "अन्य पिछड़ा वर्ग (OBC)", "अल्पसंख्यक"],
+                correct: 1,
+                explanation: "आदिवासी (ST) समुदाय की रूढ़िवादी परंपराओं के संरक्षण हेतु उन्हें UCC कानून से पूरी तरह बाहर रखा गया है।"
+            },
+            {
+                id: 178,
+                topicId: 8,
+                topic: "UCC, रक्षा, अधोसंरचना एवं MP SI Special",
+                set: "सेट 2 (101–200)",
+                question: "5 जुलाई 2026 को मध्य प्रदेश के किस जिले में ₹2,800 करोड़ की लागत से बनने वाले 'एशिया के सबसे बड़े डिफेंस मैन्युफैक्चरिंग हब' का शिलान्यास किया गया?",
+                options: ["ग्वालियर", "शिवपुरी", "जबलपुर", "इटारसी"],
+                correct: 1,
+                explanation: "शिवपुरी में मुख्यमंत्री डॉ. मोहन यादव व ज्योतिरादित्य सिंधिया ने एशिया के सबसे बड़े रक्षा निर्माण केंद्र का शिलान्यास किया।"
+            },
+            {
+                id: 179,
+                topicId: 8,
+                topic: "UCC, रक्षा, अधोसंरचना एवं MP SI Special",
+                set: "सेट 2 (101–200)",
+                question: "मध्य प्रदेश की नई आबकारी नीति 2026 के अनुसार पवित्र नदी 'नर्मदा' के दोनों तटों से कितनी दूरी तक कोई भी शराब दुकान संचालित नहीं होगी?",
+                options: ["1 किलोमीटर", "3 किलोमीटर", "5 किलोमीटर", "10 किलोमीटर"],
+                correct: 2,
+                explanation: "नई नीति में नर्मदा नदी के दोनों किनारों से 5 किमी की परिधि में शराब दुकानों पर पूर्ण प्रतिबंध लगाया गया है।"
+            },
+            {
+                id: 180,
+                topicId: 8,
+                topic: "UCC, रक्षा, अधोसंरचना एवं MP SI Special",
+                set: "सेट 2 (101–200)",
+                question: "मध्य प्रदेश के कटनी जिले में निर्मित देश की सबसे लंबी जल सुरंग 'स्लीमनाबाद टनल' की कुल लंबाई कितनी है?",
+                options: ["8.50 किमी", "11.952 किमी", "15.20 किमी", "18.00 किमी"],
+                correct: 1,
+                explanation: "स्लीमनाबाद जल सुरंग 11.952 किमी लंबी है, जो नर्मदा के बरगी बांध का पानी बिना पंप के गुरुत्वाकर्षण (Gravity) से पहुँचाती है।"
+            },
+            {
+                id: 181,
+                topicId: 8,
+                topic: "UCC, रक्षा, अधोसंरचना एवं MP SI Special",
+                set: "सेट 2 (101–200)",
+                question: "12-13 जून 2026 को 16वीं BRICS कृषि मंत्रियों की वैश्विक बैठक मध्य प्रदेश के किस शहर में आयोजित हुई?",
+                options: ["भोपाल", "इंदौर (जहाँ 'इंदौर घोषणा' अपनाई गई)", "खजुराहो", "ग्वालियर"],
+                correct: 1,
+                explanation: "इंदौर में ब्रिक्स कृषि मंत्रियों की ऐतिहासिक बैठक हुई, जिसमें 21 सदस्य/अतिथि देशों ने 'इंदौर घोषणा' पारित की।"
+            },
+            {
+                id: 182,
+                topicId: 8,
+                topic: "UCC, रक्षा, अधोसंरचना एवं MP SI Special",
+                set: "सेट 2 (101–200)",
+                question: "मई 2026 में केंद्र सरकार द्वारा PM-JANMAN योजना के तहत मध्य प्रदेश के लिए कितनी लंबी ग्रामीण सड़क परियोजनाओं को स्वीकृति दी गई?",
+                options: ["150 किमी", "250.5 किमी", "384.34 किमी", "500 किमी"],
+                correct: 2,
+                explanation: "विशेष पिछड़ी जनजातियों (PVTG) के बस्तियों को जोड़ने हेतु 384.34 किमी की सड़क परियोजनाओं को मंजूरी मिली।"
+            },
+            {
+                id: 183,
+                topicId: 8,
+                topic: "UCC, रक्षा, अधोसंरचना एवं MP SI Special",
+                set: "सेट 2 (101–200)",
+                question: "संपत्ति पंजीकरण एवं जीआईएस मैपिंग ट्रैकिंग का भारत का पहला एकीकृत डिजिटल पोर्टल किस राज्य/शहर में शुरू किया गया?",
+                options: ["लखनऊ (UP)", "भोपाल (मध्य प्रदेश)", "अहमदाबाद (गुजरात)", "जयपुर (राजस्थान)"],
+                correct: 1,
+                explanation: "मध्य प्रदेश ने भोपाल से देश का पहला एकीकृत संपत्ति जीआईएस ट्रैकिंग डिजिटल पोर्टल लॉन्च किया।"
+            },
+            {
+                id: 184,
+                topicId: 8,
+                topic: "UCC, रक्षा, अधोसंरचना एवं MP SI Special",
+                set: "सेट 2 (101–200)",
+                question: "29 अगस्त 2026 (राष्ट्रीय खेल दिवस) पर मध्य प्रदेश में 6 से 12 वर्ष के बच्चों हेतु कौन-सी नई खेल पहल शुरू की गई?",
+                options: ["हॉकी फीडर सेंटर (Hockey Feeder Centres)", "क्रिकेट एकेडमी", "मलखंब केंद्र", "फुटबॉल नर्सरी"],
+                correct: 0,
+                explanation: "मास लेवल पर हॉकी प्रतिभाओं को तराशने हेतु 'हॉकी फीडर सेंटर' योजना राज्य भर में शुरू हुई।"
+            },
+            {
+                id: 185,
+                topicId: 8,
+                topic: "UCC, रक्षा, अधोसंरचना एवं MP SI Special",
+                set: "सेट 2 (101–200)",
+                question: "'समृद्ध मध्य प्रदेश@2047' कॉन्क्लेव का आयोजन किस स्थान पर किया गया?",
+                options: ["ग्वालियर", "भोपाल", "इंदौर", "जबलपुर"],
+                correct: 1,
+                explanation: "भोपाल में आयोजित इस कॉन्क्लेव में केंद्र पोषित संस्थानों व राज्य के विकास रोडमैप पर विचार-विमर्श हुआ।"
+            },
+            {
+                id: 186,
+                topicId: 8,
+                topic: "UCC, रक्षा, अधोसंरचना एवं MP SI Special",
+                set: "सेट 2 (101–200)",
+                question: "जुलाई 2026 में मध्य प्रदेश के किस शहर में 300 बिस्तरों वाले नए अत्याधुनिक जिला अस्पताल का उद्घाटन हुआ?",
+                options: ["भोपाल", "इंदौर", "रीवा", "सागर"],
+                correct: 1,
+                explanation: "इंदौर में 300 बिस्तरों वाले अत्याधुनिक सर्वसुविधायुक्त जिला अस्पताल का उद्घाटन हुआ।"
+            },
+            {
+                id: 187,
+                topicId: 8,
+                topic: "UCC, रक्षा, अधोसंरचना एवं MP SI Special",
+                set: "सेट 2 (101–200)",
+                question: "केंद्रीय संचार मंत्री ज्योतिरादित्य सिंधिया ने किस शहर में आधुनिक हाई-टेक प्रधान डाकघर भवन का उद्घाटन किया?",
+                options: ["गुना", "ग्वालियर", "शिवपुरी", "अशोकनगर"],
+                correct: 1,
+                explanation: "ग्वालियर में अत्याधुनिक तकनीक व पार्सल हब से लैस नए प्रधान डाकघर का शुभारंभ किया गया।"
+            },
+            {
+                id: 188,
+                topicId: 8,
+                topic: "UCC, रक्षा, अधोसंरचना एवं MP SI Special",
+                set: "सेट 2 (101–200)",
+                question: "सितंबर 2026 में ग्वालियर में आयोजित बलराम जयंती कार्यक्रम में सहकारिता आंदोलन के तहत कितने नए प्राथमिक कृषि साख समितियों (PACS) कार्यालयों का उद्घाटन हुआ?",
+                options: ["100 PACS", "150 PACS", "250 नए PACS कार्यालय", "500 PACS"],
+                correct: 2,
+                explanation: "किसानों को डिजिटल बैंकिंग व ऋण की सुविधा हेतु 250 नए मल्टी-सर्विस PACS कार्यालयों का शुभारंभ हुआ।"
+            },
+            {
+                id: 189,
+                topicId: 8,
+                topic: "UCC, रक्षा, अधोसंरचना एवं MP SI Special",
+                set: "सेट 2 (101–200)",
+                question: "जून 2026 में स्वच्छ भारत मिशन-शहरी (SBM-U 2.0) की राष्ट्रीय क्षेत्रीय समीक्षा बैठक किस शहर में आयोजित की गई?",
+                options: ["भोपाल", "इंदौर", "उज्जैन", "जबलपुर"],
+                correct: 1,
+                explanation: "देश के सबसे स्वच्छ शहर इंदौर में केंद्रीय दल द्वारा SBM-U 2.0 की व्यापक समीक्षा बैठक ली गई।"
+            },
+            {
+                id: 190,
+                topicId: 8,
+                topic: "UCC, रक्षा, अधोसंरचना एवं MP SI Special",
+                set: "सेट 2 (101–200)",
+                question: "'एम.पी. टेक ग्रोथ कॉन्क्लेव 3.0' के दौरान Google Play India ने आईटी कौशल विकास हेतु किस राज्य संस्था के साथ समझौते (MoU) पर हस्ताक्षर किए?",
+                options: ["MPSEDC (म.प्र. स्टेट इलेक्ट्रॉनिक्स डेवलपमेंट कॉर्पोरेशन)", "MAPIT", "MPIDC", "MPCST"],
+                correct: 0,
+                explanation: "गूगल प्ले इंडिया ने म.प्र. के आईटी युवाओं को ऐप डेवलपमेंट व एआई कोचिंग देने हेतु MPSEDC के साथ समझौता किया।"
+            },
+            {
+                id: 191,
+                topicId: 8,
+                topic: "UCC, रक्षा, अधोसंरचना एवं MP SI Special",
+                set: "सेट 2 (101–200)",
+                question: "शिवपुरी में स्थापित हो रहे रक्षा निर्माण हब (Defence Hub) में मुख्य रूप से किन रक्षा सामग्रियों का विनिर्माण किया जाएगा?",
+                options: ["केवल लड़ाकू विमान", "लॉन्ग रेंज मिसाइल, गोला-बारूद एवं TNT विस्फोटक", "पनडुब्बी", "सैन्य टैंक"],
+                correct: 1,
+                explanation: "इस संयंत्र में एडवांस्ड लॉन्ग-रेंज मिसाइल प्रणाली, भारी तोप गोला-बारूद तथा टीएनटी विस्फोटकों का निर्माण होगा।"
+            },
+            {
+                id: 192,
+                topicId: 8,
+                topic: "UCC, रक्षा, अधोसंरचना एवं MP SI Special",
+                set: "सेट 2 (101–200)",
+                question: "मध्य प्रदेश UCC कानून 2026 के अंतर्गत लिव-इन रिलेशनशिप (Live-in Relationship) में रहने वाले जोड़े हेतु कितने दिनों के भीतर पंजीयन अनिवार्य किया गया है?",
+                options: ["15 दिन", "30 दिन", "60 दिन", "90 दिन"],
+                correct: 2,
+                explanation: "UCC के प्रावधानों के अनुसार लिव-इन में रहने वाले जोड़ों को 60 दिनों के भीतर सक्षम प्राधिकारी के पास पंजीयन कराना अनिवार्य है।"
+            },
+            {
+                id: 193,
+                topicId: 8,
+                topic: "UCC, रक्षा, अधोसंरचना एवं MP SI Special",
+                set: "सेट 2 (101–200)",
+                question: "मध्य प्रदेश UCC कानून 2026 के तहत पुरुषों एवं महिलाओं के विवाह की न्यूनतम कानूनी आयु क्रमशः कितनी तय की गई है?",
+                options: ["पुरुष 18 वर्ष, महिला 18 वर्ष", "पुरुष 21 वर्ष, महिला 18 वर्ष", "पुरुष 21 वर्ष, महिला 21 वर्ष", "पुरुष 25 वर्ष, महिला 21 वर्ष"],
+                correct: 1,
+                explanation: "UCC में सभी धर्मों के लिए एकसमान विवाह योग्य आयु पुरुष हेतु 21 वर्ष तथा महिला हेतु 18 वर्ष निर्धारित है।"
+            },
+            {
+                id: 194,
+                topicId: 8,
+                topic: "UCC, रक्षा, अधोसंरचना एवं MP SI Special",
+                set: "सेट 2 (101–200)",
+                question: "कटनी की स्लीमनाबाद जल सुरंग किस नदी के जल को बिना बिजली/पंप के सूखाग्रस्त विंध्य व बुंदेलखंड क्षेत्रों तक पहुँचाएगी?",
+                options: ["सोन नदी", "नर्मदा नदी (बरगी बांध का जल)", "चंबल नदी", "केण नदी"],
+                correct: 1,
+                explanation: "यह सुरंग बरगी व्यपवर्तन परियोजना के तहत नर्मदा नदी के जल को गुरुत्वाकर्षण प्रवाह से पहुँचाती है।"
+            },
+            {
+                id: 195,
+                topicId: 8,
+                topic: "UCC, रक्षा, अधोसंरचना एवं MP SI Special",
+                set: "सेट 2 (101–200)",
+                question: "एशिया के सबसे बड़े रक्षा निर्माण हब शिवपुरी से लगभग कितने प्रत्यक्ष एवं अप्रत्यक्ष रोजगार सृजित होने का अनुमान है?",
+                options: ["1,000 रोजगार", "5,000 से अधिक उच्च-तकनीकी रोजगार", "20,000 रोजगार", "50,000 रोजगार"],
+                correct: 1,
+                explanation: "₹2,800 करोड़ के इस निवेश प्रोजेक्ट से क्षेत्र में 5,000 से अधिक प्रत्यक्ष व अप्रत्यक्ष रोजगार मिलेंगे।"
+            },
+            {
+                id: 196,
+                topicId: 8,
+                topic: "UCC, रक्षा, अधोसंरचना एवं MP SI Special",
+                set: "सेट 2 (101–200)",
+                question: "मध्य प्रदेश आबकारी नीति 2026 के तहत शराब की कीमतों में औसतन कितने प्रतिशत की वृद्धि की गई?",
+                options: ["5%", "10-12%", "20%", "25%"],
+                correct: 1,
+                explanation: "राजस्व वृद्धि एवं अनियंत्रित खपत को हतोत्साहित करने हेतु कीमतों में 10 से 12 प्रतिशत की तर्कसंगत वृद्धि की गई।"
+            },
+            {
+                id: 197,
+                topicId: 8,
+                topic: "UCC, रक्षा, अधोसंरचना एवं MP SI Special",
+                set: "सेट 2 (101–200)",
+                question: "16वीं BRICS कृषि सम्मेलन में पारित 'इंदौर घोषणा' (Indore Declaration) का मुख्य ध्यान किस विषय पर था?",
+                options: ["डिजिटल कृषि, जलवायु सहनशील फसलें एवं खाद्य सुरक्षा", "रसायनिक उर्वरक का उपयोग बढ़ावा", "पारंपरिक व्यापार शुल्क वृद्धि", "केवल पशुपालन"],
+                correct: 0,
+                explanation: "इंदौर घोषणा में छोटे किसानों हेतु डिजिटल तकनीक, एआई कृषि, खाद्य सुरक्षा तथा जलवायु सहनशीलता पर सहमति बनी।"
+            },
+            {
+                id: 198,
+                topicId: 8,
+                topic: "UCC, रक्षा, अधोसंरचना एवं MP SI Special",
+                set: "सेट 2 (101–200)",
+                question: "स्लीमनाबाद टनल के निर्माण में किस देश की अत्याधुनिक टनल बोरिंग मशीन (TBM) का उपयोग किया गया था?",
+                options: ["जापान", "जर्मनी", "चीन", "अमेरिका"],
+                correct: 1,
+                explanation: "कठिन चट्टानी भू-भाग को काटने हेतु जर्मनी से विशेष टनल बोरिंग मशीन (TBM) मंगवाई गई थी।"
+            },
+            {
+                id: 199,
+                topicId: 8,
+                topic: "UCC, रक्षा, अधोसंरचना एवं MP SI Special",
+                set: "सेट 2 (101–200)",
+                question: "PM-JANMAN योजना मुख्य रूप से मध्य प्रदेश की किन 3 विशेष पिछड़ी जनजातियों (PVTG) के समग्र उत्थान पर केंद्रित है?",
+                options: ["भील, गोंड, कोर्कू", "बैगा, भारिया, सहरिया", "कोल, उरांव, धानका", "अगरिया, प्रधान, परधान"],
+                correct: 1,
+                explanation: "PM-JANMAN योजना मध्य प्रदेश की विशेष पिछड़ी जनजातियों— बैगा, भारिया तथा सहरिया के विकास हेतु संचालित है।"
+            },
+            {
+                id: 200,
+                topicId: 8,
+                topic: "UCC, रक्षा, अधोसंरचना एवं MP SI Special",
+                set: "सेट 2 (101–200)",
+                question: "मध्य प्रदेश यूसीसी (UCC) विधेयक 2026 को राज्य विधानसभा की किस विशेष कैबिनेट बैठक में प्रारूप मंज़ूरी दी गई थी?",
+                options: ["उज्जैन कैबिनेट बैठक", "जगदीशपुर (भोपाल) ऐतिहासिक कैबिनेट बैठक", "पचमढ़ी कैबिनेट बैठक", "बड़वानी कृषि कैबिनेट बैठक"],
+                correct: 1,
+                explanation: "ऐतिहासिक जगदीशपुर (भोपाल) में आयोजित विशेष कैबिनेट बैठक में UCC विधेयक के अंतिम मसौदे को स्वीकृति दी गई थी।"
+            }
+        ];
+
+        // ==========================================
+        // STATE MANAGEMENT VARIABLES
+        // ==========================================
+        let currentTestQuestions = [];
+        let currentIndex = 0;
+        let userAnswers = {}; // qId -> selectedOptionIndex (0-3)
+        let reviewMarks = {}; // qId -> boolean
+        let testMode = 'exam'; // 'exam' or 'practice'
+        let timerInterval = null;
+        let totalSecondsAllocated = 0;
+        let secondsRemaining = 0;
+        let isPaused = false;
+        let activeReviewFilter = 'all';
+
+        // ==========================================
+        // UI HELPERS & NAVIGATION LOGIC
+        // ==========================================
+        function updateTestSelectionUI() {
+            const scope = document.querySelector('input[name="test-scope"]:checked').value;
+            ['card-test-full', 'card-test-set1', 'card-test-set2'].forEach(id => {
+                const el = document.getElementById(id);
+                el.classList.remove('border-sky-600', 'bg-sky-50/50');
+                el.classList.add('border-slate-200');
+            });
+
+            if(scope === 'full') {
+                document.getElementById('card-test-full').classList.add('border-sky-600', 'bg-sky-50/50');
+            } else if(scope === 'set1') {
+                document.getElementById('card-test-set1').classList.add('border-sky-600', 'bg-sky-50/50');
+            } else if(scope === 'set2') {
+                document.getElementById('card-test-set2').classList.add('border-sky-600', 'bg-sky-50/50');
+            }
+
+            // reset topic dropdown if explicit set card selected
+            if(scope !== 'topic') {
+                document.getElementById('topic-select').value = 'all';
+            }
+        }
+
+        function onTopicSelectChanged() {
+            const val = document.getElementById('topic-select').value;
+            if(val !== 'all') {
+                // uncheck standard cards visually
+                ['card-test-full', 'card-test-set1', 'card-test-set2'].forEach(id => {
+                    const el = document.getElementById(id);
+                    el.classList.remove('border-sky-600', 'bg-sky-50/50');
+                    el.classList.add('border-slate-200');
+                });
+            } else {
+                updateTestSelectionUI();
+            }
+        }
+
+        function startTest() {
+            // Determine selected mode
+            testMode = document.querySelector('input[name="test-mode"]:checked').value;
+            const scope = document.querySelector('input[name="test-scope"]:checked').value;
+            const topicVal = document.getElementById('topic-select').value;
+
+            // Filter questions
+            if(topicVal !== 'all') {
+                const tId = parseInt(topicVal);
+                currentTestQuestions = questionBank.filter(q => q.topicId === tId);
+                totalSecondsAllocated = 25 * 60; // 25 mins
+            } else if(scope === 'set1') {
+                currentTestQuestions = questionBank.filter(q => q.id >= 1 && q.id <= 100);
+                totalSecondsAllocated = 60 * 60; // 60 mins
+            } else if(scope === 'set2') {
+                currentTestQuestions = questionBank.filter(q => q.id >= 101 && q.id <= 200);
+                totalSecondsAllocated = 60 * 60; // 60 mins
+            } else {
+                // full test
+                currentTestQuestions = [...questionBank];
+                totalSecondsAllocated = 120 * 60; // 120 mins
+            }
+
+            if(currentTestQuestions.length === 0) {
+                alert("कोई प्रश्न नहीं मिला!");
+                return;
+            }
+
+            // Reset state
+            currentIndex = 0;
+            userAnswers = {};
+            reviewMarks = {};
+            secondsRemaining = totalSecondsAllocated;
+            isPaused = false;
+
+            // Header UI setup
+            document.getElementById('header-right-status').classList.remove('hidden');
+            document.getElementById('header-right-status').classList.add('flex');
+            document.getElementById('header-mode-badge').innerText = testMode === 'exam' ? 'एग्जाम मोड' : 'प्रैक्टिस मोड';
+
+            // Show dashboard, hide start screen
+            document.getElementById('start-screen').classList.add('hidden');
+            document.getElementById('exam-dashboard').classList.remove('hidden');
+            document.getElementById('result-screen').classList.add('hidden');
+
+            // Render Palette and current question
+            renderQuestionPalette();
+            renderQuestion();
+            startTimer();
+        }
+
+        // Timer Functions
+        function startTimer() {
+            clearInterval(timerInterval);
+            updateTimerDisplay();
+            timerInterval = setInterval(() => {
+                if(!isPaused) {
+                    secondsRemaining--;
+                    updateTimerDisplay();
+                    if(secondsRemaining <= 0) {
+                        clearInterval(timerInterval);
+                        alert("समय समाप्त हो गया है! आपका टेस्ट स्वतः सबमिट हो रहा है।");
+                        submitTest();
+                    }
+                }
+            }, 1000);
+        }
+
+        function toggleTimerPause() {
+            isPaused = !isPaused;
+            const btn = document.getElementById('pause-btn');
+            if(isPaused) {
+                btn.innerText = "रिज्यूम करें";
+                btn.classList.add('bg-amber-200', 'text-amber-800');
+            } else {
+                btn.innerText = "पॉज़ करें";
+                btn.classList.remove('bg-amber-200', 'text-amber-800');
+            }
+        }
+
+        function updateTimerDisplay() {
+            const h = Math.floor(secondsRemaining / 3600);
+            const m = Math.floor((secondsRemaining % 3600) / 60);
+            const s = secondsRemaining % 60;
+            const formatted = `${h > 0 ? String(h).padStart(2, '0') + ':' : ''}${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}`;
+            document.getElementById('header-timer-display').innerText = formatted;
+            document.getElementById('exam-timer-inline').innerText = formatted;
+        }
+
+        // Render Current Question
+        function renderQuestion() {
+            const q = currentTestQuestions[currentIndex];
+            document.getElementById('exam-progress-text').innerText = `प्रश्न ${currentIndex + 1} / ${currentTestQuestions.length}`;
+            document.getElementById('q-set-badge').innerText = q.set;
+            document.getElementById('q-topic-badge').innerText = q.topic;
+            document.getElementById('q-text').innerText = `Q${currentIndex + 1}. ${q.question}`;
+
+            const optContainer = document.getElementById('options-container');
+            optContainer.innerHTML = '';
+
+            const selectedOpt = userAnswers[q.id];
+            const isAnswered = selectedOpt !== undefined;
+
+            const optLabels = ['A', 'B', 'C', 'D'];
+
+            q.options.forEach((optText, idx) => {
+                const btn = document.createElement('button');
+                btn.className = "w-full p-4 rounded-xl text-left border-2 flex items-start space-x-3 transition font-medium text-sm sm:text-base outline-none ";
+
+                if(testMode === 'practice' && isAnswered) {
+                    // Practice feedback styling immediately
+                    if(idx === q.correct) {
+                        btn.className += "bg-emerald-50 border-emerald-500 text-emerald-900 font-bold";
+                    } else if(idx === selectedOpt && idx !== q.correct) {
+                        btn.className += "bg-rose-50 border-rose-500 text-rose-900";
+                    } else {
+                        btn.className += "bg-slate-50 border-slate-200 text-slate-400 opacity-60";
+                    }
+                } else {
+                    // Exam mode styling
+                    if(selectedOpt === idx) {
+                        btn.className += "bg-sky-50 border-sky-600 text-sky-900 font-semibold shadow-sm";
+                    } else {
+                        btn.className += "bg-white border-slate-200 text-slate-800 hover:bg-slate-50 hover:border-slate-300";
+                    }
+                }
+
+                btn.onclick = () => selectOption(idx);
+
+                btn.innerHTML = `
+                    <span class="w-6 h-6 rounded-full flex items-center justify-center text-xs font-bold shrink-0 mt-0.5 ${selectedOpt === idx ? 'bg-sky-600 text-white' : 'bg-slate-100 text-slate-600'}">${optLabels[idx]}</span>
+                    <span class="flex-grow">${optText}</span>
+                `;
+                optContainer.appendChild(btn);
+            });
+
+            // Practice Mode Feedback Box
+            const feedbackBox = document.getElementById('practice-feedback-box');
+            if(testMode === 'practice' && isAnswered) {
+                feedbackBox.classList.remove('hidden');
+                const isCorrect = selectedOpt === q.correct;
+                const statusEl = document.getElementById('feedback-status');
+                const expEl = document.getElementById('feedback-explanation');
+
+                if(isCorrect) {
+                    feedbackBox.className = "p-4 rounded-xl text-sm mb-4 bg-emerald-100 border border-emerald-300 text-emerald-900";
+                    statusEl.innerText = "✓ बिल्कुल सही उत्तर!";
+                } else {
+                    feedbackBox.className = "p-4 rounded-xl text-sm mb-4 bg-rose-100 border border-rose-300 text-rose-900";
+                    statusEl.innerText = `✗ गलत उत्तर! (सही उत्तर: Option ${optLabels[q.correct]} - ${q.options[q.correct]})`;
+                }
+                expEl.innerHTML = `<strong>व्याख्या:</strong> ${q.explanation}`;
+            } else {
+                feedbackBox.classList.add('hidden');
+            }
+
+            // Update Review button style
+            const isMarked = reviewMarks[q.id];
+            const revBtn = document.getElementById('btn-review');
+            if(isMarked) {
+                revBtn.className = "px-4 py-2 bg-purple-600 text-white font-bold text-sm rounded-xl border border-purple-600 shadow transition";
+                revBtn.innerText = "✓ मार्क किया गया";
+            } else {
+                revBtn.className = "px-4 py-2 bg-purple-50 hover:bg-purple-100 text-purple-700 font-semibold text-sm rounded-xl border border-purple-200 transition";
+                revBtn.innerText = "🔖 मार्क करें";
+            }
+
+            // Button state
+            document.getElementById('btn-prev').disabled = currentIndex === 0;
+            document.getElementById('btn-prev').style.opacity = currentIndex === 0 ? '0.5' : '1';
+
+            updatePaletteGridUI();
+        }
+
+        function selectOption(optIndex) {
+            const q = currentTestQuestions[currentIndex];
+            userAnswers[q.id] = optIndex;
+            renderQuestion();
+            updatePaletteGridUI();
+        }
+
+        function clearCurrentSelection() {
+            const q = currentTestQuestions[currentIndex];
+            delete userAnswers[q.id];
+            renderQuestion();
+            updatePaletteGridUI();
+        }
+
+        function toggleMarkReview() {
+            const q = currentTestQuestions[currentIndex];
+            if(reviewMarks[q.id]) {
+                delete reviewMarks[q.id];
+            } else {
+                reviewMarks[q.id] = true;
+            }
+            renderQuestion();
+            updatePaletteGridUI();
+        }
+
+        function prevQuestion() {
+            if(currentIndex > 0) {
+                currentIndex--;
+                renderQuestion();
+            }
+        }
+
+        function nextQuestion() {
+            if(currentIndex < currentTestQuestions.length - 1) {
+                currentIndex++;
+                renderQuestion();
+            }
+        }
+
+        function jumpToQuestion(index) {
+            currentIndex = index;
+            renderQuestion();
+            // Close mobile drawer if open
+            document.getElementById('mobile-drawer').classList.add('hidden');
+        }
+
+        // Render Palette
+        function renderQuestionPalette() {
+            const desktopGrid = document.getElementById('desktop-grid');
+            const mobileGrid = document.getElementById('mobile-grid');
+            desktopGrid.innerHTML = '';
+            mobileGrid.innerHTML = '';
+
+            currentTestQuestions.forEach((q, idx) => {
+                const btnD = createPaletteButton(q, idx);
+                const btnM = createPaletteButton(q, idx);
+                desktopGrid.appendChild(btnD);
+                mobileGrid.appendChild(btnM);
+            });
+            updatePaletteGridUI();
+        }
+
+        function createPaletteButton(q, idx) {
+            const btn = document.createElement('button');
+            btn.id = `palette-btn-${idx}`;
+            btn.onclick = () => jumpToQuestion(idx);
+            btn.className = "h-9 w-full rounded-lg font-bold text-xs flex items-center justify-center transition border";
+            btn.innerText = idx + 1;
+            return btn;
+        }
+
+        function updatePaletteGridUI() {
+            let answeredCount = 0;
+            let reviewCount = 0;
+            let unansweredCount = 0;
+
+            currentTestQuestions.forEach((q, idx) => {
+                const isAns = userAnswers[q.id] !== undefined;
+                const isRev = reviewMarks[q.id] === true;
+                const isCurr = idx === currentIndex;
+
+                if(isAns) answeredCount++;
+                if(isRev) reviewCount++;
+                if(!isAns && !isRev) unansweredCount++;
+
+                const buttons = [
+                    document.getElementById('desktop-grid').children[idx],
+                    document.getElementById('mobile-grid').children[idx]
+                ];
+
+                buttons.forEach(btn => {
+                    if(!btn) return;
+                    let cls = "h-9 w-full rounded-lg font-bold text-xs flex items-center justify-center transition border ";
+
+                    if(isCurr) {
+                        cls += "ring-2 ring-sky-500 ring-offset-1 ";
+                    }
+
+                    if(isRev) {
+                        cls += "bg-purple-600 text-white border-purple-700";
+                    } else if(isAns) {
+                        cls += "bg-emerald-600 text-white border-emerald-700";
+                    } else {
+                        cls += "bg-slate-100 text-slate-700 border-slate-200 hover:bg-slate-200";
+                    }
+
+                    btn.className = cls;
+                });
+            });
+
+            document.getElementById('count-answered').innerText = answeredCount;
+            document.getElementById('count-review').innerText = reviewCount;
+            document.getElementById('count-unanswered').innerText = currentTestQuestions.length - answeredCount;
+        }
+
+        function toggleMobilePalette() {
+            const drawer = document.getElementById('mobile-drawer');
+            drawer.classList.toggle('hidden');
+        }
+
+        function confirmSubmitTest() {
+            const answered = Object.keys(userAnswers).length;
+            const total = currentTestQuestions.length;
+            const msg = `आप कुल ${total} में से ${answered} प्रश्नों का उत्तर दे चुके हैं। क्या आप निश्चित रूप से टेस्ट सबमिट करना चाहते हैं?`;
+            if(confirm(msg)) {
+                submitTest();
+            }
+        }
+
+        // ==========================================
+        // RESULT & ANALYTICS GENERATION
+        // ==========================================
+        function submitTest() {
+            clearInterval(timerInterval);
+
+            // Calculate stats
+            let correctCount = 0;
+            let wrongCount = 0;
+            let skippedCount = 0;
+
+            // Topic wise storage: topicId -> { total, correct, wrong, skipped }
+            const topicStats = {};
+
+            currentTestQuestions.forEach(q => {
+                if(!topicStats[q.topicId]) {
+                    topicStats[q.topicId] = { name: q.topic, total: 0, correct: 0, wrong: 0, skipped: 0 };
+                }
+                topicStats[q.topicId].total++;
+
+                const userAns = userAnswers[q.id];
+                if(userAns === undefined) {
+                    skippedCount++;
+                    topicStats[q.topicId].skipped++;
+                } else if(userAns === q.correct) {
+                    correctCount++;
+                    topicStats[q.topicId].correct++;
+                } else {
+                    wrongCount++;
+                    topicStats[q.topicId].wrong++;
+                }
+            });
+
+            const totalQ = currentTestQuestions.length;
+            const scorePct = Math.round((correctCount / totalQ) * 100);
+            const attemptedCount = correctCount + wrongCount;
+            const accuracyPct = attemptedCount > 0 ? Math.round((correctCount / attemptedCount) * 100) : 0;
+            const timeSpentSec = totalSecondsAllocated - secondsRemaining;
+            const timeSpentFormatted = `${Math.floor(timeSpentSec / 60)} मि. ${timeSpentSec % 60} से.`;
+
+            // Display Top Cards
+            document.getElementById('res-score-display').innerText = `${correctCount} / ${totalQ}`;
+            document.getElementById('res-accuracy-pct').innerText = `${accuracyPct}%`;
+            document.getElementById('res-percentage').innerText = `${scorePct}%`;
+
+            document.getElementById('res-total-q').innerText = totalQ;
+            document.getElementById('res-correct-q').innerText = correctCount;
+            document.getElementById('res-wrong-q').innerText = wrongCount;
+            document.getElementById('res-skipped-q').innerText = skippedCount;
+            document.getElementById('res-time-taken').innerText = timeSpentFormatted;
+
+            // Render Topic-wise Progress Bars
+            const topicListEl = document.getElementById('topic-performance-list');
+            topicListEl.innerHTML = '';
+
+            Object.values(topicStats).forEach(t => {
+                const pct = Math.round((t.correct / t.total) * 100);
+                const item = document.createElement('div');
+                item.className = "p-3 bg-slate-50 rounded-xl border border-slate-200/80 space-y-1.5";
+                item.innerHTML = `
+                    <div class="flex items-center justify-between text-xs sm:text-sm font-semibold text-slate-800">
+                        <span>${t.name} (${t.correct}/${t.total})</span>
+                        <span class="${pct >= 70 ? 'text-emerald-600' : (pct >= 40 ? 'text-amber-600' : 'text-rose-600')} font-bold">${pct}% सही</span>
+                    </div>
+                    <div class="w-full bg-slate-200 rounded-full h-2.5 overflow-hidden">
+                        <div class="h-2.5 rounded-full ${pct >= 70 ? 'bg-emerald-500' : (pct >= 40 ? 'bg-amber-500' : 'bg-rose-500')}" style="width: ${pct}%"></div>
+                    </div>
+                `;
+                topicListEl.appendChild(item);
+            });
+
+            // Switch to result screen
+            document.getElementById('exam-dashboard').classList.add('hidden');
+            document.getElementById('header-right-status').classList.add('hidden');
+            document.getElementById('result-screen').classList.remove('hidden');
+
+            // Render Detailed Review
+            filterReview('all');
+        }
+
+        // Detailed Review Filtering
+        function filterReview(filterType) {
+            activeReviewFilter = filterType;
+
+            // Update button styles
+            ['all', 'wrong', 'correct', 'skipped'].forEach(ft => {
+                const btn = document.getElementById(`rf-${ft}`);
+                if(ft === filterType) {
+                    btn.className = "px-3 py-1 text-xs font-bold rounded-lg bg-sky-600 text-white";
+                } else {
+                    btn.className = "px-3 py-1 text-xs font-bold rounded-lg bg-slate-100 text-slate-600 hover:bg-slate-200";
+                }
+            });
+
+            const reviewList = document.getElementById('review-questions-list');
+            reviewList.innerHTML = '';
+
+            const optLabels = ['A', 'B', 'C', 'D'];
+
+            currentTestQuestions.forEach((q, idx) => {
+                const userAns = userAnswers[q.id];
+                const isCorrect = userAns === q.correct;
+                const isSkipped = userAns === undefined;
+                const isWrong = !isSkipped && !isCorrect;
+
+                if(filterType === 'wrong' && !isWrong) return;
+                if(filterType === 'correct' && !isCorrect) return;
+                if(filterType === 'skipped' && !isSkipped) return;
+
+                const card = document.createElement('div');
+                let borderClass = "border-slate-200 bg-white";
+                let statusBadge = `<span class="bg-slate-100 text-slate-600 text-xs px-2.5 py-0.5 rounded-md font-bold">छूटा हुआ</span>`;
+
+                if(isCorrect) {
+                    borderClass = "border-emerald-200 bg-emerald-50/20";
+                    statusBadge = `<span class="bg-emerald-100 text-emerald-800 text-xs px-2.5 py-0.5 rounded-md font-bold">✓ सही</span>`;
+                } else if(isWrong) {
+                    borderClass = "border-rose-200 bg-rose-50/20";
+                    statusBadge = `<span class="bg-rose-100 text-rose-800 text-xs px-2.5 py-0.5 rounded-md font-bold">✗ गलत</span>`;
+                }
+
+                card.className = `p-4 sm:p-5 rounded-xl border ${borderClass} space-y-3`;
+
+                let optionsHTML = '';
+                q.options.forEach((opt, oIdx) => {
+                    let optStyle = "bg-slate-50 border-slate-200 text-slate-700";
+                    if(oIdx === q.correct) {
+                        optStyle = "bg-emerald-100 border-emerald-400 text-emerald-900 font-bold";
+                    } else if(oIdx === userAns && !isCorrect) {
+                        optStyle = "bg-rose-100 border-rose-400 text-rose-900 font-medium";
+                    }
+
+                    optionsHTML += `
+                        <div class="p-2.5 text-xs sm:text-sm rounded-lg border ${optStyle} flex items-center space-x-2">
+                            <span class="w-5 h-5 rounded-full bg-white text-slate-700 text-xs font-bold flex items-center justify-center shrink-0 border">${optLabels[oIdx]}</span>
+                            <span>${opt}</span>
+                        </div>
+                    `;
+                });
+
+                card.innerHTML = `
+                    <div class="flex items-center justify-between">
+                        <span class="text-xs font-bold text-slate-400">प्रश्न ${idx + 1} (${q.topic})</span>
+                        ${statusBadge}
+                    </div>
+                    <h4 class="font-bold text-slate-900 text-sm sm:text-base">${q.question}</h4>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 pt-1">
+                        ${optionsHTML}
+                    </div>
+                    <div class="p-3 bg-slate-100 rounded-lg text-xs text-slate-700 leading-relaxed border border-slate-200/60">
+                        <strong class="text-slate-900 block mb-0.5">💡 व्याख्या:</strong> ${q.explanation}
+                    </div>
+                `;
+
+                reviewList.appendChild(card);
+            });
+
+            if(reviewList.children.length === 0) {
+                reviewList.innerHTML = `<p class="text-center text-slate-400 text-sm py-8">इस फ़िल्टर में कोई प्रश्न नहीं हैं।</p>`;
+            }
+        }
+
+        // Re-attempt Incorrect or Skipped questions
+        function reattemptWrongSkipped() {
+            const wrongOrSkipped = currentTestQuestions.filter(q => {
+                const ans = userAnswers[q.id];
+                return ans === undefined || ans !== q.correct;
+            });
+
+            if(wrongOrSkipped.length === 0) {
+                alert("बधाई हो! आपने सभी प्रश्नों के सही उत्तर दिए हैं। पुनः अभ्यास की आवश्यकता नहीं है।");
+                return;
+            }
+
+            currentTestQuestions = wrongOrSkipped;
+            currentIndex = 0;
+            userAnswers = {};
+            reviewMarks = {};
+            secondsRemaining = Math.max(wrongOrSkipped.length * 60, 300);
+            totalSecondsAllocated = secondsRemaining;
+            isPaused = false;
+
+            document.getElementById('result-screen').classList.add('hidden');
+            document.getElementById('header-right-status').classList.remove('hidden');
+            document.getElementById('exam-dashboard').classList.remove('hidden');
+
+            renderQuestionPalette();
+            renderQuestion();
+            startTimer();
+        }
+
+        function resetToHome() {
+            clearInterval(timerInterval);
+            document.getElementById('result-screen').classList.add('hidden');
+            document.getElementById('exam-dashboard').classList.add('hidden');
+            document.getElementById('header-right-status').classList.add('hidden');
+            document.getElementById('start-screen').classList.remove('hidden');
+        }
+
+        // Initialize UI on load
+        window.onload = function() {
+            updateTestSelectionUI();
+        };
+    </script>
+</body>
+</html>
