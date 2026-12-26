@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Smart Study - MP ESB Mock Test Dashboard</title>
+  <title>Smart Study - Auto Mock Test Dashboard</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -23,7 +23,7 @@
 </head>
 <body class="bg-slate-50 text-slate-800 dark:bg-slate-900 dark:text-slate-100 min-h-screen transition-colors duration-200">
 
-  <!-- हेडर (Header) -->
+  <!-- हेडर -->
   <header class="bg-gradient-to-r from-indigo-600 to-blue-600 text-white shadow-md">
     <div class="max-w-5xl mx-auto px-4 py-6 flex items-center justify-between gap-4">
       <div>
@@ -36,87 +36,81 @@
     </div>
   </header>
 
-  <!-- मुख्य भाग (Main Content) -->
+  <!-- मुख्य भाग -->
   <main class="max-w-5xl mx-auto px-4 py-8">
-
-    <!-- सर्च बॉक्स -->
     <div class="mb-6">
       <input
         type="text"
         id="searchInput"
-        placeholder="🔍 विषय या मॉक टेस्ट खोजें (जैसे: MP GK, Reasoning)..."
+        placeholder="🔍 विषय या मॉक टेस्ट खोजें..."
         class="w-full px-4 py-3 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 focus:outline-none focus:ring-2 focus:ring-indigo-500 shadow-sm"
       />
     </div>
 
-    <!-- मॉक टेस्ट कार्ड्स की सूची -->
-    <div id="testGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5"></div>
+    <div id="statusMsg" class="text-center text-slate-500 dark:text-slate-400 py-8">
+      ⏳ मॉक टेस्ट लोड हो रहे हैं...
+    </div>
 
-    <!-- यदि कोई टेस्ट न मिले -->
-    <p id="noResult" class="hidden text-center text-slate-500 dark:text-slate-400 py-10">
-      कोई मॉक टेस्ट नहीं मिला।
-    </p>
+    <div id="testGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5"></div>
   </main>
 
-  <!-- फ़ुटर -->
   <footer class="text-center text-xs text-slate-500 dark:text-slate-400 py-6 mt-8 border-t border-slate-200 dark:border-slate-800">
-    Smart Study Portal • निरंतर अभ्यास ही सफलता की कुंजी है ✨
+    Smart Study Portal • नई HTML फ़ाइलें अपने आप जुड़ जाती हैं ✨
   </footer>
 
   <script>
-    // ==========================================
-    // नए मॉक टेस्ट जोड़ने के लिए बस नीचे एक नया बॉक्स जोड़ें
-    // ==========================================
-    const mockTests = [
-      {
-        title: "मध्य प्रदेश सामान्य ज्ञान",
-        subtitle: "MP GK (PYQ 2025-26)",
-        tag: "MP GK",
-        icon: "🗺️",
-        file: "mpgk.html",
-        color: "from-emerald-500 to-teal-600"
-      },
-      {
-        title: "तर्कशक्ति (Reasoning)",
-        subtitle: "MP ESB प्रैक्टिस सेट",
-        tag: "Reasoning",
-        icon: "🧠",
-        file: "reasoning.html",
-        color: "from-indigo-500 to-purple-600"
-      }
-      // अगला टेस्ट जोड़ने के लिए नीचे से // हटाकर नाम बदल दें:
-      // ,{
-      //   title: "कंप्यूटर ज्ञान (Computer)",
-      //   subtitle: "CPCT व MP ESB PYQ",
-      //   tag: "Computer",
-      //   icon: "💻",
-      //   file: "computer.html",
-      //   color: "from-blue-500 to-cyan-600"
-      // }
+    const REPO_API = "https://api.github.com/repos/RS170602/Smart-Study/contents/";
+
+    // पहले से तय सुंदर नाम और आइकन
+    const customInfo = {
+      "mpgk.html": { title: "मध्य प्रदेश सामान्य ज्ञान", subtitle: "MP GK (PYQ 2025-26)", tag: "MP GK", icon: "🗺️", color: "from-emerald-500 to-teal-600" },
+      "reasoning.html": { title: "तर्कशक्ति (Reasoning)", subtitle: "MP ESB प्रैक्टिस सेट", tag: "Reasoning", icon: "🧠", color: "from-indigo-500 to-purple-600" },
+      "computer.html": { title: "कंप्यूटर ज्ञान (Computer)", subtitle: "CPCT व MP ESB प्रैक्टिस सेट", tag: "Computer", icon: "💻", color: "from-blue-500 to-cyan-600" },
+      "hindi.html": { title: "सामान्य हिंदी (Hindi)", subtitle: "MP ESB प्रैक्टिस सेट", tag: "Hindi", icon: "📖", color: "from-orange-500 to-amber-600" },
+      "science.html": { title: "सामान्य विज्ञान (Science)", subtitle: "MP ESB प्रैक्टिस सेट", tag: "Science", icon: "🔬", color: "from-green-500 to-emerald-600" },
+      "maths.html": { title: "गणित (Maths)", subtitle: "MP ESB प्रैक्टिस सेट", tag: "Maths", icon: "📐", color: "from-rose-500 to-pink-600" }
+    };
+
+    const colors = [
+      "from-indigo-500 to-blue-600",
+      "from-emerald-500 to-teal-600",
+      "from-purple-500 to-fuchsia-600",
+      "from-amber-500 to-orange-600",
+      "from-rose-500 to-red-600"
     ];
 
+    let allTests = [];
     const grid = document.getElementById("testGrid");
     const searchInput = document.getElementById("searchInput");
-    const noResult = document.getElementById("noResult");
+    const statusMsg = document.getElementById("statusMsg");
+
+    function formatFileName(name) {
+      return name
+        .replace(/\.html$/i, "")
+        .replace(/[-_]+/g, " ")
+        .replace(/\b\w/g, (c) => c.toUpperCase());
+    }
 
     function renderTests(filter = "") {
       grid.innerHTML = "";
       const query = filter.toLowerCase().trim();
-      const filtered = mockTests.filter(t =>
+      const filtered = allTests.filter(t =>
         t.title.toLowerCase().includes(query) ||
         t.subtitle.toLowerCase().includes(query) ||
-        t.tag.toLowerCase().includes(query)
+        t.tag.toLowerCase().includes(query) ||
+        t.file.toLowerCase().includes(query)
       );
 
       if (filtered.length === 0) {
-        noResult.classList.remove("hidden");
+        statusMsg.textContent = "कोई मॉक टेस्ट नहीं मिला।";
+        statusMsg.classList.remove("hidden");
         return;
       }
-      noResult.classList.add("hidden");
+      statusMsg.classList.add("hidden");
 
       filtered.forEach(test => {
         const card = document.createElement("a");
-        card.href = test.file;
+        card.href = encodeURIComponent(test.file);
         card.className = "group block bg-white dark:bg-slate-800 rounded-2xl shadow-sm hover:shadow-lg border border-slate-200 dark:border-slate-700 overflow-hidden transition-all duration-200 hover:-translate-y-1";
         card.innerHTML = `
           <div class="h-2 bg-gradient-to-r ${test.color}"></div>
@@ -140,10 +134,45 @@
       });
     }
 
-    searchInput.addEventListener("input", (e) => renderTests(e.target.value));
-    renderTests();
+    async function loadTestsFromGitHub() {
+      try {
+        const res = await fetch(REPO_API);
+        if (!res.ok) throw new Error("API Error");
+        const files = await res.json();
 
-    // डार्क/लाइट मोड टॉगल
+        const htmlFiles = files.filter(f =>
+          f.type === "file" &&
+          /\.html$/i.test(f.name) &&
+          f.name.toLowerCase() !== "index.html" &&
+          f.name.toLowerCase() !== "deshboard.html"
+        );
+
+        allTests = htmlFiles.map((f, idx) => {
+          const key = f.name.toLowerCase();
+          if (customInfo[key]) {
+            return { ...customInfo[key], file: f.name };
+          }
+          const cleanName = formatFileName(f.name);
+          return {
+            title: cleanName,
+            subtitle: "ऑनलाइन मॉक टेस्ट",
+            tag: "Mock Test",
+            icon: "📝",
+            file: f.name,
+            color: colors[idx % colors.length]
+          };
+        });
+
+        renderTests();
+      } catch (err) {
+        statusMsg.textContent = "टेस्ट लोड नहीं हो सके। कृपया पेज रिफ्रेश करें।";
+      }
+    }
+
+    searchInput.addEventListener("input", (e) => renderTests(e.target.value));
+    loadTestsFromGitHub();
+
+    // डार्क/लाइट मोड
     const themeBtn = document.getElementById("themeToggle");
     const html = document.documentElement;
     if (localStorage.getItem("theme") === "dark") {
